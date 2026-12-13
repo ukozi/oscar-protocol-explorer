@@ -620,11 +620,6 @@
       "constant": "OServiceTLVTagsGroupID",
       "value": "000D"
     },
-    "0001/0005/008D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLCertName",
-      "value": "008D"
-    },
     "0001/0005/008E": {
       "state": "named",
       "constant": "OServiceTLVTagsSSLState",

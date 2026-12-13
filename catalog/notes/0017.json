@@ -108,11 +108,65 @@
   "constants": {
     "open-oscar-server": [
       {
-        "prefix": "LoginTLVTags",
+        "prefix": "LoginTLVTagsScreenName",
         "under": [
           "0017/0002",
           "0017/0003",
           "0017/0006"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsClientIdentity",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsPasswordHash",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsRoasted",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsPlaintext",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsMultiConnFlags",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsTokenTTL",
+        "under": [
+          "0017/0002"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsReconnectHere",
+        "under": [
+          "0017/0003"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsAuthorizationCookie",
+        "under": [
+          "0017/0003"
+        ]
+      },
+      {
+        "prefix": "LoginTLVTagsErrorSubcode",
+        "under": [
+          "0017/0003"
         ]
       }
     ]

@@ -250,21 +250,6 @@
       "constant": "LoginTLVTagsClientIdentity",
       "value": "0003"
     },
-    "0017/0002/0005": {
-      "state": "named",
-      "constant": "LoginTLVTagsReconnectHere",
-      "value": "0005"
-    },
-    "0017/0002/0006": {
-      "state": "named",
-      "constant": "LoginTLVTagsAuthorizationCookie",
-      "value": "0006"
-    },
-    "0017/0002/0008": {
-      "state": "named",
-      "constant": "LoginTLVTagsErrorSubcode",
-      "value": "0008"
-    },
     "0017/0002/0025": {
       "state": "named",
       "constant": "LoginTLVTagsPasswordHash",
@@ -299,26 +284,6 @@
       "state": "named",
       "constant": "LoginTLVTagsTokenTTL",
       "value": "133A"
-    },
-    "0017/0002/2038": {
-      "state": "named",
-      "constant": "LoginTLVTagsUseBigTime",
-      "value": "2038"
-    },
-    "0017/0002/8001": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxSendSize",
-      "value": "8001"
-    },
-    "0017/0002/8003": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxRecvSize",
-      "value": "8003"
-    },
-    "0017/0002/8004": {
-      "state": "named",
-      "constant": "LoginTLVTagsHostSuffix",
-      "value": "8004"
     },
     "0017/0003": {
       "state": "sent",
@@ -527,11 +492,6 @@
       "constant": "OServiceTLVTagsLinkedAccounts",
       "value": "0002"
     },
-    "0017/0003/0003": {
-      "state": "named",
-      "constant": "LoginTLVTagsClientIdentity",
-      "value": "0003"
-    },
     "0017/0003/0005": {
       "state": "named",
       "constant": "LoginTLVTagsReconnectHere",
@@ -547,70 +507,10 @@
       "constant": "LoginTLVTagsErrorSubcode",
       "value": "0008"
     },
-    "0017/0003/0025": {
-      "state": "named",
-      "constant": "LoginTLVTagsPasswordHash",
-      "value": "0025"
-    },
-    "0017/0003/004A": {
-      "state": "named",
-      "constant": "LoginTLVTagsMultiConnFlags",
-      "value": "004A"
-    },
-    "0017/0003/008D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLCertName",
-      "value": "008D"
-    },
     "0017/0003/008E": {
       "state": "named",
       "constant": "OServiceTLVTagsSSLState",
       "value": "008E"
-    },
-    "0017/0003/1335": {
-      "state": "named",
-      "constant": "LoginTLVTagsRoastedKerberosPassword",
-      "value": "1335"
-    },
-    "0017/0003/1337": {
-      "state": "named",
-      "constant": "LoginTLVTagsRoastedTOCPassword",
-      "value": "1337"
-    },
-    "0017/0003/1338": {
-      "state": "named",
-      "constant": "LoginTLVTagsPlaintextKerberosPassword",
-      "value": "1338"
-    },
-    "0017/0003/1339": {
-      "state": "named",
-      "constant": "LoginTLVTagsPlaintextPassword",
-      "value": "1339"
-    },
-    "0017/0003/133A": {
-      "state": "named",
-      "constant": "LoginTLVTagsTokenTTL",
-      "value": "133A"
-    },
-    "0017/0003/2038": {
-      "state": "named",
-      "constant": "LoginTLVTagsUseBigTime",
-      "value": "2038"
-    },
-    "0017/0003/8001": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxSendSize",
-      "value": "8001"
-    },
-    "0017/0003/8003": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxRecvSize",
-      "value": "8003"
-    },
-    "0017/0003/8004": {
-      "state": "named",
-      "constant": "LoginTLVTagsHostSuffix",
-      "value": "8004"
     },
     "0017/0004": {
       "state": "defined",
@@ -754,86 +654,6 @@
       "state": "named",
       "constant": "LoginTLVTagsScreenName",
       "value": "0001"
-    },
-    "0017/0006/0002": {
-      "state": "named",
-      "constant": "LoginTLVTagsRoastedPassword",
-      "value": "0002"
-    },
-    "0017/0006/0003": {
-      "state": "named",
-      "constant": "LoginTLVTagsClientIdentity",
-      "value": "0003"
-    },
-    "0017/0006/0005": {
-      "state": "named",
-      "constant": "LoginTLVTagsReconnectHere",
-      "value": "0005"
-    },
-    "0017/0006/0006": {
-      "state": "named",
-      "constant": "LoginTLVTagsAuthorizationCookie",
-      "value": "0006"
-    },
-    "0017/0006/0008": {
-      "state": "named",
-      "constant": "LoginTLVTagsErrorSubcode",
-      "value": "0008"
-    },
-    "0017/0006/0025": {
-      "state": "named",
-      "constant": "LoginTLVTagsPasswordHash",
-      "value": "0025"
-    },
-    "0017/0006/004A": {
-      "state": "named",
-      "constant": "LoginTLVTagsMultiConnFlags",
-      "value": "004A"
-    },
-    "0017/0006/1335": {
-      "state": "named",
-      "constant": "LoginTLVTagsRoastedKerberosPassword",
-      "value": "1335"
-    },
-    "0017/0006/1337": {
-      "state": "named",
-      "constant": "LoginTLVTagsRoastedTOCPassword",
-      "value": "1337"
-    },
-    "0017/0006/1338": {
-      "state": "named",
-      "constant": "LoginTLVTagsPlaintextKerberosPassword",
-      "value": "1338"
-    },
-    "0017/0006/1339": {
-      "state": "named",
-      "constant": "LoginTLVTagsPlaintextPassword",
-      "value": "1339"
-    },
-    "0017/0006/133A": {
-      "state": "named",
-      "constant": "LoginTLVTagsTokenTTL",
-      "value": "133A"
-    },
-    "0017/0006/2038": {
-      "state": "named",
-      "constant": "LoginTLVTagsUseBigTime",
-      "value": "2038"
-    },
-    "0017/0006/8001": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxSendSize",
-      "value": "8001"
-    },
-    "0017/0006/8003": {
-      "state": "named",
-      "constant": "LoginTLVTagsMaxRecvSize",
-      "value": "8003"
-    },
-    "0017/0006/8004": {
-      "state": "named",
-      "constant": "LoginTLVTagsHostSuffix",
-      "value": "8004"
     },
     "0017/0007": {
       "state": "sent",

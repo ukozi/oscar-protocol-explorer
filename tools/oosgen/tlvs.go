@@ -9,7 +9,7 @@ import (
 	"strings"
 )
 
-// ConstantMap tells which places hold the tags of the constants with a prefix.
+// ConstantMap tells which places hold the tags of the constants with a prefix. A prefix can be a full constant name.
 type ConstantMap struct {
 	Prefix string   `json:"prefix"`
 	Under  []string `json:"under"`
@@ -77,7 +77,7 @@ func tlvRecords(s *Source, places map[string]ImplRecord, maps []ConstantMap) (ma
 		found := false
 		for _, block := range s.constBlocks() {
 			for _, c := range block {
-				if !strings.HasPrefix(c, m.Prefix) || c == m.Prefix || taken[c] {
+				if !strings.HasPrefix(c, m.Prefix) || taken[c] {
 					continue
 				}
 				found = true

@@ -154,3 +154,20 @@ func TestGenerateNoPlace(t *testing.T) {
 		t.Fatalf("got %v, want an error that names ICBMTLV", err)
 	}
 }
+
+func TestTLVRecordsWholeName(t *testing.T) {
+	maps := []ConstantMap{{Prefix: "LoginTLVTagsScreenName", Under: []string{"0017/0006"}}}
+	recs, err := allRecords(mustLoad(t), maps)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := ImplRecord{State: "named", Constant: "LoginTLVTagsScreenName", Value: "0001"}
+	if !reflect.DeepEqual(recs["0017/0006/0001"], want) {
+		t.Errorf("0017/0006/0001: got %+v", recs["0017/0006/0001"])
+	}
+	for id := range recs {
+		if strings.HasPrefix(id, "0017/0006/") && id != "0017/0006/0001" {
+			t.Errorf("%s: only the named constant is a tag", id)
+		}
+	}
+}
