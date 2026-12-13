@@ -71,9 +71,12 @@ export function cite(archived: string): { url: string; archiveUrl: string; retri
   return { url: m[4], archiveUrl: archived, retrieved: `${m[1]}-${m[2]}-${m[3]}` };
 }
 
+const cacheFile = (opts: FetchOptions, key: string, dir = '') =>
+  join(opts.cacheDir ?? '.cache', 'archive', dir, createHash('sha256').update(key).digest('hex'));
+
 // Reads a URL once. Later calls read the copy in the cache.
 export async function fetchCached(url: string, opts: FetchOptions = {}): Promise<string> {
-  const file = join(opts.cacheDir ?? '.cache', 'archive', createHash('sha256').update(url).digest('hex'));
+  const file = cacheFile(opts, url);
   if (existsSync(file)) return readFileSync(file, 'utf8');
 
   const wait = last + (opts.gapMs ?? 1500) - Date.now();
@@ -112,7 +115,11 @@ async function tryPage(url: string, timestamp: string, opts: FetchOptions): Prom
 
 // The capture at the timestamp or, if it is not real, the newest real capture of the page.
 // Adjacent captures with the same content count as one.
+// The cache keeps a page with no real capture as such. Clear .cache to look for new captures.
 export async function fetchReal(url: string, timestamp: string, opts: FetchOptions = {}): Promise<{ body: string; timestamp: string }> {
+  const none = cacheFile(opts, archiveUrl(url, timestamp), 'none');
+  const noCapture = new NoCaptureError(`${url}: no real capture in the archive`);
+  if (existsSync(none)) throw noCapture;
   const first = await tryPage(url, timestamp, opts);
   if (first !== null) return { body: first, timestamp };
   const query = `${INDEX}?url=${encodeURIComponent(url)}&output=txt&fl=timestamp&filter=statuscode:200&collapse=digest`;
@@ -122,5 +129,7 @@ export async function fetchReal(url: string, timestamp: string, opts: FetchOptio
     const body = await tryPage(url, other, opts);
     if (body !== null) return { body, timestamp: other };
   }
-  throw new NoCaptureError(`${url}: no real capture in the archive`);
+  mkdirSync(join(none, '..'), { recursive: true });
+  writeFileSync(none, '');
+  throw noCapture;
 }

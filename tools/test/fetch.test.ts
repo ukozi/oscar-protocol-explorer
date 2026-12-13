@@ -5,7 +5,7 @@ import { gzipSync } from 'node:zlib';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { fetchPage, httpGet, NoMarkerError, type Transport } from '../src/fetch';
+import { fetchPage, fetchReal, httpGet, NoCaptureError, NoMarkerError, type Transport } from '../src/fetch';
 
 const PAGE = 'https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/EXAMPLE__THING';
 const TS = '20240101000000';
@@ -68,6 +68,23 @@ describe('fetchPage', () => {
     const start = Date.now();
     await fetchPage(`${PAGE}_TWO`, TS, opts);
     expect(Date.now() - start).toBeGreaterThanOrEqual(110);
+  });
+});
+
+describe('fetchReal', () => {
+  it('remembers a page that has no real capture and asks the archive once', async () => {
+    const dir = cache();
+    const calls: string[] = [];
+    const transport: Transport = async (url) => {
+      calls.push(url);
+      return url.includes('/cdx/') ? { status: 200, body: `${TS}\n20250101000000\n` } : { status: 200, body: 'Bad gateway' };
+    };
+    const opts = { cacheDir: dir, transport, gapMs: 0, marker: 'mw-content-text' };
+    await expect(fetchReal(PAGE, TS, opts)).rejects.toThrow(NoCaptureError);
+    expect(calls).toHaveLength(3);
+    await expect(fetchReal(PAGE, TS, opts)).rejects.toThrow(`${PAGE}: no real capture in the archive`);
+    await expect(fetchReal(PAGE, TS, opts)).rejects.toThrow(NoCaptureError);
+    expect(calls).toHaveLength(3);
   });
 });
 

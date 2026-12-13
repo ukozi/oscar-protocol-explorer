@@ -302,4 +302,15 @@ describe('a page whose capture is an outage page', () => {
     expect(report).toContain(`${OTHER}: no real capture in the archive`);
     expect(Object.keys(read(dir, 'catalog/sources/nina/00F0.json').places)).toEqual(['00F0/0001']);
   });
+
+  it('remembers a page that has no real capture, so a rerun makes no request and still reports it', async () => {
+    const dir = root({ [THING]: OLD, [OTHER]: OLD });
+    await runImport('nina', { root: dir, write: true, fetch: archive().fetch });
+
+    const again = archive();
+    const { report, diff } = await runImport('nina', { root: dir, fetch: again.fetch });
+    expect(again.calls).toEqual([]);
+    expect(report).toContain(`${OTHER}: no real capture in the archive`);
+    expect(diff).toBe('');
+  });
 });
