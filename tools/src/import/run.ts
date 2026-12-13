@@ -2,7 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { copyFileSync, cpSync, existsSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchCached, fetchPage, type FetchOptions } from '../fetch';
+import { fetchCached, fetchReal, type FetchOptions } from '../fetch';
 import { orderBySchema, writeJson } from '../json';
 import { parseId } from '../ids';
 import { loadLayers } from '../load';
@@ -12,7 +12,7 @@ import { iserverd } from './iserverd';
 import { nina } from './nina';
 
 export interface ImportContext {
-  // Page URL to archive timestamp.
+  // Page URL to archive timestamp. fetch sets the timestamp of the capture it uses.
   pages: Record<string, string>;
   notes: NotesFile;
   fetch: (url: string, timestamp: string) => Promise<string>;
@@ -74,7 +74,11 @@ export async function runImport(
   const { places, report } = await importer.run({
     pages: entry.pages,
     notes: loadLayers(join(root, 'catalog')).notes,
-    fetch: (url, timestamp) => fetchPage(url, timestamp, { ...fetchOpts, marker: importer.marker }),
+    fetch: async (url, timestamp) => {
+      const got = await fetchReal(url, timestamp, { ...fetchOpts, marker: importer.marker });
+      entry.pages[url] = got.timestamp;
+      return got.body;
+    },
   });
 
   const files: Record<string, Record<string, SourceRecord>> = {};

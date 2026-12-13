@@ -5,7 +5,7 @@ import { gzipSync } from 'node:zlib';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { fetchPage, httpGet, type Transport } from '../src/fetch';
+import { fetchPage, httpGet, NoMarkerError, type Transport } from '../src/fetch';
 
 const PAGE = 'https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/EXAMPLE__THING';
 const TS = '20240101000000';
@@ -40,7 +40,9 @@ describe('fetchPage', () => {
   it('rejects the offline page and leaves no cache file', async () => {
     const dir = cache();
     const { transport } = serve(OFFLINE);
-    await expect(fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0 })).rejects.toThrow(/temporarily offline/);
+    const offline = fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0, marker: 'mw-content-text' });
+    await expect(offline).rejects.toThrow(/temporarily offline/);
+    await expect(offline).rejects.not.toBeInstanceOf(NoMarkerError);
     expect(files(dir)).toEqual([]);
   });
 
@@ -51,11 +53,11 @@ describe('fetchPage', () => {
     expect(files(dir)).toEqual([]);
   });
 
-  it('rejects a capture without the marker and leaves no cache file', async () => {
+  it('rejects a capture without the marker as not real and leaves no cache file', async () => {
     const dir = cache();
     const { transport } = serve('<html><body>Bad gateway</body></html>');
     await expect(fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0, marker: 'mw-content-text' }))
-      .rejects.toThrow(/no "mw-content-text"/);
+      .rejects.toThrow(NoMarkerError);
     expect(files(dir)).toEqual([]);
   });
 

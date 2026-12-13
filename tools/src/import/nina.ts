@@ -1,11 +1,12 @@
-import { archiveUrl, cite } from '../fetch';
+import { archiveUrl, cite, NoCaptureError } from '../fetch';
 import { headingsOf, readTables, type Table } from '../html';
 import type { Direction, SourceField, SourceRecord } from '../types';
 import type { ImportContext, Importer, ImportResult } from './run';
 
 const SNAC_BOX = ['ID', 'Origin', 'Name', 'Foodgroup', 'Service', 'Status', 'Version'];
 const FOODGROUP_BOX = ['ID', 'Name', 'Service', 'Status', 'Version'];
-const FIELDS = ['Name', 'Type', 'Notes'];
+// Some pages name the third column Note.
+const FIELDS = [['Name', 'Type', 'Notes'], ['Name', 'Type', 'Note']];
 const CLASS = ['Name', 'Value', 'Notes'];
 // Sections with this heading hold IServerd's text.
 const QUOTED = 'From Aleksandr Shutko';
@@ -51,7 +52,7 @@ function fields(tables: Table[]): SourceField[] {
   const out: SourceField[] = [];
   for (const t of own(tables)) {
     if (t.headings[t.headings.length - 1] !== DATA) continue;
-    const c = columns(t, FIELDS);
+    const c = columns(t, FIELDS[0]) ?? columns(t, FIELDS[1]);
     if (!c) continue;
     for (const row of c.rows) {
       const name = row[c.col.Name];
@@ -151,7 +152,14 @@ async function importNina(ctx: ImportContext): Promise<ImportResult> {
   for (const url of Object.keys(ctx.pages).sort()) {
     const kind = kindOf(url);
     if (!kind) continue;
-    const html = await ctx.fetch(url, ctx.pages[url]);
+    let html: string;
+    try {
+      html = await ctx.fetch(url, ctx.pages[url]);
+    } catch (e) {
+      if (!(e instanceof NoCaptureError)) throw e;
+      report.push(e.message);
+      continue;
+    }
     const archived = archiveUrl(url, ctx.pages[url]);
     let parsed: { id: string; record: SourceRecord };
     try {
@@ -193,7 +201,7 @@ async function importNina(ctx: ImportContext): Promise<ImportResult> {
 
 export const nina: Importer = {
   index: 'https://web.archive.org/cdx/search/cdx?url=wiki.nina.chat/wiki/Protocols/OSCAR*'
-    + '&output=txt&fl=original,timestamp,statuscode&collapse=urlkey&limit=3000',
+    + '&output=txt&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=3000',
   marker: 'mw-content-text',
   run: importNina,
 };

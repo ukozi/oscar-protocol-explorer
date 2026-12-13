@@ -57,6 +57,17 @@
       "service": "BOS",
       "status": "Active",
       "version": "4.0",
+      "fields": [
+        {
+          "name": "foodgroup",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "qualifyingParameters",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_SERVICE_REQUEST",
       "archiveUrl": "https://web.archive.org/web/20221127150655/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_SERVICE_REQUEST",
       "retrieved": "2022-11-27"

@@ -329,8 +329,8 @@
       "status": "Active",
       "version": "1.10",
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_CLOSE",
-      "archiveUrl": "https://web.archive.org/web/20260726211554/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_CLOSE",
-      "retrieved": "2026-07-26"
+      "archiveUrl": "https://web.archive.org/web/20250912204704/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_CLOSE",
+      "retrieved": "2025-09-12"
     },
     "000E/0024": {
       "name": "CHAT__USER_BAN",

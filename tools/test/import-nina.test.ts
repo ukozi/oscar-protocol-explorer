@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { Transport } from '../src/fetch';
-import { parseNinaFoodgroup, parseNinaMeta, parseNinaSnac } from '../src/import/nina';
+import { nina, parseNinaFoodgroup, parseNinaMeta, parseNinaSnac } from '../src/import/nina';
 import { runImport } from '../src/import/run';
 
 const fixture = (name: string) => readFileSync(join('tools/test/fixtures/nina', name), 'utf8');
@@ -51,6 +51,11 @@ describe('parseNinaSnac', () => {
       { name: 'entries', type: 'Rest of SNAC array of EXAMPLE__ENTRY' },
       { name: 'extra', type: 'Rest of SNAC array of TLV' },
     ]);
+  });
+
+  it('reads a field table whose third header is Note', () => {
+    const html = fixture('snac-thing.html').replace('<th>Notes</th>', '<th>Note</th>');
+    expect(parseNinaSnac(html, archived(url)).record.fields?.map((f) => f.name)).toEqual(['count', 'label']);
   });
 
   it('reads the origin Host as the server', () => {
@@ -124,7 +129,7 @@ const PAGES: Record<string, string> = {
   [`${WIKI}/SNAC/ICQ_DB_REPLY/EXAMPLE_LOST`]: fixture('meta-unnumbered.html'),
 };
 const INDEX = 'https://web.archive.org/cdx/search/cdx?url=wiki.nina.chat/wiki/Protocols/OSCAR*'
-  + '&output=txt&fl=original,timestamp,statuscode&collapse=urlkey&limit=3000';
+  + '&output=txt&fl=original,timestamp,statuscode&filter=statuscode:200&collapse=urlkey&limit=3000';
 
 function server(override: Record<string, string> = {}) {
   const calls: string[] = [];
@@ -218,6 +223,10 @@ describe('npm run import -- nina', () => {
     expect(second.diff).toBe('');
   });
 
+  it('asks the index for status 200 captures only', () => {
+    expect(nina.index).toContain('&filter=statuscode:200');
+  });
+
   it('reads the page list from the index once and keeps status 200 only', async () => {
     const dir = root({});
     const first = server();
@@ -242,5 +251,55 @@ describe('npm run import -- nina', () => {
       .rejects.toThrow(`${WIKI}/SNAC/EXAMPLE__OTHER`);
     expect(snapshot(join(dir, 'catalog'))).toEqual(before);
     expect(existsSync(join(dir, '.cache/out/sources/nina'))).toBe(false);
+  });
+});
+
+describe('a page whose capture is an outage page', () => {
+  const OUTAGE = '<html><body><p>The wiki is not available.</p></body></html>';
+  const OLD = '20240101000000';
+  const MID = '20250101000000';
+  const NEW = '20260101000000';
+  const THING = `${WIKI}/SNAC/EXAMPLE__THING`;
+  const OTHER = `${WIKI}/SNAC/EXAMPLE__OTHER`;
+  // Page URL to timestamp to body, oldest first.
+  const CAPTURES: Record<string, Record<string, string>> = {
+    [THING]: { [OLD]: OUTAGE, [MID]: fixture('snac-thing.html'), [NEW]: OUTAGE },
+    [OTHER]: { [OLD]: OUTAGE, [NEW]: OUTAGE },
+  };
+
+  function archive() {
+    const calls: string[] = [];
+    const transport: Transport = async (url) => {
+      calls.push(url);
+      if (url.startsWith('https://web.archive.org/cdx/')) {
+        const page = new URL(url).searchParams.get('url') ?? '';
+        return { status: 200, body: Object.keys(CAPTURES[page] ?? {}).join('\n') + '\n' };
+      }
+      const m = /^https:\/\/web\.archive\.org\/web\/(\d{14})id_\/(.+)$/.exec(url);
+      const body = m && CAPTURES[m[2]]?.[m[1]];
+      return body ? { status: 200, body } : { status: 404, body: '' };
+    };
+    return { calls, fetch: { transport, gapMs: 0 } };
+  }
+
+  it('uses the newest real capture of the page and records its timestamp in the manifest', async () => {
+    const dir = root({ [THING]: OLD });
+    const { calls, fetch } = archive();
+    await runImport('nina', { root: dir, write: true, fetch });
+
+    expect(read(dir, 'catalog/manifest.json').sources.nina.pages).toEqual({ [THING]: MID });
+    expect(read(dir, 'catalog/sources/nina/00F0.json').places['00F0/0001'].archiveUrl).toBe(archived(THING, MID));
+    const index = calls.filter((c) => c.startsWith('https://web.archive.org/cdx/'));
+    expect(index).toHaveLength(1);
+    expect(index[0]).toContain('&filter=statuscode:200');
+    expect(calls.filter((c) => c.includes('id_/'))).toEqual([OLD, NEW, MID].map((ts) => `https://web.archive.org/web/${ts}id_/${THING}`));
+  });
+
+  it('reports and skips a page that has no real capture', async () => {
+    const dir = root({ [THING]: OLD, [OTHER]: OLD });
+    const { report } = await runImport('nina', { root: dir, write: true, fetch: archive().fetch });
+
+    expect(report).toContain(`${OTHER}: no real capture in the archive`);
+    expect(Object.keys(read(dir, 'catalog/sources/nina/00F0.json').places)).toEqual(['00F0/0001']);
   });
 });

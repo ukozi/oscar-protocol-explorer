@@ -19,6 +19,12 @@ export interface FetchOptions {
 
 const USER_AGENT = 'oscar-protocol-explorer-tools';
 const ARCHIVE = 'https://web.archive.org/web/';
+const INDEX = 'https://web.archive.org/cdx/search/cdx';
+
+// A capture without the marker. The site sent an error page, not the real page.
+export class NoMarkerError extends Error {}
+// A page of which the archive holds no real capture.
+export class NoCaptureError extends Error {}
 
 const DECODE: Record<string, (b: Buffer) => Buffer> = { gzip: gunzipSync, deflate: inflateSync, br: brotliDecompressSync };
 
@@ -84,7 +90,7 @@ export async function fetchCached(url: string, opts: FetchOptions = {}): Promise
   if (res.body.includes('Temporarily Offline') && res.body.includes('Internet Archive')) {
     throw new Error(`${url}: the Internet Archive is temporarily offline`);
   }
-  if (opts.marker && !res.body.includes(opts.marker)) throw new Error(`${url}: no "${opts.marker}" in the capture`);
+  if (opts.marker && !res.body.includes(opts.marker)) throw new NoMarkerError(`${url}: no "${opts.marker}" in the capture`);
   mkdirSync(join(file, '..'), { recursive: true });
   writeFileSync(file, res.body);
   return res.body;
@@ -93,4 +99,28 @@ export async function fetchCached(url: string, opts: FetchOptions = {}): Promise
 // The capture of a page at a timestamp, as the server sent it.
 export function fetchPage(url: string, timestamp: string, opts: FetchOptions = {}): Promise<string> {
   return fetchCached(`${ARCHIVE}${timestamp}id_/${url}`, opts);
+}
+
+async function tryPage(url: string, timestamp: string, opts: FetchOptions): Promise<string | null> {
+  try {
+    return await fetchPage(url, timestamp, opts);
+  } catch (e) {
+    if (e instanceof NoMarkerError) return null;
+    throw e;
+  }
+}
+
+// The capture at the timestamp or, if it is not real, the newest real capture of the page.
+// Adjacent captures with the same content count as one.
+export async function fetchReal(url: string, timestamp: string, opts: FetchOptions = {}): Promise<{ body: string; timestamp: string }> {
+  const first = await tryPage(url, timestamp, opts);
+  if (first !== null) return { body: first, timestamp };
+  const query = `${INDEX}?url=${encodeURIComponent(url)}&output=txt&fl=timestamp&filter=statuscode:200&collapse=digest`;
+  const list = (await fetchCached(query, { ...opts, marker: undefined })).split('\n').map((l) => l.trim());
+  for (const other of list.filter((t) => /^[0-9]{14}$/.test(t)).sort().reverse()) {
+    if (other === timestamp) continue;
+    const body = await tryPage(url, other, opts);
+    if (body !== null) return { body, timestamp: other };
+  }
+  throw new NoCaptureError(`${url}: no real capture in the archive`);
 }
