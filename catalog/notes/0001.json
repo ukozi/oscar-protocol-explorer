@@ -1,0 +1,13 @@
+{
+  "places": {},
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "OServiceUserInfo",
+        "under": [
+          "types/user-info"
+        ]
+      }
+    ]
+  }
+}

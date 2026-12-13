@@ -1,0 +1,13 @@
+{
+  "places": {},
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "FeedbagAttributes",
+        "under": [
+          "types/feedbag-item"
+        ]
+      }
+    ]
+  }
+}

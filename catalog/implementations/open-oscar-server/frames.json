@@ -1,0 +1,36 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "frames/flap-data": {
+      "state": "defined",
+      "constant": "FLAPFrameData",
+      "value": "0002"
+    },
+    "frames/flap-keepalive": {
+      "state": "defined",
+      "constant": "FLAPFrameKeepAlive",
+      "value": "0005"
+    },
+    "frames/flap-signoff": {
+      "state": "defined",
+      "constant": "FLAPFrameSignoff",
+      "value": "0004"
+    },
+    "frames/flap-signon": {
+      "state": "defined",
+      "constant": "FLAPFrameSignon",
+      "value": "0001",
+      "struct": "FLAPSignonFrame",
+      "fields": [
+        {
+          "name": "FLAPVersion",
+          "type": "uint32"
+        },
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    }
+  }
+}

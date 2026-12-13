@@ -113,6 +113,96 @@
         }
       ]
     },
+    "0004/0006/0002": {
+      "state": "named",
+      "constant": "ICBMTLVAOLIMData",
+      "value": "0002"
+    },
+    "0004/0006/0003": {
+      "state": "named",
+      "constant": "ICBMTLVRequestHostAck",
+      "value": "0003"
+    },
+    "0004/0006/0004": {
+      "state": "named",
+      "constant": "ICBMTLVAutoResponse",
+      "value": "0004"
+    },
+    "0004/0006/0005": {
+      "state": "named",
+      "constant": "ICBMTLVData",
+      "value": "0005"
+    },
+    "0004/0006/0006": {
+      "state": "named",
+      "constant": "ICBMTLVStore",
+      "value": "0006"
+    },
+    "0004/0006/0007": {
+      "state": "named",
+      "constant": "ICBMTLVICQBlob",
+      "value": "0007"
+    },
+    "0004/0006/0008": {
+      "state": "named",
+      "constant": "ICBMTLVAvatarInfo",
+      "value": "0008"
+    },
+    "0004/0006/0009": {
+      "state": "named",
+      "constant": "ICBMTLVWantAvatar",
+      "value": "0009"
+    },
+    "0004/0006/000A": {
+      "state": "named",
+      "constant": "ICBMTLVMultiUser",
+      "value": "000A"
+    },
+    "0004/0006/000B": {
+      "state": "named",
+      "constant": "ICBMTLVWantEvents",
+      "value": "000B"
+    },
+    "0004/0006/000C": {
+      "state": "named",
+      "constant": "ICBMTLVSubscriptions",
+      "value": "000C"
+    },
+    "0004/0006/000D": {
+      "state": "named",
+      "constant": "ICBMTLVBART",
+      "value": "000D"
+    },
+    "0004/0006/0010": {
+      "state": "named",
+      "constant": "ICBMTLVHostImID",
+      "value": "0010"
+    },
+    "0004/0006/0011": {
+      "state": "named",
+      "constant": "ICBMTLVHostImArgs",
+      "value": "0011"
+    },
+    "0004/0006/0016": {
+      "state": "named",
+      "constant": "ICBMTLVSendTime",
+      "value": "0016"
+    },
+    "0004/0006/0017": {
+      "state": "named",
+      "constant": "ICBMTLVFriendlyName",
+      "value": "0017"
+    },
+    "0004/0006/0018": {
+      "state": "named",
+      "constant": "ICBMTLVAnonymous",
+      "value": "0018"
+    },
+    "0004/0006/0019": {
+      "state": "named",
+      "constant": "ICBMTLVWidgetName",
+      "value": "0019"
+    },
     "0004/0007": {
       "state": "sent",
       "constant": "ICBMChannelMsgToClient",
@@ -136,6 +226,96 @@
           "type": "TLVRestBlock"
         }
       ]
+    },
+    "0004/0007/0002": {
+      "state": "named",
+      "constant": "ICBMTLVAOLIMData",
+      "value": "0002"
+    },
+    "0004/0007/0003": {
+      "state": "named",
+      "constant": "ICBMTLVRequestHostAck",
+      "value": "0003"
+    },
+    "0004/0007/0004": {
+      "state": "named",
+      "constant": "ICBMTLVAutoResponse",
+      "value": "0004"
+    },
+    "0004/0007/0005": {
+      "state": "named",
+      "constant": "ICBMTLVData",
+      "value": "0005"
+    },
+    "0004/0007/0006": {
+      "state": "named",
+      "constant": "ICBMTLVStore",
+      "value": "0006"
+    },
+    "0004/0007/0007": {
+      "state": "named",
+      "constant": "ICBMTLVICQBlob",
+      "value": "0007"
+    },
+    "0004/0007/0008": {
+      "state": "named",
+      "constant": "ICBMTLVAvatarInfo",
+      "value": "0008"
+    },
+    "0004/0007/0009": {
+      "state": "named",
+      "constant": "ICBMTLVWantAvatar",
+      "value": "0009"
+    },
+    "0004/0007/000A": {
+      "state": "named",
+      "constant": "ICBMTLVMultiUser",
+      "value": "000A"
+    },
+    "0004/0007/000B": {
+      "state": "named",
+      "constant": "ICBMTLVWantEvents",
+      "value": "000B"
+    },
+    "0004/0007/000C": {
+      "state": "named",
+      "constant": "ICBMTLVSubscriptions",
+      "value": "000C"
+    },
+    "0004/0007/000D": {
+      "state": "named",
+      "constant": "ICBMTLVBART",
+      "value": "000D"
+    },
+    "0004/0007/0010": {
+      "state": "named",
+      "constant": "ICBMTLVHostImID",
+      "value": "0010"
+    },
+    "0004/0007/0011": {
+      "state": "named",
+      "constant": "ICBMTLVHostImArgs",
+      "value": "0011"
+    },
+    "0004/0007/0016": {
+      "state": "named",
+      "constant": "ICBMTLVSendTime",
+      "value": "0016"
+    },
+    "0004/0007/0017": {
+      "state": "named",
+      "constant": "ICBMTLVFriendlyName",
+      "value": "0017"
+    },
+    "0004/0007/0018": {
+      "state": "named",
+      "constant": "ICBMTLVAnonymous",
+      "value": "0018"
+    },
+    "0004/0007/0019": {
+      "state": "named",
+      "constant": "ICBMTLVWidgetName",
+      "value": "0019"
     },
     "0004/0008": {
       "state": "handled",

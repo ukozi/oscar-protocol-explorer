@@ -24,10 +24,1129 @@
         }
       ]
     },
+    "0015/0002/meta-07D0-03EA": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetBasicInfo",
+      "value": "03EA",
+      "struct": "ICQ_0x07D0_0x03EA_DBQueryMetaReqSetBasicInfo",
+      "fields": [
+        {
+          "name": "Nickname",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "FirstName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "LastName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "EmailAddress",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "City",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "State",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Phone",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Fax",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "HomeAddress",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CellPhone",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "ZIP",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CountryCode",
+          "type": "uint16"
+        },
+        {
+          "name": "GMTOffset",
+          "type": "uint8"
+        },
+        {
+          "name": "PublishEmail",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-03F3": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetWorkInfo",
+      "value": "03F3",
+      "struct": "ICQ_0x07D0_0x03F3_DBQueryMetaReqSetWorkInfo",
+      "fields": [
+        {
+          "name": "City",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "State",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Phone",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Fax",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Address",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "ZIP",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CountryCode",
+          "type": "uint16"
+        },
+        {
+          "name": "Company",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Department",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Position",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "OccupationCode",
+          "type": "uint16"
+        },
+        {
+          "name": "WebPage",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-03FD": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetMoreInfo",
+      "value": "03FD",
+      "struct": "ICQ_0x07D0_0x03FD_DBQueryMetaReqSetMoreInfo",
+      "fields": [
+        {
+          "name": "Age",
+          "type": "uint8"
+        },
+        {
+          "name": "Gender",
+          "type": "uint16"
+        },
+        {
+          "name": "HomePageAddr",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "BirthYear",
+          "type": "uint16"
+        },
+        {
+          "name": "BirthMonth",
+          "type": "uint8"
+        },
+        {
+          "name": "BirthDay",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang1",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang2",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang3",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0406": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetNotes",
+      "value": "0406",
+      "struct": "ICQ_0x07D0_0x0406_DBQueryMetaReqSetNotes",
+      "fields": [
+        {
+          "name": "Notes",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-040B": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetEmails",
+      "value": "040B",
+      "struct": "ICQ_0x07D0_0x040B_DBQueryMetaReqSetEmails",
+      "fields": [
+        {
+          "name": "Emails",
+          "type": "[]struct{Publish uint8; Email string}",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0410": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetInterests",
+      "value": "0410",
+      "struct": "ICQ_0x07D0_0x0410_DBQueryMetaReqSetInterests",
+      "fields": [
+        {
+          "name": "Interests",
+          "type": "[]struct{Code uint16; Keyword string}",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-041A": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetAffiliations",
+      "value": "041A",
+      "struct": "ICQ_0x07D0_0x041A_DBQueryMetaReqSetAffiliations",
+      "fields": [
+        {
+          "name": "PastAffiliations",
+          "type": "[]struct{Code uint16; Keyword string}",
+          "tag": "count_prefix=uint8"
+        },
+        {
+          "name": "Affiliations",
+          "type": "[]struct{Code uint16; Keyword string}",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0424": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetPermissions",
+      "value": "0424",
+      "struct": "ICQ_0x07D0_0x0424_DBQueryMetaReqSetPermissions",
+      "fields": [
+        {
+          "name": "Authorization",
+          "type": "uint8"
+        },
+        {
+          "name": "WebAware",
+          "type": "uint8"
+        },
+        {
+          "name": "DCPerms",
+          "type": "uint8"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-04B2": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqFullInfo",
+      "value": "04B2"
+    },
+    "0015/0002/meta-07D0-04BA": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqShortInfo",
+      "value": "04BA",
+      "struct": "ICQ_0x07D0_0x04BA_DBQueryMetaReqShortInfo",
+      "fields": [
+        {
+          "name": "UIN",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-04D0": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqFullInfo2",
+      "value": "04D0"
+    },
+    "0015/0002/meta-07D0-0515": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchByDetails",
+      "value": "0515",
+      "struct": "ICQ_0x07D0_0x0515_DBQueryMetaReqSearchByDetails",
+      "fields": [
+        {
+          "name": "FirstName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "LastName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "NickName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-051F": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchByUIN",
+      "value": "051F",
+      "struct": "ICQ_0x07D0_0x051F_DBQueryMetaReqSearchByUIN",
+      "fields": [
+        {
+          "name": "UIN",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0529": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchByEmail",
+      "value": "0529",
+      "struct": "ICQ_0x07D0_0x0529_DBQueryMetaReqSearchByEmail",
+      "fields": [
+        {
+          "name": "Email",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0533": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchWhitePages",
+      "value": "0533",
+      "struct": "ICQ_0x07D0_0x0533_DBQueryMetaReqSearchWhitePages",
+      "fields": [
+        {
+          "name": "FirstName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "LastName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Nickname",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Email",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "MinAge",
+          "type": "uint16"
+        },
+        {
+          "name": "MaxAge",
+          "type": "uint16"
+        },
+        {
+          "name": "Gender",
+          "type": "uint8"
+        },
+        {
+          "name": "SpeakingLang",
+          "type": "uint8"
+        },
+        {
+          "name": "City",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "State",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CountryCode",
+          "type": "uint16"
+        },
+        {
+          "name": "Company",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Department",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Position",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "OccupationCode",
+          "type": "uint16"
+        },
+        {
+          "name": "PastCode",
+          "type": "uint16"
+        },
+        {
+          "name": "PastKeywords",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "InterestsCode",
+          "type": "uint16"
+        },
+        {
+          "name": "InterestsKeyword",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "AffiliationsCode",
+          "type": "uint16"
+        },
+        {
+          "name": "AffiliationsKeyword",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "HomePageCode",
+          "type": "uint16"
+        },
+        {
+          "name": "HomePageKeywords",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "SearchScope",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-055F": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchWhitePages2",
+      "value": "055F",
+      "struct": "ICQ_0x07D0_0x055F_DBQueryMetaReqSearchWhitePages2",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0569": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchByUIN2",
+      "value": "0569",
+      "struct": "ICQ_0x07D0_0x0569_DBQueryMetaReqSearchByUIN2",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock",
+          "tag": "quirk=qip_2005_search_by_uin2"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0573": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSearchByEmail3",
+      "value": "0573",
+      "struct": "ICQ_0x07D0_0x0573_DBQueryMetaReqSearchByEmail3",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0654": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetICQPhone",
+      "value": "0654",
+      "struct": "ICQ_0x07D0_0x0654_DBQueryMetaReqSetICQPhone",
+      "fields": []
+    },
+    "0015/0002/meta-07D0-0758": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0758",
+      "value": "0758"
+    },
+    "0015/0002/meta-07D0-0898": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqXMLReq",
+      "value": "0898",
+      "struct": "ICQ_0x07D0_0x0898_DBQueryMetaReqXMLReq",
+      "fields": [
+        {
+          "name": "XMLRequest",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0A8C": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0a8c",
+      "value": "0A8C"
+    },
+    "0015/0002/meta-07D0-0A96": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0a96",
+      "value": "0A96"
+    },
+    "0015/0002/meta-07D0-0AAA": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0aaa",
+      "value": "0AAA"
+    },
+    "0015/0002/meta-07D0-0AB4": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0ab4",
+      "value": "0AB4"
+    },
+    "0015/0002/meta-07D0-0AB9": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0ab9",
+      "value": "0AB9"
+    },
+    "0015/0002/meta-07D0-0ABE": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0abe",
+      "value": "0ABE"
+    },
+    "0015/0002/meta-07D0-0AC8": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0ac8",
+      "value": "0AC8"
+    },
+    "0015/0002/meta-07D0-0ACD": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0acd",
+      "value": "0ACD"
+    },
+    "0015/0002/meta-07D0-0AD2": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0ad2",
+      "value": "0AD2"
+    },
+    "0015/0002/meta-07D0-0AD7": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqStat0ad7",
+      "value": "0AD7"
+    },
+    "0015/0002/meta-07D0-0C3A": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqSetFullInfo",
+      "value": "0C3A",
+      "struct": "ICQ_0x07D0_0x0C3A_DBQueryMetaReqSetFullInfo",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock",
+          "tag": "quirk=icq2003b_set_fullinfo"
+        }
+      ]
+    },
+    "0015/0002/meta-07D0-0FA0": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqDirectoryQuery",
+      "value": "0FA0"
+    },
+    "0015/0002/meta-07D0-0FD2": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReqDirectoryUpdate",
+      "value": "0FD2"
+    },
     "0015/0003": {
       "state": "sent",
       "constant": "ICQDBReply",
       "value": "0003"
+    },
+    "0015/0003/meta-07DA-0064": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetBasicInfo",
+      "value": "0064"
+    },
+    "0015/0003/meta-07DA-006E": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetWorkInfo",
+      "value": "006E"
+    },
+    "0015/0003/meta-07DA-0078": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetMoreInfo",
+      "value": "0078"
+    },
+    "0015/0003/meta-07DA-0082": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetNotes",
+      "value": "0082"
+    },
+    "0015/0003/meta-07DA-0087": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetEmails",
+      "value": "0087"
+    },
+    "0015/0003/meta-07DA-008C": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetInterests",
+      "value": "008C"
+    },
+    "0015/0003/meta-07DA-0096": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetAffiliations",
+      "value": "0096"
+    },
+    "0015/0003/meta-07DA-00A0": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetPermissions",
+      "value": "00A0"
+    },
+    "0015/0003/meta-07DA-00C8": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyBasicInfo",
+      "value": "00C8",
+      "struct": "ICQ_0x07DA_0x00C8_DBQueryMetaReplyBasicInfo",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Nickname",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "FirstName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "LastName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Email",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "City",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "State",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Phone",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Fax",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Address",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CellPhone",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "ZIP",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CountryCode",
+          "type": "uint16"
+        },
+        {
+          "name": "GMTOffset",
+          "type": "uint8"
+        },
+        {
+          "name": "AuthFlag",
+          "type": "uint8"
+        },
+        {
+          "name": "WebAware",
+          "type": "uint8"
+        },
+        {
+          "name": "DCPerms",
+          "type": "uint8"
+        },
+        {
+          "name": "PublishEmail",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00D2": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyWorkInfo",
+      "value": "00D2",
+      "struct": "ICQ_0x07DA_0x00D2_DBQueryMetaReplyWorkInfo",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "ICQ_0x07D0_0x03F3_DBQueryMetaReqSetWorkInfo",
+          "type": "ICQ_0x07D0_0x03F3_DBQueryMetaReqSetWorkInfo"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00DC": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyMoreInfo",
+      "value": "00DC",
+      "struct": "ICQ_0x07DA_0x00DC_DBQueryMetaReplyMoreInfo",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Age",
+          "type": "uint16"
+        },
+        {
+          "name": "Gender",
+          "type": "uint8"
+        },
+        {
+          "name": "HomePageAddr",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "BirthYear",
+          "type": "uint16"
+        },
+        {
+          "name": "BirthMonth",
+          "type": "uint8"
+        },
+        {
+          "name": "BirthDay",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang1",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang2",
+          "type": "uint8"
+        },
+        {
+          "name": "Lang3",
+          "type": "uint8"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint16"
+        },
+        {
+          "name": "City",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "State",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "CountryCode",
+          "type": "uint16"
+        },
+        {
+          "name": "TimeZone",
+          "type": "uint8"
+        },
+        {
+          "name": "Buffer",
+          "type": "[4]byte"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00E6": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyNotes",
+      "value": "00E6",
+      "struct": "ICQ_0x07DA_0x00E6_DBQueryMetaReplyNotes",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "ICQ_0x07D0_0x0406_DBQueryMetaReqSetNotes",
+          "type": "ICQ_0x07D0_0x0406_DBQueryMetaReqSetNotes"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00EB": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyExtEmailInfo",
+      "value": "00EB",
+      "struct": "ICQ_0x07DA_0x00EB_DBQueryMetaReplyExtEmailInfo",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Emails",
+          "type": "[]struct{Flag uint8; Email string}",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00F0": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyInterests",
+      "value": "00F0",
+      "struct": "ICQ_0x07DA_0x00F0_DBQueryMetaReplyInterests",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Interests",
+          "type": "[]struct{Code uint16; Keyword string}",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-00FA": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyAffiliations",
+      "value": "00FA",
+      "struct": "ICQ_0x07DA_0x00FA_DBQueryMetaReplyAffiliations",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "ICQ_0x07D0_0x041A_DBQueryMetaReqSetAffiliations",
+          "type": "ICQ_0x07D0_0x041A_DBQueryMetaReqSetAffiliations"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-0104": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyShortInfo",
+      "value": "0104",
+      "struct": "ICQ_0x07DA_0x0104_DBQueryMetaReplyShortInfo",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Nickname",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "FirstName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "LastName",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Email",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Authorization",
+          "type": "uint8"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint8"
+        },
+        {
+          "name": "Gender",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-010E": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyHomePageCat",
+      "value": "010E",
+      "struct": "ICQ_0x07DA_0x010E_DBQueryMetaReplyHomePageCat",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Enabled",
+          "type": "uint8"
+        },
+        {
+          "name": "CatCode",
+          "type": "uint16"
+        },
+        {
+          "name": "Keywords",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-01A4": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyUserFound",
+      "value": "01A4",
+      "struct": "ICQ_0x07DA_0x01A4_DBQueryMetaReplyUserFound",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Details",
+          "type": "ICQUserSearchRecord",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Buffer",
+          "type": "[12]byte"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-01AE": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyLastUserFound",
+      "value": "01AE",
+      "struct": "ICQ_0x07DA_0x01AE_DBQueryMetaReplyLastUserFound",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "Details",
+          "type": "ICQUserSearchRecord",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "UsersLeft",
+          "type": "uint32"
+        },
+        {
+          "name": "Buffer",
+          "type": "[8]byte"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-031E": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetICQPhone",
+      "value": "031E"
+    },
+    "0015/0003/meta-07DA-08A2": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplyXMLData",
+      "value": "08A2",
+      "struct": "ICQ_0x07DA_0x08A2_DBQueryMetaReplyXMLData",
+      "fields": [
+        {
+          "name": "ICQMetadata",
+          "type": "ICQMetadata"
+        },
+        {
+          "name": "ReqSubType",
+          "type": "uint16"
+        },
+        {
+          "name": "Success",
+          "type": "uint8"
+        },
+        {
+          "name": "XML",
+          "type": "string",
+          "tag": "len_prefix=uint16,nullterm"
+        }
+      ]
+    },
+    "0015/0003/meta-07DA-0C3F": {
+      "state": "defined",
+      "constant": "ICQDBQueryMetaReplySetFullInfo",
+      "value": "0C3F"
     }
   }
 }

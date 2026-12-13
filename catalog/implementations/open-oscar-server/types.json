@@ -1,0 +1,441 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "types/feedbag-item": {
+      "state": "defined",
+      "struct": "FeedbagItem",
+      "fields": [
+        {
+          "name": "Name",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "GroupID",
+          "type": "uint16"
+        },
+        {
+          "name": "ItemID",
+          "type": "uint16"
+        },
+        {
+          "name": "ClassID",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVLBlock",
+          "type": "TLVLBlock"
+        }
+      ]
+    },
+    "types/feedbag-item/0064": {
+      "state": "named",
+      "constant": "FeedbagAttributesShared",
+      "value": "0064"
+    },
+    "types/feedbag-item/0065": {
+      "state": "named",
+      "constant": "FeedbagAttributesInvited",
+      "value": "0065"
+    },
+    "types/feedbag-item/0066": {
+      "state": "named",
+      "constant": "FeedbagAttributesPending",
+      "value": "0066"
+    },
+    "types/feedbag-item/0067": {
+      "state": "named",
+      "constant": "FeedbagAttributesTimeT",
+      "value": "0067"
+    },
+    "types/feedbag-item/0068": {
+      "state": "named",
+      "constant": "FeedbagAttributesDenied",
+      "value": "0068"
+    },
+    "types/feedbag-item/0069": {
+      "state": "named",
+      "constant": "FeedbagAttributesSwimIndex",
+      "value": "0069"
+    },
+    "types/feedbag-item/006A": {
+      "state": "named",
+      "constant": "FeedbagAttributesRecentBuddy",
+      "value": "006A"
+    },
+    "types/feedbag-item/006B": {
+      "state": "named",
+      "constant": "FeedbagAttributesAutoBot",
+      "value": "006B"
+    },
+    "types/feedbag-item/006D": {
+      "state": "named",
+      "constant": "FeedbagAttributesInteraction",
+      "value": "006D"
+    },
+    "types/feedbag-item/006F": {
+      "state": "named",
+      "constant": "FeedbagAttributesMegaBot",
+      "value": "006F"
+    },
+    "types/feedbag-item/00C8": {
+      "state": "named",
+      "constant": "FeedbagAttributesOrder",
+      "value": "00C8"
+    },
+    "types/feedbag-item/00C9": {
+      "state": "named",
+      "constant": "FeedbagAttributesBuddyPrefs",
+      "value": "00C9"
+    },
+    "types/feedbag-item/00CA": {
+      "state": "named",
+      "constant": "FeedbagAttributesPdMode",
+      "value": "00CA"
+    },
+    "types/feedbag-item/00CB": {
+      "state": "named",
+      "constant": "FeedbagAttributesPdMask",
+      "value": "00CB"
+    },
+    "types/feedbag-item/00CC": {
+      "state": "named",
+      "constant": "FeedbagAttributesPdFlags",
+      "value": "00CC"
+    },
+    "types/feedbag-item/00CD": {
+      "state": "named",
+      "constant": "FeedbagAttributesClientPrefs",
+      "value": "00CD"
+    },
+    "types/feedbag-item/00CE": {
+      "state": "named",
+      "constant": "FeedbagAttributesLanguage",
+      "value": "00CE"
+    },
+    "types/feedbag-item/00CF": {
+      "state": "named",
+      "constant": "FeedbagAttributesFishUri",
+      "value": "00CF"
+    },
+    "types/feedbag-item/00D0": {
+      "state": "named",
+      "constant": "FeedbagAttributesWirelessPdMode",
+      "value": "00D0"
+    },
+    "types/feedbag-item/00D1": {
+      "state": "named",
+      "constant": "FeedbagAttributesWirelessIgnoreMode",
+      "value": "00D1"
+    },
+    "types/feedbag-item/00D2": {
+      "state": "named",
+      "constant": "FeedbagAttributesFishPdMode",
+      "value": "00D2"
+    },
+    "types/feedbag-item/00D3": {
+      "state": "named",
+      "constant": "FeedbagAttributesFishIgnoreMode",
+      "value": "00D3"
+    },
+    "types/feedbag-item/00D4": {
+      "state": "named",
+      "constant": "FeedbagAttributesCreateTime",
+      "value": "00D4"
+    },
+    "types/feedbag-item/00D5": {
+      "state": "named",
+      "constant": "FeedbagAttributesBartInfo",
+      "value": "00D5"
+    },
+    "types/feedbag-item/00D6": {
+      "state": "named",
+      "constant": "FeedbagAttributesBuddyPrefsValid",
+      "value": "00D6"
+    },
+    "types/feedbag-item/00D7": {
+      "state": "named",
+      "constant": "FeedbagAttributesBuddyPrefs2",
+      "value": "00D7"
+    },
+    "types/feedbag-item/00D8": {
+      "state": "named",
+      "constant": "FeedbagAttributesBuddyPrefs2Valid",
+      "value": "00D8"
+    },
+    "types/feedbag-item/00D9": {
+      "state": "named",
+      "constant": "FeedbagAttributesBartList",
+      "value": "00D9"
+    },
+    "types/feedbag-item/012C": {
+      "state": "named",
+      "constant": "FeedbagAttributesArriveSound",
+      "value": "012C"
+    },
+    "types/feedbag-item/012D": {
+      "state": "named",
+      "constant": "FeedbagAttributesLeaveSound",
+      "value": "012D"
+    },
+    "types/feedbag-item/012E": {
+      "state": "named",
+      "constant": "FeedbagAttributesImage",
+      "value": "012E"
+    },
+    "types/feedbag-item/012F": {
+      "state": "named",
+      "constant": "FeedbagAttributesColorBg",
+      "value": "012F"
+    },
+    "types/feedbag-item/0130": {
+      "state": "named",
+      "constant": "FeedbagAttributesColorFg",
+      "value": "0130"
+    },
+    "types/feedbag-item/0131": {
+      "state": "named",
+      "constant": "FeedbagAttributesAlias",
+      "value": "0131"
+    },
+    "types/feedbag-item/0132": {
+      "state": "named",
+      "constant": "FeedbagAttributesPassword",
+      "value": "0132"
+    },
+    "types/feedbag-item/0133": {
+      "state": "named",
+      "constant": "FeedbagAttributesDisabled",
+      "value": "0133"
+    },
+    "types/feedbag-item/0134": {
+      "state": "named",
+      "constant": "FeedbagAttributesCollapsed",
+      "value": "0134"
+    },
+    "types/feedbag-item/0135": {
+      "state": "named",
+      "constant": "FeedbagAttributesUrl",
+      "value": "0135"
+    },
+    "types/feedbag-item/0136": {
+      "state": "named",
+      "constant": "FeedbagAttributesActiveList",
+      "value": "0136"
+    },
+    "types/feedbag-item/0137": {
+      "state": "named",
+      "constant": "FeedbagAttributesEmailAddr",
+      "value": "0137"
+    },
+    "types/feedbag-item/0138": {
+      "state": "named",
+      "constant": "FeedbagAttributesPhoneNumber",
+      "value": "0138"
+    },
+    "types/feedbag-item/0139": {
+      "state": "named",
+      "constant": "FeedbagAttributesCellPhoneNumber",
+      "value": "0139"
+    },
+    "types/feedbag-item/013A": {
+      "state": "named",
+      "constant": "FeedbagAttributesSmsPhoneNumber",
+      "value": "013A"
+    },
+    "types/feedbag-item/013B": {
+      "state": "named",
+      "constant": "FeedbagAttributesWireless",
+      "value": "013B"
+    },
+    "types/feedbag-item/013C": {
+      "state": "named",
+      "constant": "FeedbagAttributesNote",
+      "value": "013C"
+    },
+    "types/feedbag-item/013D": {
+      "state": "named",
+      "constant": "FeedbagAttributesAlertPrefs",
+      "value": "013D"
+    },
+    "types/feedbag-item/013E": {
+      "state": "named",
+      "constant": "FeedbagAttributesBudalertSound",
+      "value": "013E"
+    },
+    "types/feedbag-item/013F": {
+      "state": "named",
+      "constant": "FeedbagAttributesStockalertValue",
+      "value": "013F"
+    },
+    "types/feedbag-item/0140": {
+      "state": "named",
+      "constant": "FeedbagAttributesTpalertEditUrl",
+      "value": "0140"
+    },
+    "types/feedbag-item/0141": {
+      "state": "named",
+      "constant": "FeedbagAttributesTpalertDeleteUrl",
+      "value": "0141"
+    },
+    "types/feedbag-item/0142": {
+      "state": "named",
+      "constant": "FeedbagAttributesTpprovMorealertsUrl",
+      "value": "0142"
+    },
+    "types/feedbag-item/0143": {
+      "state": "named",
+      "constant": "FeedbagAttributesFish",
+      "value": "0143"
+    },
+    "types/feedbag-item/0145": {
+      "state": "named",
+      "constant": "FeedbagAttributesXunconfirmedxLastAccess",
+      "value": "0145"
+    },
+    "types/feedbag-item/0150": {
+      "state": "named",
+      "constant": "FeedbagAttributesImSent",
+      "value": "0150"
+    },
+    "types/feedbag-item/0151": {
+      "state": "named",
+      "constant": "FeedbagAttributesOnlineTime",
+      "value": "0151"
+    },
+    "types/feedbag-item/0152": {
+      "state": "named",
+      "constant": "FeedbagAttributesAwayMsg",
+      "value": "0152"
+    },
+    "types/feedbag-item/0153": {
+      "state": "named",
+      "constant": "FeedbagAttributesImReceived",
+      "value": "0153"
+    },
+    "types/feedbag-item/0154": {
+      "state": "named",
+      "constant": "FeedbagAttributesBuddyfeedView",
+      "value": "0154"
+    },
+    "types/feedbag-item/0158": {
+      "state": "named",
+      "constant": "FeedbagAttributesWorkPhoneNumber",
+      "value": "0158"
+    },
+    "types/feedbag-item/0159": {
+      "state": "named",
+      "constant": "FeedbagAttributesOtherPhoneNumber",
+      "value": "0159"
+    },
+    "types/feedbag-item/015F": {
+      "state": "named",
+      "constant": "FeedbagAttributesWebPdMode",
+      "value": "015F"
+    },
+    "types/feedbag-item/0167": {
+      "state": "named",
+      "constant": "FeedbagAttributesFirstCreationTimeXc",
+      "value": "0167"
+    },
+    "types/feedbag-item/016E": {
+      "state": "named",
+      "constant": "FeedbagAttributesPdModeXc",
+      "value": "016E"
+    },
+    "types/user-info": {
+      "state": "defined",
+      "struct": "TLVUserInfo",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "WarningLevel",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVBlock",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "types/user-info/0001": {
+      "state": "named",
+      "constant": "OServiceUserInfoUserFlags",
+      "value": "0001"
+    },
+    "types/user-info/0003": {
+      "state": "named",
+      "constant": "OServiceUserInfoSignonTOD",
+      "value": "0003"
+    },
+    "types/user-info/0004": {
+      "state": "named",
+      "constant": "OServiceUserInfoIdleTime",
+      "value": "0004"
+    },
+    "types/user-info/0005": {
+      "state": "named",
+      "constant": "OServiceUserInfoMemberSince",
+      "value": "0005"
+    },
+    "types/user-info/0006": {
+      "state": "named",
+      "constant": "OServiceUserInfoStatus",
+      "value": "0006"
+    },
+    "types/user-info/000A": {
+      "state": "named",
+      "constant": "OServiceUserInfoExternalIP",
+      "value": "000A"
+    },
+    "types/user-info/000C": {
+      "state": "named",
+      "constant": "OServiceUserInfoICQDC",
+      "value": "000C"
+    },
+    "types/user-info/000D": {
+      "state": "named",
+      "constant": "OServiceUserInfoOscarCaps",
+      "value": "000D"
+    },
+    "types/user-info/000F": {
+      "state": "named",
+      "constant": "OServiceUserInfoOnlineTime",
+      "value": "000F"
+    },
+    "types/user-info/0014": {
+      "state": "named",
+      "constant": "OServiceUserInfoMyInstanceNum",
+      "value": "0014"
+    },
+    "types/user-info/001D": {
+      "state": "named",
+      "constant": "OServiceUserInfoBARTInfo",
+      "value": "001D"
+    },
+    "types/user-info/001E": {
+      "state": "named",
+      "constant": "OServiceUserInfoMySubscriptions",
+      "value": "001E"
+    },
+    "types/user-info/0026": {
+      "state": "named",
+      "constant": "OServiceUserInfoSigTime",
+      "value": "0026"
+    },
+    "types/user-info/0028": {
+      "state": "named",
+      "constant": "OServiceUserInfoPrimaryInstance",
+      "value": "0028"
+    },
+    "types/user-info/100A": {
+      "state": "named",
+      "constant": "OServiceUserInfoExternalIPStr",
+      "value": "100A"
+    }
+  }
+}

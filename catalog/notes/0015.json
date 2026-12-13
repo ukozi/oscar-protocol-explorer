@@ -1,0 +1,396 @@
+{
+  "places": {
+    "0015/0002/meta-07D0-03EA": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 03EA"
+      }
+    },
+    "0015/0002/meta-07D0-03F3": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 03F3"
+      }
+    },
+    "0015/0002/meta-07D0-03FD": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 03FD"
+      }
+    },
+    "0015/0002/meta-07D0-0406": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0406"
+      }
+    },
+    "0015/0002/meta-07D0-040B": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 040B"
+      }
+    },
+    "0015/0002/meta-07D0-0410": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0410"
+      }
+    },
+    "0015/0002/meta-07D0-041A": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 041A"
+      }
+    },
+    "0015/0002/meta-07D0-0424": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0424"
+      }
+    },
+    "0015/0002/meta-07D0-04B2": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 04B2"
+      }
+    },
+    "0015/0002/meta-07D0-04BA": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 04BA"
+      }
+    },
+    "0015/0002/meta-07D0-04D0": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 04D0"
+      }
+    },
+    "0015/0002/meta-07D0-0515": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0515"
+      }
+    },
+    "0015/0002/meta-07D0-051F": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 051F"
+      }
+    },
+    "0015/0002/meta-07D0-0529": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0529"
+      }
+    },
+    "0015/0002/meta-07D0-0533": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0533"
+      }
+    },
+    "0015/0002/meta-07D0-055F": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 055F"
+      }
+    },
+    "0015/0002/meta-07D0-0569": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0569"
+      }
+    },
+    "0015/0002/meta-07D0-0573": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0573"
+      }
+    },
+    "0015/0002/meta-07D0-0654": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0654"
+      }
+    },
+    "0015/0002/meta-07D0-0758": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0758"
+      }
+    },
+    "0015/0002/meta-07D0-0898": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0898"
+      }
+    },
+    "0015/0002/meta-07D0-0A8C": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0A8C"
+      }
+    },
+    "0015/0002/meta-07D0-0A96": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0A96"
+      }
+    },
+    "0015/0002/meta-07D0-0AAA": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AAA"
+      }
+    },
+    "0015/0002/meta-07D0-0AB4": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AB4"
+      }
+    },
+    "0015/0002/meta-07D0-0AB9": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AB9"
+      }
+    },
+    "0015/0002/meta-07D0-0ABE": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0ABE"
+      }
+    },
+    "0015/0002/meta-07D0-0AC8": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AC8"
+      }
+    },
+    "0015/0002/meta-07D0-0ACD": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0ACD"
+      }
+    },
+    "0015/0002/meta-07D0-0AD2": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AD2"
+      }
+    },
+    "0015/0002/meta-07D0-0AD7": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0AD7"
+      }
+    },
+    "0015/0002/meta-07D0-0C3A": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0C3A"
+      }
+    },
+    "0015/0002/meta-07D0-0FA0": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0FA0"
+      }
+    },
+    "0015/0002/meta-07D0-0FD2": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07D0, 0FD2"
+      }
+    },
+    "0015/0003/meta-07DA-0064": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0064"
+      }
+    },
+    "0015/0003/meta-07DA-006E": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 006E"
+      }
+    },
+    "0015/0003/meta-07DA-0078": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0078"
+      }
+    },
+    "0015/0003/meta-07DA-0082": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0082"
+      }
+    },
+    "0015/0003/meta-07DA-0087": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0087"
+      }
+    },
+    "0015/0003/meta-07DA-008C": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 008C"
+      }
+    },
+    "0015/0003/meta-07DA-0096": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0096"
+      }
+    },
+    "0015/0003/meta-07DA-00A0": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00A0"
+      }
+    },
+    "0015/0003/meta-07DA-00C8": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00C8"
+      }
+    },
+    "0015/0003/meta-07DA-00D2": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00D2"
+      }
+    },
+    "0015/0003/meta-07DA-00DC": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00DC"
+      }
+    },
+    "0015/0003/meta-07DA-00E6": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00E6"
+      }
+    },
+    "0015/0003/meta-07DA-00EB": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00EB"
+      }
+    },
+    "0015/0003/meta-07DA-00F0": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00F0"
+      }
+    },
+    "0015/0003/meta-07DA-00FA": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 00FA"
+      }
+    },
+    "0015/0003/meta-07DA-0104": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0104"
+      }
+    },
+    "0015/0003/meta-07DA-010E": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 010E"
+      }
+    },
+    "0015/0003/meta-07DA-01A4": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 01A4"
+      }
+    },
+    "0015/0003/meta-07DA-01AE": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 01AE"
+      }
+    },
+    "0015/0003/meta-07DA-031E": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 031E"
+      }
+    },
+    "0015/0003/meta-07DA-08A2": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 08A2"
+      }
+    },
+    "0015/0003/meta-07DA-0C3F": {
+      "kind": "variant",
+      "selector": {
+        "field": "ReqType, ReqSubType",
+        "value": "07DA, 0C3F"
+      }
+    }
+  }
+}

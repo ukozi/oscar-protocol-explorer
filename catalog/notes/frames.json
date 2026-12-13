@@ -1,0 +1,16 @@
+{
+  "places": {
+    "frames/flap-data": {
+      "kind": "frame"
+    },
+    "frames/flap-keepalive": {
+      "kind": "frame"
+    },
+    "frames/flap-signoff": {
+      "kind": "frame"
+    },
+    "frames/flap-signon": {
+      "kind": "frame"
+    }
+  }
+}

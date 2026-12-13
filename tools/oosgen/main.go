@@ -27,11 +27,19 @@ func generate(catalog string) error {
 	if err := checkVersion(catalog, mod.Version); err != nil {
 		return err
 	}
+	maps, err := loadConstantMaps(catalog)
+	if err != nil {
+		return err
+	}
 	s, err := loadSource(mod.Dir)
 	if err != nil {
 		return err
 	}
-	return writeImplFiles(catalog, snacRecords(s))
+	recs, err := allRecords(s, maps)
+	if err != nil {
+		return err
+	}
+	return writeImplFiles(catalog, recs)
 }
 
 // checkVersion compares the version in go.mod with the one in manifest.json.
