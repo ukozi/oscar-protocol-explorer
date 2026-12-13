@@ -1,0 +1,67 @@
+import { existsSync, mkdtempSync, readdirSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { fetchPage, type Transport } from '../src/fetch';
+
+const PAGE = 'https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/EXAMPLE__THING';
+const TS = '20240101000000';
+const OFFLINE = '<html><head><title>Internet Archive: Temporarily Offline</title></head>'
+  + '<body><h1>Temporarily Offline</h1><p>Internet Archive is down for a while.</p></body></html>';
+
+function serve(body: string, status = 200) {
+  const calls: { url: string; headers: Record<string, string> }[] = [];
+  const transport: Transport = async (url, headers) => {
+    calls.push({ url, headers });
+    return { status, body };
+  };
+  return { calls, transport };
+}
+
+function files(dir: string): string[] {
+  return existsSync(dir) ? readdirSync(dir, { recursive: true, withFileTypes: true }).filter((d) => d.isFile()).map((d) => d.name) : [];
+}
+
+const cache = () => join(mkdtempSync(join(tmpdir(), 'fetch-')), '.cache');
+
+describe('fetchPage', () => {
+  it('reads the capture from the archive and makes no request the second time', async () => {
+    const { calls, transport } = serve('<div id="mw-content-text">page</div>');
+    const opts = { cacheDir: cache(), transport, gapMs: 0, marker: 'mw-content-text' };
+    expect(await fetchPage(PAGE, TS, opts)).toBe('<div id="mw-content-text">page</div>');
+    expect(await fetchPage(PAGE, TS, opts)).toBe('<div id="mw-content-text">page</div>');
+    expect(calls.map((c) => c.url)).toEqual([`https://web.archive.org/web/${TS}id_/${PAGE}`]);
+    expect(calls[0].headers['user-agent']).toBe('oscar-protocol-explorer-tools');
+  });
+
+  it('rejects the offline page and leaves no cache file', async () => {
+    const dir = cache();
+    const { transport } = serve(OFFLINE);
+    await expect(fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0 })).rejects.toThrow(/temporarily offline/);
+    expect(files(dir)).toEqual([]);
+  });
+
+  it('rejects a status other than 200 and leaves no cache file', async () => {
+    const dir = cache();
+    const { transport } = serve('<div id="mw-content-text">gone</div>', 404);
+    await expect(fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0 })).rejects.toThrow(`${PAGE}: HTTP 404`);
+    expect(files(dir)).toEqual([]);
+  });
+
+  it('rejects a capture without the marker and leaves no cache file', async () => {
+    const dir = cache();
+    const { transport } = serve('<html><body>Bad gateway</body></html>');
+    await expect(fetchPage(PAGE, TS, { cacheDir: dir, transport, gapMs: 0, marker: 'mw-content-text' }))
+      .rejects.toThrow(/no "mw-content-text"/);
+    expect(files(dir)).toEqual([]);
+  });
+
+  it('waits the gap between two network requests', async () => {
+    const { transport } = serve('page');
+    const opts = { cacheDir: cache(), transport, gapMs: 120 };
+    await fetchPage(`${PAGE}_ONE`, TS, opts);
+    const start = Date.now();
+    await fetchPage(`${PAGE}_TWO`, TS, opts);
+    expect(Date.now() - start).toBeGreaterThanOrEqual(110);
+  });
+});

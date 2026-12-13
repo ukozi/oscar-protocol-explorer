@@ -8,7 +8,8 @@
     "test": "vitest run",
     "check": "tsx tools/src/check.ts",
     "build": "tsx tools/src/build.ts",
-    "generate": "cd tools/oosgen && go run . generate ../../catalog"
+    "generate": "cd tools/oosgen && go run . generate ../../catalog",
+    "import": "tsx tools/src/import/run.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
