@@ -1,60 +1,60 @@
 # oscar-protocol-explorer
 
-A catalog of the OSCAR protocol in JSON. For each food group, SNAC, TLV, shared type and frame, it records what three protocol documents say, what Open OSCAR Server does, and a short summary in the catalog's own words. `npm run build` merges the layers into one file, `dist/catalog.json`.
+Documentation and notes for each food group, SNAC, TLV, shared type and frame in the OSCAR protocol, wherever documentation could be found. Each entry also shows its implementation status in Open OSCAR Server (OOS) and a short summary. `npm run build` merges everything into `dist/catalog.json`.
 
 ## Layout
 
-The data is in `catalog/`. Each layer has one file per food group, keyed by place id.
+Everything is in `catalog/`, with one file per food group in each folder.
 
-| Path | Holds | Written by |
+| Path | What's in it | Who edits it |
 |---|---|---|
-| `catalog/manifest.json` | The sources and implementations, with the archive capture of each page that was read | Importers, by hand |
-| `catalog/sources/aol/` | The records of AOL's document | Importer, then pull requests |
-| `catalog/sources/iserverd/` | The records of the IServerd pages | Importer, then pull requests |
-| `catalog/sources/nina/` | The records of the NINA wiki | Importer, then pull requests |
-| `catalog/implementations/open-oscar-server/` | What Open OSCAR Server does at the pinned release | Generator only |
+| `catalog/manifest.json` | The sources and implementations, with the archived copy of each page | Importers and hand edits |
+| `catalog/sources/aol/` | What AOL's documentation says | Importer, then pull requests |
+| `catalog/sources/iserverd/` | What the IServerd pages say | Importer, then pull requests |
+| `catalog/sources/nina/` | What the NINA wiki says | Importer, then pull requests |
+| `catalog/implementations/open-oscar-server/` | What OOS does at the pinned release | Generated, don't edit by hand |
 | `catalog/notes/` | Summaries, review marks, example values, constant maps, shared types and corrections | Pull requests |
 
-A source record holds names, numbers, directions, field lists and links. It holds no text copied from the source.
+Source records keep names, numbers, directions, field lists and links. No text is copied from the sources.
 
-`schema/` has a JSON Schema for each kind of file and for the merged catalog. `tools/src/` has the importers, the check and the build. `tools/oosgen/` has the generator, which reads the server's Go source with the Go parser and encodes the examples with the server's own encoder.
+`schema/` has a JSON Schema for each kind of file and for the merged catalog. `tools/src/` has the importers, the checks and the build. `tools/oosgen/` is the OOS generator: it reads the server's Go source and encodes the examples with the server's own encoder.
 
 ## Place ids
 
-A place id is a path. Number segments are four uppercase hex digits.
+Every entry has an id shaped like a path, with numbers written as four uppercase hex digits.
 
 - `oscar` is the root.
-- `0004` is a food group, `0004/0006` a SNAC, `0004/0006/0002` a TLV of that SNAC.
-- `types/user-info` is a type that several SNACs share, and `types/user-info/0001` a TLV of it.
+- `0004` is a food group, `0004/0006` a SNAC in it, `0004/0006/0002` a TLV in that SNAC.
+- `types/user-info` is a type several SNACs share, and `types/user-info/0001` one of its TLVs.
 - `frames/flap-signon` is a FLAP frame.
-- `0015/0002/meta-07D0-04B2` is a variant: a layout of a SNAC that a field value selects.
+- `0015/0002/meta-07D0-04B2` is a variant, a different layout of a SNAC picked by a field value.
 
 ## Sources
 
-| Source | Where it lives |
+| Source | Address |
 |---|---|
-| AOL, "OSCAR Protocol" (2008) | `http://dev.aol.com/aim/oscar/`, read from the Internet Archive |
-| IServerd, "OSCAR protocol pages", Aleksandr Shutko (2005) | `http://iserverd.khstu.ru/oscar/`, read from the Internet Archive |
-| NINA wiki, OSCAR protocol (2024) | `https://wiki.nina.chat/wiki/Protocols/OSCAR`, read from the Internet Archive |
+| AOL, "OSCAR Protocol" (2008) | `http://dev.aol.com/aim/oscar/` |
+| IServerd, "OSCAR protocol pages", Aleksandr Shutko (2005) | `http://iserverd.khstu.ru/oscar/` |
+| NINA wiki, OSCAR protocol (2024) | `https://wiki.nina.chat/wiki/Protocols/OSCAR` |
 | Open OSCAR Server | `https://github.com/mk6i/open-oscar-server`, release v0.25.0 |
 
-`catalog/manifest.json` gives the archive capture of every page.
+The three documents were read from the Internet Archive. `catalog/manifest.json` links the capture of every page.
 
 ## Commands
 
-Node 22 and npm. Go only for the generator; `tools/oosgen/go.mod` names the Go version, and Go downloads it.
+You need Node 22 and npm. Go is only needed for the generator. `tools/oosgen/go.mod` names the version, and Go downloads it for you.
 
-| Command | Does |
+| Command | What it does |
 |---|---|
 | `npm ci` | Installs the tools |
-| `npm test` | Runs the tests of the tools |
-| `npm run check` | Checks every file against its schema, every place id, every example and every reference |
-| `npm run check -- --base <dir>` | Also fails when a place or a source record in `<dir>` is gone and `notes` does not list it as removed |
-| `npm run generate` | Writes Open OSCAR Server's records and examples from the pinned release |
-| `npm run check:generated` | Fails when a generated file differs from a fresh run of the generator |
-| `npm run build` | Merges the layers into `dist/catalog.json` |
-| `npm run import -- <aol\|iserverd\|nina>` | Imports a source into `.cache/out` and prints the difference. Add `--write` to replace the files in `catalog/` |
+| `npm test` | Runs the tool tests |
+| `npm run check` | Checks every file against its schema, plus every id, example and reference |
+| `npm run check -- --base <dir>` | The same, and also fails if an entry or source record in `<dir>` is gone without a removal note in `notes` |
+| `npm run generate` | Regenerates the OOS records and examples from the pinned release |
+| `npm run check:generated` | Fails if a generated file doesn't match a fresh run |
+| `npm run build` | Builds `dist/catalog.json` |
+| `npm run import -- <aol\|iserverd\|nina>` | Imports a source into `.cache/out` and shows what changed. Add `--write` to update `catalog/` |
 
 ## License
 
-MIT. See `LICENSE`. The documents belong to their authors. The catalog records facts about them and links to them.
+MIT, see `LICENSE`. The documents belong to their authors. This catalog records facts about them and links to them.
