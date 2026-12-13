@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "test": "vitest run",
+    "test": "vitest run --dir tools/test",
     "check": "tsx tools/src/check.ts",
     "build": "tsx tools/src/build.ts",
     "check:generated": "tsx tools/src/generated.ts",
