@@ -7,7 +7,7 @@
       "value": "0017"
     },
     "0017/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "BUCPErr",
       "value": "0001"
     },

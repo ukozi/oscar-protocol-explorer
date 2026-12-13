@@ -198,7 +198,8 @@ func serviceCall(body []ast.Stmt) string {
 }
 
 // sentFrames reads the literals wire.SNACFrame{FoodGroup: wire.F, SubGroup: wire.S}.
-func (s *Source) sentFrames(fgOf map[string]string) []route {
+// anyErr is true when a literal has SubGroup 1 and a FoodGroup that is not a wire constant.
+func (s *Source) sentFrames(fgOf map[string]string) (out []route, anyErr bool) {
 	files := append([]*ast.File{}, s.FoodGroup...)
 	names := make([]string, 0, len(s.Oscar))
 	for n := range s.Oscar {
@@ -208,7 +209,6 @@ func (s *Source) sentFrames(fgOf map[string]string) []route {
 	for _, n := range names {
 		files = append(files, s.Oscar[n])
 	}
-	var out []route
 	for _, f := range files {
 		ast.Inspect(f, func(n ast.Node) bool {
 			lit, ok := n.(*ast.CompositeLit)
@@ -216,6 +216,7 @@ func (s *Source) sentFrames(fgOf map[string]string) []route {
 				return true
 			}
 			var fg, sub string
+			var fgExpr, subExpr ast.Expr
 			for _, e := range lit.Elts {
 				kv, ok := e.(*ast.KeyValueExpr)
 				if !ok {
@@ -223,10 +224,13 @@ func (s *Source) sentFrames(fgOf map[string]string) []route {
 				}
 				switch kv.Key.(*ast.Ident).Name {
 				case "FoodGroup":
-					fg = wireName(kv.Value)
+					fg, fgExpr = wireName(kv.Value), kv.Value
 				case "SubGroup":
-					sub = wireName(kv.Value)
+					sub, subExpr = wireName(kv.Value), kv.Value
 				}
+			}
+			if fgExpr != nil && fg == "" && intLit(subExpr) == 1 {
+				anyErr = true
 			}
 			if fg == "" {
 				fg = fgOf[sub]
@@ -237,7 +241,20 @@ func (s *Source) sentFrames(fgOf map[string]string) []route {
 			return true
 		})
 	}
-	return out
+	return out, anyErr
+}
+
+// intLit gives the value of an integer literal, else -1.
+func intLit(e ast.Expr) int64 {
+	lit, ok := e.(*ast.BasicLit)
+	if !ok || lit.Kind != token.INT {
+		return -1
+	}
+	v, err := strconv.ParseInt(lit.Value, 0, 64)
+	if err != nil {
+		return -1
+	}
+	return v
 }
 
 // oscarTag gives the oscar key of a field tag.
@@ -346,7 +363,8 @@ func snacRecords(s *Source) map[string]ImplRecord {
 		}
 	}
 	sent := map[string]bool{}
-	for _, r := range s.sentFrames(fgOf) {
+	frames, anyErr := s.sentFrames(fgOf)
+	for _, r := range frames {
 		id := snacID(s.value(r.fg), s.value(r.sub))
 		name(id, r.sub)
 		sent[id] = true
@@ -367,6 +385,9 @@ func snacRecords(s *Source) map[string]ImplRecord {
 		ids[id] = true
 	}
 	for id := range ids {
+		if anyErr && strings.HasSuffix(id, "/0001") {
+			sent[id] = true
+		}
 		r := ImplRecord{State: "defined"}
 		if h, ok := handled[id]; ok {
 			r.State, r.Handler = "handled", h

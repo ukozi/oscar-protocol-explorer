@@ -7,7 +7,7 @@
       "value": "0018"
     },
     "0018/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "AlertErr",
       "value": "0001"
     },

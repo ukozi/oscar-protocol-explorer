@@ -90,7 +90,7 @@ func TestSnacRecordsSharedNumber(t *testing.T) {
 func TestSnacRecordsBlockConstants(t *testing.T) {
 	recs := snacRecords(mustLoad(t))
 	for id, want := range map[string]ImplRecord{
-		"0005/0001": {State: "defined", Constant: "AdvertErr", Value: "0001"},
+		"0005/0001": {State: "sent", Constant: "AdvertErr", Value: "0001"},
 		"0005/0002": {State: "defined", Constant: "AdvertAdsQuery", Value: "0002"},
 		"0005/0003": {State: "defined", Constant: "AdvertAdsReply", Value: "0003"},
 		"0008/0002": {State: "defined", Constant: "PopupDisplay", Value: "0002"},
@@ -132,6 +132,24 @@ func TestSnacRecordsNestedTags(t *testing.T) {
 		}
 		if !found {
 			t.Errorf("%s: no field %s", id, want.Name)
+		}
+	}
+}
+
+// The server answers a SNAC that has no route with subgroup 1 of its food group.
+func TestSnacRecordsErrorSent(t *testing.T) {
+	recs := snacRecords(mustLoad(t))
+	for _, id := range []string{"0003/0001", "0017/0001", "0018/0001"} {
+		if r := recs[id]; r.State != "sent" {
+			t.Errorf("%s: state %q, want sent", id, r.State)
+		}
+	}
+	if r := recs["0003/0001"]; r.Constant != "BuddyErr" {
+		t.Errorf("0003/0001: constant %q", r.Constant)
+	}
+	for id, r := range recs {
+		if r.State == "defined" && strings.HasSuffix(id, "/0001") && len(id) == 9 {
+			t.Errorf("%s: an error SNAC is defined", id)
 		}
 	}
 }

@@ -7,7 +7,7 @@
       "value": "000C"
     },
     "000C/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "TranslateErr",
       "value": "0001"
     },

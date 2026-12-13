@@ -7,7 +7,7 @@
       "value": "0010"
     },
     "0010/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "BARTErr",
       "value": "0001"
     },

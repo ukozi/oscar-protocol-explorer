@@ -7,7 +7,7 @@
       "value": "000B"
     },
     "000B/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "StatsErr",
       "value": "0001"
     },

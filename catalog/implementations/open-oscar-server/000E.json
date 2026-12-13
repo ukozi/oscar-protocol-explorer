@@ -7,7 +7,7 @@
       "value": "000E"
     },
     "000E/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ChatErr",
       "value": "0001"
     },

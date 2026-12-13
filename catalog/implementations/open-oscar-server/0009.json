@@ -7,7 +7,7 @@
       "value": "0009"
     },
     "0009/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "PermitDenyErr",
       "value": "0001"
     },

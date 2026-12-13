@@ -7,7 +7,7 @@
       "value": "000F"
     },
     "000F/0001": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ODirErr",
       "value": "0001"
     },
