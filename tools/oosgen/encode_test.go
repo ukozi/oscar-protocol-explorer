@@ -126,8 +126,22 @@ func TestEncodeFrame(t *testing.T) {
 	if got := strings.Join(e.Bytes, " "); got != "2a 01 00 01 00 0a 00 00 00 01 00 06 00 02 0a 0b" {
 		t.Errorf("bytes: got %s", got)
 	}
-	if got := spans(e, 3); !reflect.DeepEqual(got, [][2]int{{6, 4}, {10, 6}}) {
-		t.Errorf("layer 3: got %v", got)
+	want := map[int][][2]int{1: {{0, 1}, {1, 1}, {2, 2}, {4, 2}}, 2: {{6, 10}}, 3: {{6, 4}, {10, 6}}}
+	for layer, w := range want {
+		if got := spans(e, layer); !reflect.DeepEqual(got, w) {
+			t.Errorf("layer %d: got %v, want %v", layer, got, w)
+		}
+	}
+
+	e, err = encodeExample("frames/flap-signoff", NoteExample{Title: "Sign off", Values: json.RawMessage(`{}`)}, recs, placesOf(recs))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := strings.Join(e.Bytes, " "); got != "2a 04 00 01 00 00" {
+		t.Errorf("sign-off bytes: got %s", got)
+	}
+	if got := spans(e, 2); got != nil {
+		t.Errorf("sign-off layer 2: got %v", got)
 	}
 }
 

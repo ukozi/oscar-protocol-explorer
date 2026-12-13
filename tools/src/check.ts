@@ -83,7 +83,7 @@ export function check(dir: string, opts: { base?: string } = {}): string[] {
     if (f.kind === 'implementation') {
       for (const [id, rec] of Object.entries<any>(f.data?.places ?? {})) {
         if (!rec?.example) continue;
-        for (const m of checkExample(rec.example)) failures.push(`${f.rel}: ${id}: example: ${m}`);
+        for (const m of checkExample(rec.example, id.startsWith('frames/'))) failures.push(`${f.rel}: ${id}: example: ${m}`);
         for (const s of rec.example.segments ?? []) if (s.place) missing(f.rel, id, 'example segment place', s.place);
       }
     } else if (f.kind === 'notes') {

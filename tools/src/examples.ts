@@ -19,18 +19,21 @@ function noun(list: number[]): string {
 }
 
 // Returns a list of failures. Layer 1 is the FLAP header, layer 2 the SNAC header and one segment for the body, layer 3 the body.
-export function checkExample(e: Example): string[] {
+// A frame has no SNAC header: layer 2 is only one segment for the payload, and layer 3 starts at byte 6.
+export function checkExample(e: Example, frame = false): string[] {
   const out: string[] = [];
   e.bytes.forEach((b, i) => {
     if (!/^[0-9a-f]{2}$/.test(b)) out.push(`byte ${i} is not two lowercase hex digits`);
   });
   const size = e.bytes.length;
-  if (size < HEADERS) {
-    out.push(`the packet has ${size} bytes and the two headers need ${HEADERS}`);
+  const head = frame ? FLAP : HEADERS;
+  const body = frame ? 'payload' : 'body';
+  if (size < head) {
+    out.push(`the packet has ${size} bytes and ${frame ? 'the FLAP header needs' : 'the two headers need'} ${head}`);
     return out;
   }
 
-  const spans: Record<number, [number, number]> = { 1: [0, FLAP], 2: [FLAP, HEADERS], 3: [HEADERS, size] };
+  const spans: Record<number, [number, number]> = { 1: [0, FLAP], 2: [FLAP, head], 3: [head, size] };
   const count: Record<number, number[]> = {};
   for (const layer of [1, 2, 3]) count[layer] = new Array(spans[layer][1] - spans[layer][0]).fill(0);
 
@@ -41,16 +44,17 @@ export function checkExample(e: Example): string[] {
       out.push(`segment "${s.label}" is in layer ${s.layer}; layers start at 1`);
     } else if (end > size) {
       out.push(`layer ${s.layer}: segment "${s.label}" runs past the end of the packet`);
-    } else if (s.layer === 2 && s.offset === HEADERS && end === size && size > HEADERS) {
+    } else if (s.layer === 2 && s.offset === head && end === size && size > head) {
       bodies++;
     } else if (s.layer <= 3) {
       const [from, to] = spans[s.layer];
-      if (s.offset < from || end > to) out.push(`layer ${s.layer}: segment "${s.label}" is outside bytes ${from} to ${to - 1}`);
+      if (from === to) out.push(`layer ${s.layer}: segment "${s.label}" is not the whole ${body}`);
+      else if (s.offset < from || end > to) out.push(`layer ${s.layer}: segment "${s.label}" is outside bytes ${from} to ${to - 1}`);
       else for (let i = s.offset; i < end; i++) count[s.layer][i - from]++;
     }
   }
 
-  if (bodies > 1) out.push(`layer 2: ${bodies} segments cover the body`);
+  if (bodies > 1) out.push(`layer 2: ${bodies} segments cover the ${body}`);
 
   for (const layer of [1, 2, 3]) {
     const from = spans[layer][0];

@@ -21,6 +21,7 @@ type NoteExample struct {
 
 // encodeExample encodes the example of a SNAC or a frame with the server's encoder.
 // Layer 1 is the FLAP header, layer 2 the SNAC header and the body, layer 3 the body fields.
+// A frame has no SNAC header: layer 2 is the payload.
 func encodeExample(id string, ex NoteExample, recs map[string]ImplRecord, places map[string]bool) (*Example, error) {
 	e, err := encode(id, ex, recs, places)
 	if err != nil {

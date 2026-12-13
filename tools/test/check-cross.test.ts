@@ -34,6 +34,15 @@ function example(): Example {
   };
 }
 
+// The sign-on frame of the encoder test: version 1 and TLV 0006 0a0b.
+function frame(): Example {
+  return {
+    title: 'A frame', note: null, builtFrom: 'open-oscar-server',
+    bytes: '2a 01 00 01 00 0a 00 00 00 01 00 06 00 02 0a 0b'.split(' '),
+    segments: [seg(0, 1, 1), seg(1, 1, 1), seg(2, 2, 1), seg(4, 2, 1), seg(6, 10, 2), seg(6, 4, 3), seg(10, 6, 3)],
+  };
+}
+
 const IMPL = 'implementations/open-oscar-server/00F0.json';
 const exampleOf = (j: any) => j.places['00F0/0001'].example;
 
@@ -118,6 +127,43 @@ describe('checkExample', () => {
     expect(out[0]).toContain('byte 3');
   });
 
+  it('passes a frame with a payload', () => {
+    expect(checkExample(frame(), true)).toEqual([]);
+  });
+
+  it('passes a frame with no payload', () => {
+    const e = frame();
+    e.bytes = ['2a', '04', '00', '01', '00', '00'];
+    e.segments = e.segments.filter((s) => s.layer === 1);
+    expect(checkExample(e, true)).toEqual([]);
+  });
+
+  it('reports a frame layer-2 segment that is not the whole payload', () => {
+    const e = frame();
+    e.segments[4] = seg(6, 4, 2);
+    const out = checkExample(e, true);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('layer 2');
+  });
+
+  it('reports a frame payload byte in no segment', () => {
+    const e = frame();
+    e.segments.pop();
+    const out = checkExample(e, true);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('layer 3');
+    expect(out[0]).toContain('bytes 10 to 15');
+  });
+
+  it('reports a frame shorter than the FLAP header', () => {
+    const e = frame();
+    e.bytes = e.bytes.slice(0, 4);
+    e.segments = [];
+    const out = checkExample(e, true);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('needs 6');
+  });
+
   it('reports a segment that runs past the packet', () => {
     const e = example();
     e.segments.push(seg(14, 4, 4));
@@ -180,6 +226,21 @@ describe('check, cross-file rules', () => {
     expect(out).toHaveLength(1);
     expect(out[0]).toContain('00F0/0003/ch-0001');
     expect(out[0]).toContain('selector');
+  });
+
+  it('checks a frame example with the frame layers', () => {
+    const dir = copy();
+    const rel = 'implementations/open-oscar-server/frames.json';
+    const record = { state: 'handled', constant: 'FLAPFrameSignon', value: '0001', example: frame() };
+    writeFileSync(join(dir, rel), JSON.stringify({ implementation: 'open-oscar-server', places: { 'frames/flap-signon': record } }, null, 2) + '\n');
+    expect(check(dir)).toEqual([]);
+
+    edit(dir, rel, (j) => { j.places['frames/flap-signon'].example.segments.pop(); });
+    const out = check(dir);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain(rel);
+    expect(out[0]).toContain('frames/flap-signon');
+    expect(out[0]).toContain('bytes 10 to 15');
   });
 
   it('reports a constant map under a place that does not exist', () => {
