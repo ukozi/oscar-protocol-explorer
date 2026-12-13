@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import http from 'node:http';
 import https from 'node:https';
 import { join } from 'node:path';
+import { brotliDecompressSync, gunzipSync, inflateSync } from 'node:zlib';
 
 type Response = { status: number; body: string };
 export type Transport = (url: string, headers: Record<string, string>) => Promise<Response>;
@@ -19,6 +20,8 @@ export interface FetchOptions {
 const USER_AGENT = 'oscar-protocol-explorer-tools';
 const ARCHIVE = 'https://web.archive.org/web/';
 
+const DECODE: Record<string, (b: Buffer) => Buffer> = { gzip: gunzipSync, deflate: inflateSync, br: brotliDecompressSync };
+
 // Sends only the given headers. The archive blocks the headers that fetch adds.
 function get(url: string, headers: Record<string, string>, redirects: number): Promise<Response> {
   return new Promise((resolve, reject) => {
@@ -31,7 +34,15 @@ function get(url: string, headers: Record<string, string>, redirects: number): P
       }
       const chunks: Buffer[] = [];
       res.on('data', (c: Buffer) => chunks.push(c));
-      res.on('end', () => resolve({ status: res.statusCode ?? 0, body: Buffer.concat(chunks).toString('utf8') }));
+      res.on('end', () => {
+        try {
+          const raw = Buffer.concat(chunks);
+          const decode = DECODE[res.headers['content-encoding'] ?? ''] ?? ((b: Buffer) => b);
+          resolve({ status: res.statusCode ?? 0, body: decode(raw).toString('utf8') });
+        } catch (e) {
+          reject(e);
+        }
+      });
       res.on('error', reject);
     });
     req.on('error', reject);

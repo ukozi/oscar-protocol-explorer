@@ -1,6 +1,7 @@
 import { existsSync, mkdtempSync, readdirSync } from 'node:fs';
 import { createServer, type IncomingHttpHeaders } from 'node:http';
 import type { AddressInfo } from 'node:net';
+import { gzipSync } from 'node:zlib';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -86,6 +87,19 @@ describe('httpGet', () => {
         expect(h['user-agent']).toBe('oscar-protocol-explorer-tools');
         expect(h['sec-fetch-mode']).toBeUndefined();
       }
+    } finally {
+      server.close();
+    }
+  });
+
+  it('decodes a gzip body', async () => {
+    const server = createServer((_req, res) => {
+      res.writeHead(200, { 'content-encoding': 'gzip' }).end(gzipSync('page'));
+    });
+    await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
+    const { port } = server.address() as AddressInfo;
+    try {
+      expect(await httpGet(`http://127.0.0.1:${port}/`, {})).toEqual({ status: 200, body: 'page' });
     } finally {
       server.close();
     }
