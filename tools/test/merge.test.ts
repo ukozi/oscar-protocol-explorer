@@ -130,9 +130,22 @@ describe('buildCatalog', () => {
     expect(place('00F0/0003').differences).toEqual([]);
   });
 
-  it('ignores the IServerd label and a leading food group name when comparing names', () => {
-    expect(place('00F0/0001').differences.some((d) => d.aspect === 'name')).toBe(false);
-    expect(place('00F0/0003').differences).toEqual([]);
+  it('ignores the IServerd label when comparing names', () => {
+    const layers = loadLayers('tools/test/fixtures/mini');
+    layers.sources.iserverd['00F0/0001'].label = 'Completely different label';
+    const aspects = buildCatalog(layers).places['00F0/0001'].differences.map((d) => d.aspect);
+    expect(aspects).not.toContain('name');
+  });
+
+  it('ignores a leading food group name when comparing names', () => {
+    const layers = loadLayers('tools/test/fixtures/mini');
+    layers.sources.nina['00F0/0003'] = { ...layers.sources.nina['00F0/0004'], name: 'EXAMPLE__X' };
+    layers.implementations['open-oscar-server']['00F0/0003'] = { state: 'defined', constant: 'X' };
+    const aspects = buildCatalog(layers).places['00F0/0003'].differences.map((d) => d.aspect);
+    expect(aspects).not.toContain('name');
+    layers.implementations['open-oscar-server']['00F0/0003'] = { state: 'defined', constant: 'Y' };
+    const names = buildCatalog(layers).places['00F0/0003'].differences.find((d) => d.aspect === 'name');
+    expect(names?.values).toEqual({ nina: 'EXAMPLE__X', 'open-oscar-server': 'Y' });
   });
 
   it('counts SNACs and server states for a food group and for the root', () => {
