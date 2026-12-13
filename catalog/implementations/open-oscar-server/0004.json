@@ -993,7 +993,7 @@
             "layer": 4,
             "label": "USER_FLAGS",
             "value": "0x0010",
-            "place": null
+            "place": "types/user-info/0001"
           },
           {
             "offset": 46,

@@ -275,7 +275,7 @@ func (w *walker) tlv(nd tlvNode, off, layer int, under string) error {
 			off += 4 + len(in.value)
 		}
 	case nd.st.IsValid():
-		if _, err := w.fields(nd.st, nd.raw, off, layer+1, id); err != nil {
+		if _, err := w.fields(nd.st, nd.raw, off, layer+1, typePlace(nd.st.Type(), id)); err != nil {
 			return err
 		}
 	}
@@ -297,7 +297,7 @@ func (w *walker) parts(f reflect.StructField, v reflect.Value, raw any, n, off, 
 			return err
 		}
 		w.prefix(off, n-plain, layer, string(f.Tag), 0, plain)
-		_, err = w.fields(v, raw, off+n-plain, layer, under)
+		_, err = w.fields(v, raw, off+n-plain, layer, typePlace(v.Type(), under))
 		return err
 	case v.Kind() == reflect.Slice && v.Type().Elem().Kind() == reflect.Struct:
 		list, _ := raw.([]any)
@@ -312,6 +312,7 @@ func (w *walker) parts(f reflect.StructField, v reflect.Value, raw any, n, off, 
 		}
 		w.prefix(off, n-total, layer, string(f.Tag), v.Len(), total)
 		off += n - total
+		under = typePlace(v.Type().Elem(), under)
 		for i, s := range sizes {
 			var item any
 			if i < len(list) {
@@ -325,6 +326,19 @@ func (w *walker) parts(f reflect.StructField, v reflect.Value, raw any, n, off, 
 		}
 	}
 	return nil
+}
+
+// typePlace gives the place of a shared type t, else under.
+func typePlace(t reflect.Type, under string) string {
+	if t.PkgPath() != reflect.TypeFor[wire.SNACFrame]().PkgPath() {
+		return under
+	}
+	for id, name := range sharedTypes {
+		if t.Name() == name {
+			return id
+		}
+	}
+	return under
 }
 
 // prefix maps a count or length prefix of n bytes.

@@ -184,3 +184,32 @@ func TestGenerateBadExample(t *testing.T) {
 		t.Error("generate wrote files before it failed")
 	}
 }
+
+// A TLV of a shared type links to the place under the type, not under the SNAC.
+func TestEncodeSharedTypeTLV(t *testing.T) {
+	recs := catalogRecords(t)
+	values := `{
+  "Cookie": "0x1d6be0477a3c9f52",
+  "ChannelID": 1,
+  "TLVUserInfo": {
+    "ScreenName": "breezyBob",
+    "WarningLevel": 0,
+    "TLVBlock": [ { "tag": "0003", "uint32": 1000 } ]
+  },
+  "TLVRestBlock": [ { "tag": "0003" } ]
+}`
+	ex := NoteExample{Title: "An IM", Struct: "SNAC_0x04_0x07_ICBMChannelMsgToClient", Values: json.RawMessage(values)}
+	e, err := encodeExample("0004/0007", ex, recs, placesOf(recs))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var got []string
+	for _, s := range e.Segments {
+		if s.Place != nil && strings.HasSuffix(*s.Place, "/0003") {
+			got = append(got, *s.Place)
+		}
+	}
+	if want := []string{"types/user-info/0003", "0004/0007/0003"}; !reflect.DeepEqual(got, want) {
+		t.Errorf("places: got %v, want %v", got, want)
+	}
+}

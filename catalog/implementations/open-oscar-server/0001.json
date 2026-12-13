@@ -1325,7 +1325,7 @@
             "layer": 5,
             "label": "USER_FLAGS",
             "value": "0x0010",
-            "place": null
+            "place": "types/user-info/0001"
           },
           {
             "offset": 38,
@@ -1333,7 +1333,7 @@
             "layer": 5,
             "label": "STATUS",
             "value": "0x00000000",
-            "place": null
+            "place": "types/user-info/0006"
           },
           {
             "offset": 46,
@@ -1341,7 +1341,7 @@
             "layer": 5,
             "label": "SIGNON_TOD",
             "value": "0x6B1C0B40",
-            "place": null
+            "place": "types/user-info/0003"
           }
         ]
       }

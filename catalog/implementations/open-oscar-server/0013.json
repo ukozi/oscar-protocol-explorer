@@ -655,7 +655,7 @@
             "layer": 5,
             "label": "ORDER",
             "value": "00 01",
-            "place": null
+            "place": "types/feedbag-item/00C8"
           },
           {
             "offset": 42,
