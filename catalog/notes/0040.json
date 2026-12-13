@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0040": {
+      "summary": "NINA lists this food group as pending, with an error SNAC only.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists this food group with the status Pending and one error SNAC."
+        }
+      ]
+    }
+  }
+}

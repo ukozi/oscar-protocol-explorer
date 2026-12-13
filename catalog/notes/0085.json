@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0085": {
+      "summary": "Broadcast messages that the server sends to many users. Only IServerd lists this food group.",
+      "cites": [
+        {
+          "source": "iserverd",
+          "note": "Lists this food group as the broadcast service, with three SNACs."
+        }
+      ]
+    }
+  }
+}

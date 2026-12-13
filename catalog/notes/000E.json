@@ -1,5 +1,8 @@
 {
   "places": {
+    "000E": {
+      "summary": "Messages and members inside one chat room, on a connection of its own."
+    },
     "000E/0003": {
       "uses": [
         "types/user-info"

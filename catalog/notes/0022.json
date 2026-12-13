@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0022": {
+      "summary": "Queries for plugin updates. NINA lists one SNAC in it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists one SNAC, PLUGIN__UPDATE_QUERY."
+        }
+      ]
+    }
+  }
+}

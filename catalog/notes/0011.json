@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0011": {
+      "summary": "Room navigation for ICQ chat. Only NINA lists this food group.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists this food group and its SNACs."
+        }
+      ]
+    }
+  }
+}

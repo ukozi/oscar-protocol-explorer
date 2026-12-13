@@ -1,6 +1,10 @@
 {
   "places": {
+    "0003": {
+      "summary": "The buddy list that the client keeps: the client names the users it wants to watch, and the server tells it when they sign on and off."
+    },
     "0003/0002": {
+      "summary": "The client asks for the limits of the buddy list.",
       "example": {
         "title": "A buddy rights query with no TLVs",
         "values": {
@@ -11,9 +15,16 @@
             "requestId": 6
           }
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with four limits. Does not read the TLVs of the query."
+        }
       }
     },
     "0003/0003": {
+      "summary": "The server sends the buddy list limits, such as the most buddies and the most watchers.",
       "example": {
         "title": "The server gives four limits for the buddy list",
         "values": {
@@ -45,6 +56,12 @@
               "uint16": 100
             }
           ]
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends four limits, each set to 100."
         }
       }
     },

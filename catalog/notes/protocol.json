@@ -1,7 +1,8 @@
 {
   "places": {
     "oscar": {
-      "name": "OSCAR"
+      "name": "OSCAR",
+      "summary": "OSCAR is the protocol that AOL Instant Messenger and ICQ clients use to talk to their servers. A connection carries FLAP frames, and most frames carry one SNAC: a food group number, a subtype number and a body."
     }
   },
   "constants": {

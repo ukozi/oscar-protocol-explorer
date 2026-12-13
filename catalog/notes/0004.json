@@ -1,6 +1,19 @@
 {
   "places": {
+    "0004": {
+      "summary": "Messages between users: instant messages, rendezvous proposals for file transfers and direct connections, typing events, warnings and offline messages."
+    },
+    "0004/0001": {
+      "summary": "An error in reply to an ICBM SNAC, with an error code and optional TLVs.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends error code 0x0004, 0x0008, 0x000D or 0x0010, with a subcode TLV when the recipient's offline inbox is full, and code 0x0001 for an ICBM SNAC that it does not route."
+        }
+      }
+    },
     "0004/0002": {
+      "summary": "The client sets its IM parameters for one channel, or for all channels with channel 0.",
       "example": {
         "title": "The client sets its IM parameters for all channels",
         "values": {
@@ -17,9 +30,33 @@
           "MaxDestinationEvil": 999,
           "MinInterICBMInterval": 0
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "stub",
+          "reason": "Reads the parameters and keeps none of them."
+        }
+      }
+    },
+    "0004/0003": {
+      "summary": "The client removes the IM parameters it set for a channel.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/0004": {
+      "summary": "The client asks for the server's IM parameters.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with fixed parameters."
+        }
       }
     },
     "0004/0005": {
+      "summary": "The server sends its IM parameters: the longest message, the warning limits and the shortest time between messages.",
       "example": {
         "title": "The server gives its IM parameters",
         "values": {
@@ -36,9 +73,16 @@
           "MaxDestinationEvil": 999,
           "MinInterICBMInterval": 0
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends fixed values: 100 slots, flags 3, 512 bytes per message, warning limits of 999, no shortest time."
+        }
       }
     },
     "0004/0006": {
+      "summary": "The client sends a message to another user on a channel: 1 for instant messages, 2 for rendezvous, 4 for ICQ messages.",
       "example": {
         "title": "An IM that says hi to chattyKathy",
         "struct": "SNAC_0x04_0x06_ICBMChannelMsgToHost",
@@ -78,9 +122,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Relays messages on every channel, puts the sender's IP address into channel 2 proposals, and stores channel 1 and 4 messages for an offline user when the sender asks. Replies with a host ack when the sender asks."
+        }
       }
     },
     "0004/0007": {
+      "summary": "The server delivers a message from another user, with the sender's user information.",
       "uses": [
         "types/user-info"
       ],
@@ -128,9 +179,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the cookie, channel, the sender's user information and the sender's TLVs. Removes the host ack request, store and send time TLVs, and adds a send time to messages stored offline."
+        }
       }
     },
     "0004/0008": {
+      "summary": "The client warns another user, with its name shown or anonymously.",
       "example": {
         "title": "chattyKathy warns breezyBob with her name shown",
         "values": {
@@ -143,9 +201,16 @@
           "SendAs": 0,
           "ScreenName": "breezyBob"
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Raises the warning level by 10 percent, or 3 percent when anonymous, and tells the warned user. Refuses a warning to oneself, to a bot, or to a blocked or offline user."
+        }
       }
     },
     "0004/0009": {
+      "summary": "The server confirms the warning with the increase it applied and the new warning level.",
       "example": {
         "title": "The server applies a warning of 10 percent",
         "values": {
@@ -158,9 +223,28 @@
           "EvilDeltaApplied": 100,
           "UpdatedEvilValue": 100
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the increase applied and the new warning level."
+        }
+      }
+    },
+    "0004/000A": {
+      "summary": "The server reports messages that it could not deliver to the client, with a reason for each.",
+      "reading": {
+        "from": "aol",
+        "reason": "The server's struct for this number is empty."
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
       }
     },
     "0004/000B": {
+      "summary": "A client reports a problem with a message from another user, such as a rendezvous it refuses, and the server passes it on.",
       "example": {
         "title": "chattyKathy sends breezyBob a client error on channel 2",
         "values": {
@@ -176,9 +260,16 @@
           "Code": 3,
           "ErrInfo": "hex:0001"
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Relays the error to the named user, with the sender's screen name in place of the recipient's."
+        }
       }
     },
     "0004/000C": {
+      "summary": "The server confirms that it took a message, when the sender asked for a confirmation.",
       "example": {
         "title": "The server confirms the IM to chattyKathy",
         "values": {
@@ -192,9 +283,109 @@
           "ChannelID": 1,
           "ScreenName": "chattyKathy"
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the cookie, channel and screen name of the message, with no TLVs."
+        }
+      }
+    },
+    "0004/000D": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/000E": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/000F": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/0010": {
+      "summary": "The client asks for the messages that the server stored for it while it was offline.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends each stored message as a channel message with its send time, deletes the stored messages, then replies with the end marker."
+        }
+      }
+    },
+    "0004/0011": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/0012": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
+      }
+    },
+    "0004/0013": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the SNAC with no fields."
+        }
+      ],
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "not reviewed"
+        }
       }
     },
     "0004/0014": {
+      "summary": "A client tells the other user about its typing: started, paused or stopped. The server passes the event on.",
       "example": {
         "title": "chattyKathy is typing to breezyBob",
         "values": {
@@ -209,9 +400,16 @@
           "ScreenName": "breezyBob",
           "Event": 2
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Relays the event to the user's active connections with the sender's screen name, except between users who block each other."
+        }
       }
     },
     "0004/0017": {
+      "summary": "The server marks the end of the stored offline messages.",
       "example": {
         "title": "No more offline IMs",
         "values": {
@@ -221,6 +419,12 @@
           "snac": {
             "requestId": 10
           }
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends an empty body after the stored messages."
         }
       }
     }

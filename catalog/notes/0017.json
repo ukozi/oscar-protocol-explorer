@@ -1,6 +1,10 @@
 {
   "places": {
+    "0017": {
+      "summary": "Sign-on with a challenge: the server sends a key, and the client signs on with a password hash made with that key."
+    },
     "0017/0002": {
+      "summary": "The client signs on with its screen name, a password hash made with the key, and its client name and version.",
       "example": {
         "title": "chattyKathy signs on with a password hash",
         "values": {
@@ -33,9 +37,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Reads the screen name, the client name, the password hash or another password form, the multi-connection flags and the cookie lifetime. Does not read the client version numbers, language or country."
+        }
       }
     },
     "0017/0003": {
+      "summary": "The server answers the sign-on with the address of the BOS server and a cookie, or with an error code.",
       "example": {
         "title": "The server accepts the sign-on and names the BOS server",
         "values": {
@@ -68,9 +79,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the screen name, the BOS address, the cookie and the SSL state on success, and the screen name and an error code on failure. Sends no error URL."
+        }
       }
     },
     "0017/0006": {
+      "summary": "The client sends its screen name and asks for the key it needs to hash its password.",
       "example": {
         "title": "chattyKathy asks for a key to sign on",
         "values": {
@@ -88,9 +106,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Reads the screen name (TLV 0x0001) and replies with the account's key, or with a login error when the account does not exist."
+        }
       }
     },
     "0017/0007": {
+      "summary": "The server sends the key for the password hash.",
       "example": {
         "title": "The server sends the key for the password hash",
         "values": {
@@ -101,6 +126,12 @@
             "requestId": 1
           },
           "AuthKey": "8297143566"
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the key stored with the account, or a new random key when authentication is off."
         }
       }
     }

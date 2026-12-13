@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0016": {
+      "summary": "NINA lists this food group as pending, with SNACs for a configuration query and chat keys.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists this food group with the status Pending."
+        }
+      ]
+    }
+  }
+}

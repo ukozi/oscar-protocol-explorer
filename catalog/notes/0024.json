@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0024": {
+      "summary": "NINA lists this number with no name and no SNACs. Open OSCAR Server defines a constant for it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists the number with no name and no SNACs."
+        }
+      ]
+    }
+  }
+}

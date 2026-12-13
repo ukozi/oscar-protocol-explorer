@@ -1,6 +1,19 @@
 {
   "places": {
+    "0002": {
+      "summary": "Profiles, away messages and capabilities, and requests for another user's information."
+    },
+    "0002/0002": {
+      "summary": "The client asks for the limits of the locate service.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with five limits."
+        }
+      }
+    },
     "0002/0003": {
+      "summary": "The server sends the locate limits, such as the longest profile and the most capabilities.",
       "example": {
         "title": "The server gives five limits for profiles and capabilities",
         "values": {
@@ -38,9 +51,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends five limits, each set to 1000."
+        }
       }
     },
     "0002/0004": {
+      "summary": "The client sets its profile, away message or capabilities.",
       "example": {
         "title": "chattyKathy sets a short profile",
         "values": {
@@ -62,6 +82,12 @@
               "text": "I like kites."
             }
           ]
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "partial",
+          "reason": "Keeps the profile and its type (TLVs 0x0001 and 0x0002), and stores the profile on the server when TLV 0x000C is present. Keeps the away message (0x0004) and the capabilities (0x0005). Does not read the away message type (0x0003), certificates (0x0006) or the HTML info TLVs (0x000D, 0x000E)."
         }
       }
     },

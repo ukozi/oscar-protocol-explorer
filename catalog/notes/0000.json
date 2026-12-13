@@ -1,0 +1,7 @@
+{
+  "places": {
+    "0000": {
+      "summary": "No document lists a food group 0. Open OSCAR Server gives the number 0 to its BOS service, the main server that a client connects to after sign-on."
+    }
+  }
+}

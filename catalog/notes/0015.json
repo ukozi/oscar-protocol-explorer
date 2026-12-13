@@ -1,5 +1,8 @@
 {
   "places": {
+    "0015": {
+      "summary": "ICQ requests and replies carried inside one query SNAC and one reply SNAC: offline messages, user details and searches."
+    },
     "0015/0002/meta-07D0-03EA": {
       "kind": "variant",
       "selector": {

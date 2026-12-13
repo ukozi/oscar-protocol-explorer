@@ -1,6 +1,10 @@
 {
   "places": {
+    "0013": {
+      "summary": "The buddy list, the permit and deny lists and the preferences that the server stores for the user, with authorization requests for ICQ contacts."
+    },
     "0013/0002": {
+      "summary": "The client asks for the limits of the feedbag.",
       "example": {
         "title": "A feedbag rights query with no TLVs",
         "values": {
@@ -11,9 +15,16 @@
             "requestId": 3
           }
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with fixed limits. Does not read the TLVs of the query."
+        }
       }
     },
     "0013/0003": {
+      "summary": "The server sends the feedbag limits, such as the most items of each class.",
       "example": {
         "title": "The server gives some of its feedbag limits",
         "values": {
@@ -51,9 +62,25 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends 11 limits, among them a maximum item count for each class."
+        }
+      }
+    },
+    "0013/0004": {
+      "summary": "The client asks for its whole feedbag.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with every stored item and the time of the last change."
+        }
       }
     },
     "0013/0006": {
+      "summary": "The server sends the stored feedbag items and the time of the last change.",
       "uses": [
         "types/feedbag-item"
       ],
@@ -89,6 +116,21 @@
             }
           ],
           "LastUpdate": 1797000000
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends version 0, every stored item and the time of the last change."
+        }
+      }
+    },
+    "0013/0007": {
+      "summary": "The client tells the server to start using the stored feedbag for this session.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Turns on the stored feedbag for the session and loads the buddy preferences from it."
         }
       }
     },

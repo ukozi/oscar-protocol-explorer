@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0025": {
+      "summary": "NINA lists this food group with no SNACs. Open OSCAR Server defines a constant for it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists the food group with no SNACs."
+        }
+      ]
+    }
+  }
+}

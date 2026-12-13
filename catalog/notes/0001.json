@@ -1,6 +1,10 @@
 {
   "places": {
+    "0001": {
+      "summary": "Controls the connection on every service: food group versions, rate limits, the user's own information, idle and privacy settings, and requests for a connection to another service."
+    },
     "0001/0002": {
+      "summary": "The client says that its sign-on is done and lists the version of each food group it uses. From this point, other users can see it online.",
       "example": {
         "title": "The client is ready, with the versions of six food groups",
         "values": {
@@ -49,9 +53,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Marks the sign-on as done and tells the user's buddies that the user is online. The food group versions in it are only logged."
+        }
       }
     },
     "0001/0003": {
+      "summary": "The server lists the food groups that the service on this connection supports.",
       "example": {
         "title": "The BOS server lists six of its food groups",
         "values": {
@@ -70,9 +81,25 @@
             "0x0013"
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Lists the food groups of the service on the connection: 13 on BOS, 2 on chat."
+        }
+      }
+    },
+    "0001/0006": {
+      "summary": "The client asks for the rate limits of the connection.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with five rate classes and the SNACs in each."
+        }
       }
     },
     "0001/0007": {
+      "summary": "The server sends its rate classes and the SNACs that count against each class.",
       "example": {
         "title": "One rate class with two SNACs in it",
         "values": {
@@ -114,9 +141,16 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends five rate classes and the SNACs in each. Adds the last time and the state fields when the client speaks OService version 2 or later."
+        }
       }
     },
     "0001/0008": {
+      "summary": "The client asks to be told when the limits of the listed rate classes change.",
       "example": {
         "title": "The client asks to hear about changes to five rate classes",
         "values": {
@@ -134,9 +168,25 @@
             5
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Subscribes the session to changes in classes 1 to 5. Skips other class IDs."
+        }
+      }
+    },
+    "0001/000E": {
+      "summary": "The client asks for its own user information as other users see it.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with the user's information, and with one more block for each instance of the session when the client speaks OService version 4 or later."
+        }
       }
     },
     "0001/000F": {
+      "summary": "The server sends the user's own information, such as user flags, status and sign-on time.",
       "uses": [
         "types/user-info"
       ],
@@ -173,6 +223,12 @@
             }
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends the screen name, warning level, user flags, status, signature time, sign-on time, online time and member-since time, with capabilities, buddy icon, idle time and ICQ connection data when set."
+        }
       }
     },
     "0001/0010": {
@@ -181,6 +237,7 @@
       ]
     },
     "0001/0017": {
+      "summary": "The client lists each food group it uses with the version it speaks.",
       "example": {
         "title": "The client names the versions it speaks",
         "values": {
@@ -205,9 +262,16 @@
             4
           ]
         }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Keeps the client's version of each food group, replies with the same list, then sends a message of the day."
+        }
       }
     },
     "0001/0018": {
+      "summary": "The server lists the version it speaks of each food group.",
       "example": {
         "title": "The server answers with the same versions",
         "values": {
@@ -231,6 +295,12 @@
             "0x0013",
             4
           ]
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "partial",
+          "reason": "Sends back the list that the client sent."
         }
       }
     }

@@ -1,0 +1,7 @@
+{
+  "places": {
+    "000B": {
+      "summary": "Usage reports that the client sends at an interval the server sets."
+    }
+  }
+}

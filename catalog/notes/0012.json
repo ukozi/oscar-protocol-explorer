@@ -1,0 +1,13 @@
+{
+  "places": {
+    "0012": {
+      "summary": "Messages for ICQ chat rooms. NINA lists this food group and no SNACs in it.",
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Lists this food group with no SNACs."
+        }
+      ]
+    }
+  }
+}

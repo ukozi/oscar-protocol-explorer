@@ -1,6 +1,19 @@
 {
   "places": {
+    "0009": {
+      "summary": "The permit and deny lists that control who can see the user and send the user messages, from before the feedbag stored them."
+    },
+    "0009/0002": {
+      "summary": "The client asks for the limits of the permit and deny lists.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Replies with three limits."
+        }
+      }
+    },
     "0009/0003": {
+      "summary": "The server sends the limits of the permit and deny lists.",
       "example": {
         "title": "The server gives three limits for the permit and deny lists",
         "values": {
@@ -27,6 +40,12 @@
               "uint16": 100
             }
           ]
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Sends three limits, each set to 100."
         }
       }
     }

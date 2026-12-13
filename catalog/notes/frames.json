@@ -7,10 +7,18 @@
       "kind": "frame"
     },
     "frames/flap-signoff": {
-      "kind": "frame"
+      "kind": "frame",
+      "summary": "Closes a connection. When the server sends it, it can carry an error code and a link that explains the error.",
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Closes the connection when the client sends it. Sends it with an error code and a link when the user signs on from another place, with an error code when the session limit or the sign-on rate is reached, and with the sign-on result for FLAP sign-on."
+        }
+      }
     },
     "frames/flap-signon": {
       "kind": "frame",
+      "summary": "The first frame on a connection, sent by each side. The client's frame carries the protocol version and, when it connects to a service after sign-on, the cookie it got at sign-on.",
       "example": {
         "title": "A sign-on frame that brings a login cookie to the BOS server",
         "values": {
@@ -25,6 +33,12 @@
               "hex": "5c3a9e1f0b7d4482"
             }
           ]
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete",
+          "reason": "Reads the login cookie (TLV 0x0006) to connect the client to a service, and without it starts FLAP or BUCP sign-on. Sends its own sign-on frame, with version 1 and no TLVs, on every connection."
         }
       }
     }
