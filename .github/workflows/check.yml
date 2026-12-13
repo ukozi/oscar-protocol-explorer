@@ -1,0 +1,39 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the base
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: tools/oosgen/go.mod
+          cache-dependency-path: tools/oosgen/go.sum
+      - run: npm ci
+      - run: npm test
+      - run: go test ./...
+        working-directory: tools/oosgen
+      - name: Check the catalog
+        run: |
+          if [ -d base/catalog ]; then
+            npm run check -- --base base/catalog
+          else
+            npm run check
+          fi
+      - run: npm run check:generated
+      - run: npm run build
