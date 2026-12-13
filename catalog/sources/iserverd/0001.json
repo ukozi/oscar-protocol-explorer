@@ -1,0 +1,1208 @@
+{
+  "source": "iserverd",
+  "places": {
+    "0001": {
+      "label": "Generic service controls",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0001/0001": {
+      "label": "Client / server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215036/http://iserverd.khstu.ru/oscar/snac_01_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0002": {
+      "label": "Client is now online and ready for normal function",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_02.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215041/http://iserverd.khstu.ru/oscar/snac_01_02.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0003": {
+      "label": "Server supported snac families list",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_03.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215044/http://iserverd.khstu.ru/oscar/snac_01_03.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0004": {
+      "label": "Request for new service",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_04.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215047/http://iserverd.khstu.ru/oscar/snac_01_04.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0005": {
+      "label": "Redirect (for 0x0004 subtype)",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_05.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215050/http://iserverd.khstu.ru/oscar/snac_01_05.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0006": {
+      "label": "Request rate limits information",
+      "direction": "client",
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_06.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215031/http://iserverd.khstu.ru/oscar/snac_01_06.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0007": {
+      "label": "Rate limits information response",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_07.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215106/http://iserverd.khstu.ru/oscar/snac_01_07.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0008": {
+      "label": "Add rate limits group",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_08.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215044/http://iserverd.khstu.ru/oscar/snac_01_08.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0009": {
+      "label": "Delete rate limits group",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_09.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215052/http://iserverd.khstu.ru/oscar/snac_01_09.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/000A": {
+      "label": "Rate information changed / rate limit warning",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0a.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215059/http://iserverd.khstu.ru/oscar/snac_01_0a.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/000B": {
+      "label": "Server pause command",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0b.html",
+      "archiveUrl": "https://web.archive.org/web/20211127060430/http://iserverd.khstu.ru/oscar/snac_01_0b.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/000C": {
+      "label": "Client pause ack",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0c.html",
+      "archiveUrl": "https://web.archive.org/web/20211127051414/http://iserverd.khstu.ru/oscar/snac_01_0c.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/000D": {
+      "label": "Server resume command",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0d.html",
+      "archiveUrl": "https://web.archive.org/web/20211127061513/http://iserverd.khstu.ru/oscar/snac_01_0d.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/000E": {
+      "label": "Request own online information",
+      "direction": "client",
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0e.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215034/http://iserverd.khstu.ru/oscar/snac_01_0e.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/000F": {
+      "label": "Requested online info response",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "char",
+          "type": "char"
+        },
+        {
+          "name": "string",
+          "type": "string"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_0f.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215056/http://iserverd.khstu.ru/oscar/snac_01_0f.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0010": {
+      "label": "Evil notification",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "char",
+          "type": "char"
+        },
+        {
+          "name": "string",
+          "type": "string"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_10.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215036/http://iserverd.khstu.ru/oscar/snac_01_10.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0011": {
+      "label": "Set idle time",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_11.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215103/http://iserverd.khstu.ru/oscar/snac_01_11.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0012": {
+      "label": "Migration notice and info",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_12.html",
+      "archiveUrl": "https://web.archive.org/web/20211127060150/http://iserverd.khstu.ru/oscar/snac_01_12.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/0013": {
+      "label": "Message of the day (MOTD)",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_13.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215033/http://iserverd.khstu.ru/oscar/snac_01_13.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0014": {
+      "label": "Set privacy flags",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_14.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215031/http://iserverd.khstu.ru/oscar/snac_01_14.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0015": {
+      "label": "Well known urls",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0001/0016": {
+      "label": "No operation (NOP)",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_16.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215106/http://iserverd.khstu.ru/oscar/snac_01_16.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0017": {
+      "label": "Request server services versions",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_17.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215026/http://iserverd.khstu.ru/oscar/snac_01_17.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/0018": {
+      "label": "Server services versions",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_18.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215027/http://iserverd.khstu.ru/oscar/snac_01_18.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/001E": {
+      "label": "Set status (set location info)",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_1e.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215059/http://iserverd.khstu.ru/oscar/snac_01_1e.html",
+      "retrieved": "2021-10-23"
+    },
+    "0001/001F": {
+      "label": "Client verification request",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_1f.html",
+      "archiveUrl": "https://web.archive.org/web/20211127051304/http://iserverd.khstu.ru/oscar/snac_01_1f.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/0020": {
+      "label": "Client verification reply",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_20.html",
+      "archiveUrl": "https://web.archive.org/web/20211127044419/http://iserverd.khstu.ru/oscar/snac_01_20.html",
+      "retrieved": "2021-11-27"
+    },
+    "0001/0021": {
+      "label": "Client's extended status from server",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_01_21.html",
+      "archiveUrl": "https://web.archive.org/web/20220120141708/http://iserverd.khstu.ru/oscar/snac_01_21.html",
+      "retrieved": "2022-01-20"
+    }
+  }
+}

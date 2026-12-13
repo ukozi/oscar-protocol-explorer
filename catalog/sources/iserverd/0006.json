@@ -1,0 +1,84 @@
+{
+  "source": "iserverd",
+  "places": {
+    "0006": {
+      "label": "Invitation service",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0006/0001": {
+      "label": "Client server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_06_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215030/http://iserverd.khstu.ru/oscar/snac_06_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "0006/0002": {
+      "label": "Invite a friend to join AIM",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string (ascii)",
+          "type": "string (ascii)"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string (ascii)",
+          "type": "string (ascii)"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_06_02.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215032/http://iserverd.khstu.ru/oscar/snac_06_02.html",
+      "retrieved": "2021-10-23"
+    },
+    "0006/0003": {
+      "label": "Invitation server ack",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/snac_06_03.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215104/http://iserverd.khstu.ru/oscar/snac_06_03.html",
+      "retrieved": "2021-10-23"
+    }
+  }
+}

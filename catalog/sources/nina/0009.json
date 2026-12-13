@@ -1,0 +1,144 @@
+{
+  "source": "nina",
+  "places": {
+    "0009": {
+      "name": "PD",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/PD",
+      "archiveUrl": "https://web.archive.org/web/20220528034323/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/PD",
+      "retrieved": "2022-05-28"
+    },
+    "0009/0001": {
+      "name": "PD__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220127205732/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ERR",
+      "retrieved": "2022-01-27"
+    },
+    "0009/0002": {
+      "name": "PD__RIGHTS_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_RIGHTS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220808150914/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_RIGHTS_QUERY",
+      "retrieved": "2022-08-08"
+    },
+    "0009/0003": {
+      "name": "PD__RIGHTS_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        },
+        {
+          "name": "PD__TLV_TAGS_RIGHT_MAX_PERMITS",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "PD__TLV_TAGS_RIGHT_MAX_DENIES",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "PD__TLV_TAGS_RIGHT_MAX_TEMP_PERMITS",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_RIGHTS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220808145715/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_RIGHTS_REPLY",
+      "retrieved": "2022-08-08"
+    },
+    "0009/0004": {
+      "name": "PD__SET_GROUP_PERMIT_MASK",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_SET_GROUP_PERMIT_MASK",
+      "archiveUrl": "https://web.archive.org/web/20221006002329/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_SET_GROUP_PERMIT_MASK",
+      "retrieved": "2022-10-06"
+    },
+    "0009/0005": {
+      "name": "PD__ADD_PERM_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_PERM_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20220808150856/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_PERM_LIST_ENTRIES",
+      "retrieved": "2022-08-08"
+    },
+    "0009/0006": {
+      "name": "PD__DEL_PERM_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_PERM_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20241105202637/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_PERM_LIST_ENTRIES",
+      "retrieved": "2024-11-05"
+    },
+    "0009/0007": {
+      "name": "PD__ADD_DENY_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_DENY_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20221006000636/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_DENY_LIST_ENTRIES",
+      "retrieved": "2022-10-06"
+    },
+    "0009/0008": {
+      "name": "PD__DEL_DENY_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_DENY_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20221006001309/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_DENY_LIST_ENTRIES",
+      "retrieved": "2022-10-06"
+    },
+    "0009/0009": {
+      "name": "PD__BOS_ERR",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_BOS_ERR",
+      "archiveUrl": "https://web.archive.org/web/20241105190105/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_BOS_ERR",
+      "retrieved": "2024-11-05"
+    },
+    "0009/000A": {
+      "name": "PD__ADD_TEMP_PERMIT_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_TEMP_PERMIT_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20220808152357/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_ADD_TEMP_PERMIT_LIST_ENTRIES",
+      "retrieved": "2022-08-08"
+    },
+    "0009/000B": {
+      "name": "PD__DEL_TEMP_PERMIT_LIST_ENTRIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_TEMP_PERMIT_LIST_ENTRIES",
+      "archiveUrl": "https://web.archive.org/web/20241105184412/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_DEL_TEMP_PERMIT_LIST_ENTRIES",
+      "retrieved": "2024-11-05"
+    }
+  }
+}

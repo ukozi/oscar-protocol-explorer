@@ -1,0 +1,43 @@
+{
+  "source": "nina",
+  "places": {
+    "0005": {
+      "name": "ADVERT",
+      "service": "ADVERT",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ADVERT",
+      "archiveUrl": "https://web.archive.org/web/20220731180218/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ADVERT",
+      "retrieved": "2022-07-31"
+    },
+    "0005/0001": {
+      "name": "ADVERT__ERR",
+      "service": "ADVERT",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220528043113/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ERR",
+      "retrieved": "2022-05-28"
+    },
+    "0005/0002": {
+      "name": "ADVERT__ADS_QUERY",
+      "direction": "client",
+      "service": "ADVERT",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ADS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220528040638/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ADS_QUERY",
+      "retrieved": "2022-05-28"
+    },
+    "0005/0003": {
+      "name": "ADVERT__ADS_REPLY",
+      "direction": "server",
+      "service": "ADVERT",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ADS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528040032/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADVERT_ADS_REPLY",
+      "retrieved": "2022-05-28"
+    }
+  }
+}

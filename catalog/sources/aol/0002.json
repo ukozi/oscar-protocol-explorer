@@ -1,0 +1,131 @@
+{
+  "source": "aol",
+  "places": {
+    "0002": {
+      "name": "LOCATE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0001": {
+      "name": "LOCATE__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0002": {
+      "name": "LOCATE__RIGHTS_QUERY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0003": {
+      "name": "LOCATE__RIGHTS_REPLY",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "LOCATE__RIGHTS_REPLY_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0004": {
+      "name": "LOCATE__SET_INFO",
+      "fields": [
+        {
+          "name": "infoData",
+          "type": "TLV"
+        }
+      ],
+      "uses": [
+        "LOCATE__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0006": {
+      "name": "LOCATE__USER_INFO_REPLY",
+      "fields": [
+        {
+          "name": "info",
+          "type": "OSERVICE__NickwInfo"
+        },
+        {
+          "name": "locateInfo",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "LOCATE__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0013": {
+      "name": "LOCATE__FIND_LIST_BY_EMAILS",
+      "fields": [
+        {
+          "name": "emails",
+          "type": "Rest of SNAC array of string16"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0014": {
+      "name": "LOCATE__FIND_LIST_REPLYS",
+      "fields": [
+        {
+          "name": "infos",
+          "type": "Rest of SNAC array of LOCATE__NickwInfo_Email"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0002/0015": {
+      "name": "LOCATE__USER_INFO_QUERY2",
+      "fields": [
+        {
+          "name": "type2",
+          "type": "u32",
+          "size": 4
+        },
+        {
+          "name": "loginId",
+          "type": "string08"
+        }
+      ],
+      "uses": [
+        "LOCATE__QUERY_TYPE"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

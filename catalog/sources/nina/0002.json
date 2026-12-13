@@ -1,0 +1,299 @@
+{
+  "source": "nina",
+  "places": {
+    "0002": {
+      "name": "LOCATE",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/LOCATE",
+      "archiveUrl": "https://web.archive.org/web/20220808125346/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/LOCATE",
+      "retrieved": "2022-08-08"
+    },
+    "0002/0001": {
+      "name": "LOCATE__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250705124507/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_ERR",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0002": {
+      "name": "LOCATE__RIGHTS_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_RIGHTS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20221006014408/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_RIGHTS_QUERY",
+      "retrieved": "2022-10-06"
+    },
+    "0002/0003": {
+      "name": "LOCATE__RIGHTS_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        },
+        {
+          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_SIG_LEN",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_CAPABILITIES_LEN",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_FIND_BY_EMAIL_LIST",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_CERTS_LEN",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_MAX_SHORT_CAPABILITIES",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_RIGHTS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124507/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_RIGHTS_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0004": {
+      "name": "LOCATE__SET_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "infoData",
+          "type": "TLV"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_INFO",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0005": {
+      "name": "LOCATE__USER_INFO_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220121091502/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_QUERY",
+      "retrieved": "2022-01-21"
+    },
+    "0002/0006": {
+      "name": "LOCATE__USER_INFO_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "info",
+          "type": "OSERVICE__USERINFO"
+        },
+        {
+          "name": "locateInfo",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0007": {
+      "name": "LOCATE__WATCHER_SUB_REQUEST",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_WATCHER_SUB_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_WATCHER_SUB_REQUEST",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0008": {
+      "name": "LOCATE__WATCHER_NOTIFICATION",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_WATCHER_NOTIFICATION",
+      "archiveUrl": "https://web.archive.org/web/20220123111130/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_WATCHER_NOTIFICATION",
+      "retrieved": "2022-01-23"
+    },
+    "0002/0009": {
+      "name": "LOCATE__SET_DIR_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_DIR_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_DIR_INFO",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000A": {
+      "name": "LOCATE__SET_DIR_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_DIR_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124506/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_DIR_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000B": {
+      "name": "LOCATE__GET_DIR_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_DIR_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250705124507/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_DIR_INFO",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000C": {
+      "name": "LOCATE__GET_DIR_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_DIR_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124507/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_DIR_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000D": {
+      "name": "LOCATE__GROUP_CAPABILITY_QUERY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GROUP_CAPABILITY_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250705124440/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GROUP_CAPABILITY_QUERY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000E": {
+      "name": "LOCATE__GROUP_CAPABILITY_REPLY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GROUP_CAPABILITY_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GROUP_CAPABILITY_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0002/000F": {
+      "name": "LOCATE__SET_KEYWORD_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_KEYWORD_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220127205731/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_KEYWORD_INFO",
+      "retrieved": "2022-01-27"
+    },
+    "0002/0010": {
+      "name": "LOCATE__SET_KEYWORD_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_KEYWORD_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220214172625/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_SET_KEYWORD_REPLY",
+      "retrieved": "2022-02-14"
+    },
+    "0002/0011": {
+      "name": "LOCATE__GET_KEYWORD_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_KEYWORD_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250705124508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_KEYWORD_INFO",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0012": {
+      "name": "LOCATE__GET_KEYWORD_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_KEYWORD_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220130211942/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_GET_KEYWORD_REPLY",
+      "retrieved": "2022-01-30"
+    },
+    "0002/0013": {
+      "name": "LOCATE__FIND_LIST_BY_EMAIL",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "email addresses",
+          "type": "Rest of SNAC array of string16"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_FIND_LIST_BY_EMAIL",
+      "archiveUrl": "https://web.archive.org/web/20250705124520/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_FIND_LIST_BY_EMAIL",
+      "retrieved": "2025-07-05"
+    },
+    "0002/0014": {
+      "name": "LOCATE__FIND_LIST_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "infos",
+          "type": "Rest of SNAC array of LOCATE__USERINFO_EMAIL"
+        },
+        {
+          "name": "info",
+          "type": "OSERVICE__USERINFO"
+        },
+        {
+          "name": "email",
+          "type": "string16"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_FIND_LIST_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220703081440/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_FIND_LIST_REPLY",
+      "retrieved": "2022-07-03"
+    },
+    "0002/0015": {
+      "name": "LOCATE__USER_INFO_QUERY2",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.19",
+      "fields": [
+        {
+          "name": "type2",
+          "type": "uint32 (dword)",
+          "size": 4
+        },
+        {
+          "name": "username",
+          "type": "string08"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_QUERY2",
+      "archiveUrl": "https://web.archive.org/web/20260726211553/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_USER_INFO_QUERY2",
+      "retrieved": "2026-07-26"
+    }
+  }
+}

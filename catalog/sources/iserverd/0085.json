@@ -1,0 +1,106 @@
+{
+  "source": "iserverd",
+  "places": {
+    "0085": {
+      "label": "Broadcast service",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0085/0001": {
+      "label": "Server error",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_85_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215033/http://iserverd.khstu.ru/oscar/snac_85_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "0085/0002": {
+      "label": "Send broadcast message to server",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "string",
+          "type": "string"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_85_02.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215039/http://iserverd.khstu.ru/oscar/snac_85_02.html",
+      "retrieved": "2021-10-23"
+    },
+    "0085/0003": {
+      "label": "Server broadcast reply",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_85_03.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215055/http://iserverd.khstu.ru/oscar/snac_85_03.html",
+      "retrieved": "2021-10-23"
+    }
+  }
+}

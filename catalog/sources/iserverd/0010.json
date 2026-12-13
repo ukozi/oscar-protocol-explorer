@@ -1,0 +1,291 @@
+{
+  "source": "iserverd",
+  "places": {
+    "0010": {
+      "label": "Server-stored buddy icons",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0010/0001": {
+      "label": "Client / server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215033/http://iserverd.khstu.ru/oscar/snac_10_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "0010/0002": {
+      "label": "Upload your icon to server",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_02.html",
+      "archiveUrl": "https://web.archive.org/web/20220120131734/http://iserverd.khstu.ru/oscar/snac_10_02.html",
+      "retrieved": "2022-01-20"
+    },
+    "0010/0003": {
+      "label": "Server ack for icon upload",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_03.html",
+      "archiveUrl": "https://web.archive.org/web/20220120143227/http://iserverd.khstu.ru/oscar/snac_10_03.html",
+      "retrieved": "2022-01-20"
+    },
+    "0010/0004": {
+      "label": "Request buddy icon from server (AIM only)",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_04.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215102/http://iserverd.khstu.ru/oscar/snac_10_04.html",
+      "retrieved": "2021-10-23"
+    },
+    "0010/0005": {
+      "label": "Server response to a buddy icon request (AIM only)",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_05.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215046/http://iserverd.khstu.ru/oscar/snac_10_05.html",
+      "retrieved": "2021-10-23"
+    },
+    "0010/0006": {
+      "label": "Request buddy icon from server (ICQ)",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_06.html",
+      "archiveUrl": "https://web.archive.org/web/20220120134447/http://iserverd.khstu.ru/oscar/snac_10_06.html",
+      "retrieved": "2022-01-20"
+    },
+    "0010/0007": {
+      "label": "Server response to a buddy icon request (ICQ)",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "array",
+          "type": "array"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "array",
+          "type": "array"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_10_07.html",
+      "archiveUrl": "https://web.archive.org/web/20220120145805/http://iserverd.khstu.ru/oscar/snac_10_07.html",
+      "retrieved": "2022-01-20"
+    }
+  }
+}

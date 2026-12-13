@@ -1,0 +1,14 @@
+{
+  "source": "nina",
+  "places": {
+    "0012": {
+      "name": "ICQCHAT",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQCHAT",
+      "archiveUrl": "https://web.archive.org/web/20211018064153/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQCHAT",
+      "retrieved": "2021-10-18"
+    }
+  }
+}

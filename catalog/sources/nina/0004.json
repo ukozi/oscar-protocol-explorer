@@ -1,0 +1,435 @@
+{
+  "source": "nina",
+  "places": {
+    "0004": {
+      "name": "ICBM",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICBM",
+      "archiveUrl": "https://web.archive.org/web/20220731180225/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICBM",
+      "retrieved": "2022-07-31"
+    },
+    "0004/0001": {
+      "name": "ICBM__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220121091510/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_ERR",
+      "retrieved": "2022-01-21"
+    },
+    "0004/0002": {
+      "name": "ICBM__ADD_PARAMETERS",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "icbmFlags",
+          "type": "uint32 (dword)",
+          "size": 4
+        },
+        {
+          "name": "maxIncomingICBMLen",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "maxSourceEvil",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "maxDestinationEvil",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "minInterICBMInterval",
+          "type": "uint32 (dword)",
+          "size": 4
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_ADD_PARAMETERS",
+      "archiveUrl": "https://web.archive.org/web/20220808150839/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_ADD_PARAMETERS",
+      "retrieved": "2022-08-08"
+    },
+    "0004/0003": {
+      "name": "ICBM__DEL_PARAMETERS",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_DEL_PARAMETERS",
+      "archiveUrl": "https://web.archive.org/web/20220808150855/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_DEL_PARAMETERS",
+      "retrieved": "2022-08-08"
+    },
+    "0004/0004": {
+      "name": "ICBM__PARAMETER_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_PARAMETER_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220121091505/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_PARAMETER_QUERY",
+      "retrieved": "2022-01-21"
+    },
+    "0004/0005": {
+      "name": "ICBM__PARAMETER_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "maxSlots",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "icbmFlags",
+          "type": "uint32 (dword)",
+          "size": 4
+        },
+        {
+          "name": "maxIncomingICBMLen",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "maxSourceEvil",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "maxDestinationEvil",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "minInterICBMInterval",
+          "type": "uint32 (dword)",
+          "size": 4
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_PARAMETER_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220808150833/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_PARAMETER_REPLY",
+      "retrieved": "2022-08-08"
+    },
+    "0004/0006": {
+      "name": "ICBM__CHANNEL_MSG_TOHOST",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "dest username",
+          "type": "string08"
+        },
+        {
+          "name": "icbmTlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CHANNEL_MSG_TO_HOST",
+      "archiveUrl": "https://web.archive.org/web/20250705124430/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CHANNEL_MSG_TO_HOST",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0007": {
+      "name": "ICBM__CHANNEL_MSG_TOCLIENT",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "info",
+          "type": "OSERVICE__USERINFO"
+        },
+        {
+          "name": "icbmTlvs",
+          "type": "TLV"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CHANNEL_MSG_TO_CLIENT",
+      "archiveUrl": "https://web.archive.org/web/20250705124446/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CHANNEL_MSG_TO_CLIENT",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0008": {
+      "name": "ICBM__EVIL_REQUEST",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "evilFlags",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "evil username",
+          "type": "string08"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_EVIL_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220808150832/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_EVIL_REQUEST",
+      "retrieved": "2022-08-08"
+    },
+    "0004/0009": {
+      "name": "ICBM__EVIL_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "evilDeltaApplied",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "updatedEvilValue",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_EVIL_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20230218121132/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_EVIL_REPLY",
+      "retrieved": "2023-02-18"
+    },
+    "0004/000A": {
+      "name": "ICBM__MISSED_CALLS",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "missedCallArray",
+          "type": "Rest of SNAC array of ICBM Missed Call"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "senderInfo",
+          "type": "OSERVICE__USERINFO"
+        },
+        {
+          "name": "numMissed",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "reason",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_MISSED_CALLS",
+      "archiveUrl": "https://web.archive.org/web/20220808150834/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_MISSED_CALLS",
+      "retrieved": "2022-08-08"
+    },
+    "0004/000B": {
+      "name": "ICBM__CLIENT_ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "username",
+          "type": "string08"
+        },
+        {
+          "name": "code",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "errorInfo",
+          "type": "blob"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CLIENT_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250705124432/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CLIENT_ERR",
+      "retrieved": "2025-07-05"
+    },
+    "0004/000C": {
+      "name": "ICBM__HOST_ACK",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "username",
+          "type": "string08"
+        },
+        {
+          "name": "ackTlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_HOST_ACK",
+      "archiveUrl": "https://web.archive.org/web/20230218121132/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_HOST_ACK",
+      "retrieved": "2023-02-18"
+    },
+    "0004/000D": {
+      "name": "ICBM__SIN_STORED",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_STORED",
+      "archiveUrl": "https://web.archive.org/web/20220121091507/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_STORED",
+      "retrieved": "2022-01-21"
+    },
+    "0004/000E": {
+      "name": "ICBM__SIN_LIST_QUERY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_LIST_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250705124420/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_LIST_QUERY",
+      "retrieved": "2025-07-05"
+    },
+    "0004/000F": {
+      "name": "ICBM__SIN_LIST_REPLY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_LIST_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124419/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_LIST_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0010": {
+      "name": "ICBM__SIN_RETRIEVE",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_RETRIEVE",
+      "archiveUrl": "https://web.archive.org/web/20250705124430/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_RETRIEVE",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0011": {
+      "name": "ICBM__SIN_DELETE",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_DELETE",
+      "archiveUrl": "https://web.archive.org/web/20250705124420/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_DELETE",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0012": {
+      "name": "ICBM__NOTIFY_REQUEST",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_NOTIFY_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20250705124425/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_NOTIFY_REQUEST",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0013": {
+      "name": "ICBM__NOTIFY_REPLY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_NOTIFY_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250705124352/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_NOTIFY_REPLY",
+      "retrieved": "2025-07-05"
+    },
+    "0004/0014": {
+      "name": "ICBM__CLIENT_EVENT",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "username",
+          "type": "string08"
+        },
+        {
+          "name": "event",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CLIENT_EVENT",
+      "archiveUrl": "https://web.archive.org/web/20220808150843/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_CLIENT_EVENT",
+      "retrieved": "2022-08-08"
+    },
+    "0004/0017": {
+      "name": "ICBM__SIN_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.25",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20230218121132/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_SIN_REPLY",
+      "retrieved": "2023-02-18"
+    }
+  }
+}

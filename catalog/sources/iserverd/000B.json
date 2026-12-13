@@ -1,0 +1,179 @@
+{
+  "source": "iserverd",
+  "places": {
+    "000B": {
+      "label": "Usage stats service",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "000B/0001": {
+      "label": "Client / server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_0b_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215045/http://iserverd.khstu.ru/oscar/snac_0b_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "000B/0002": {
+      "label": "Set minimum report interval",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_0b_02.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215049/http://iserverd.khstu.ru/oscar/snac_0b_02.html",
+      "retrieved": "2021-10-23"
+    },
+    "000B/0003": {
+      "label": "Usage stats report",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "dword",
+          "type": "dword",
+          "size": 4
+        },
+        {
+          "name": "byte",
+          "type": "byte",
+          "size": 1
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "ascii",
+          "type": "ascii"
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_0b_03.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215059/http://iserverd.khstu.ru/oscar/snac_0b_03.html",
+      "retrieved": "2021-10-23"
+    },
+    "000B/0004": {
+      "label": "Usage stats report ack",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/snac_0b_04.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215049/http://iserverd.khstu.ru/oscar/snac_0b_04.html",
+      "retrieved": "2021-10-23"
+    }
+  }
+}

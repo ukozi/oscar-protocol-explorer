@@ -1,0 +1,203 @@
+{
+  "source": "nina",
+  "places": {
+    "0011": {
+      "name": "ICQCHAT_NAV",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQCHAT_NAV",
+      "archiveUrl": "https://web.archive.org/web/20220808130256/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQCHAT_NAV",
+      "retrieved": "2022-08-08"
+    },
+    "0011/0001": {
+      "name": "ICQCHAT_NAV__ERR",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220813205328/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_ERR",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0002": {
+      "name": "ICQCHAT_NAV__REQUEST_CHAT_RIGHTS",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_CHAT_RIGHTS",
+      "archiveUrl": "https://web.archive.org/web/20220813223006/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_CHAT_RIGHTS",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0003": {
+      "name": "ICQCHAT_NAV__REQUEST_EXCHANGE_INFO",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_EXCHANGE_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220813203236/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_EXCHANGE_INFO",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0004": {
+      "name": "ICQCHAT_NAV__REQUEST_ROOM_INFO",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_ROOM_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220813205132/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_ROOM_INFO",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0005": {
+      "name": "ICQCHAT_NAV__REQUEST_MORE_ROOM_INFO",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_MORE_ROOM_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220813210919/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_MORE_ROOM_INFO",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0006": {
+      "name": "ICQCHAT_NAV__REQUEST_OCCUPANT_LIST",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_OCCUPANT_LIST",
+      "archiveUrl": "https://web.archive.org/web/20220813213644/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_REQUEST_OCCUPANT_LIST",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0007": {
+      "name": "ICQCHAT_NAV__SEARCH_FOR_ROOM",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_SEARCH_FOR_ROOM",
+      "archiveUrl": "https://web.archive.org/web/20220813205249/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_SEARCH_FOR_ROOM",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0008": {
+      "name": "ICQCHAT_NAV__CREATE_ROOM",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_CREATE_ROOM",
+      "archiveUrl": "https://web.archive.org/web/20220813204027/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_CREATE_ROOM",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0009": {
+      "name": "ICQCHAT_NAV__NAV_INFO",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_NAV_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220813212712/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_NAV_INFO",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000A": {
+      "name": "ICQCHAT_NAV__POPULAR_ROOMS_QUERY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_ROOMS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220813214405/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_ROOMS_QUERY",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000B": {
+      "name": "ICQCHAT_NAV__POPULAR_ROOMS_REPLY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_ROOMS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220813220501/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_ROOMS_REPLY",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000C": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_DECLARE",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_DECLARE",
+      "archiveUrl": "https://web.archive.org/web/20220813222115/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_DECLARE",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000D": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_RESIGN",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_RESIGN",
+      "archiveUrl": "https://web.archive.org/web/20220813210846/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_RESIGN",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000E": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_QUIT",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_QUIT",
+      "archiveUrl": "https://web.archive.org/web/20220813222009/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_QUIT",
+      "retrieved": "2022-08-13"
+    },
+    "0011/000F": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_JOIN_QUERY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_JOIN_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220813214821/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_JOIN_QUERY",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0010": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_JOIN_REPLY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_JOIN_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220813213832/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_JOIN_REPLY",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0011": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_LEAVE",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_LEAVE",
+      "archiveUrl": "https://web.archive.org/web/20220813214545/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_LEAVE",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0012": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_REPORT_JOINED",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_REPORT_JOINED",
+      "archiveUrl": "https://web.archive.org/web/20220813203853/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_REPORT_JOINED",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0013": {
+      "name": "ICQCHAT_NAV__GROUP_LEADER_REPORT_LEFT",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_REPORT_LEFT",
+      "archiveUrl": "https://web.archive.org/web/20220813204703/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_GROUP_LEADER_REPORT_LEFT",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0014": {
+      "name": "ICQCHAT_NAV__POPULAR_DOMAINS_QUERY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_DOMAINS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220813203718/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_DOMAINS_QUERY",
+      "retrieved": "2022-08-13"
+    },
+    "0011/0015": {
+      "name": "ICQCHAT_NAV__POPULAR_DOMAINS_REPLY",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_DOMAINS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220813202648/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQCHAT_NAV_POPULAR_DOMAINS_REPLY",
+      "retrieved": "2022-08-13"
+    }
+  }
+}

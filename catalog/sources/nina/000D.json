@@ -1,0 +1,103 @@
+{
+  "source": "nina",
+  "places": {
+    "000D": {
+      "name": "CHAT_NAV",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/CHAT_NAV",
+      "archiveUrl": "https://web.archive.org/web/20220731180204/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/CHAT_NAV",
+      "retrieved": "2022-07-31"
+    },
+    "000D/0001": {
+      "name": "CHAT_NAV__ERR",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_ERR",
+      "archiveUrl": "https://web.archive.org/web/20260814135418/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_ERR",
+      "retrieved": "2026-08-14"
+    },
+    "000D/0002": {
+      "name": "CHAT_NAV__REQUEST_CHAT_RIGHTS",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_CHAT_RIGHTS",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_CHAT_RIGHTS",
+      "retrieved": "2022-08-08"
+    },
+    "000D/0003": {
+      "name": "CHAT_NAV__REQUEST_EXCHANGE_INFO",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_EXCHANGE_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250910233300/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_EXCHANGE_INFO",
+      "retrieved": "2025-09-10"
+    },
+    "000D/0004": {
+      "name": "CHAT_NAV__REQUEST_ROOM_INFO",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_ROOM_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220130211951/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_ROOM_INFO",
+      "retrieved": "2022-01-30"
+    },
+    "000D/0005": {
+      "name": "CHAT_NAV__REQUEST_MORE_ROOM_INFO",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_MORE_ROOM_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220808145328/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_MORE_ROOM_INFO",
+      "retrieved": "2022-08-08"
+    },
+    "000D/0006": {
+      "name": "CHAT_NAV__REQUEST_OCCUPANT_LIST",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_OCCUPANT_LIST",
+      "archiveUrl": "https://web.archive.org/web/20211018082744/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_REQUEST_OCCUPANT_LIST",
+      "retrieved": "2021-10-18"
+    },
+    "000D/0007": {
+      "name": "CHAT_NAV__SEARCH_FOR_ROOM",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_SEARCH_FOR_ROOM",
+      "archiveUrl": "https://web.archive.org/web/20220808150839/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_SEARCH_FOR_ROOM",
+      "retrieved": "2022-08-08"
+    },
+    "000D/0008": {
+      "name": "CHAT_NAV__CREATE_ROOM",
+      "direction": "client",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_CREATE_ROOM",
+      "archiveUrl": "https://web.archive.org/web/20211018073826/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_CREATE_ROOM",
+      "retrieved": "2021-10-18"
+    },
+    "000D/0009": {
+      "name": "CHAT_NAV__NAV_INFO",
+      "direction": "server",
+      "service": "CHAT",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_NAV_INFO",
+      "archiveUrl": "https://web.archive.org/web/20250912003623/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/CHAT_NAV_NAV_INFO",
+      "retrieved": "2025-09-12"
+    }
+  }
+}

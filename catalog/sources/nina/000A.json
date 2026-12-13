@@ -1,0 +1,24 @@
+{
+  "source": "nina",
+  "places": {
+    "000A": {
+      "name": "USER_LOOKUP",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/USER_LOOKUP",
+      "archiveUrl": "https://web.archive.org/web/20220731180156/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/USER_LOOKUP",
+      "retrieved": "2022-07-31"
+    },
+    "000A/0003": {
+      "name": "USER_LOOKUP__FIND_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/USER_LOOKUP_FIND_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250912061456/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/USER_LOOKUP_FIND_REPLY",
+      "retrieved": "2025-09-12"
+    }
+  }
+}

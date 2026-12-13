@@ -1,0 +1,24 @@
+{
+  "source": "nina",
+  "places": {
+    "0022": {
+      "name": "PLUGIN",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/PLUGIN",
+      "archiveUrl": "https://web.archive.org/web/20220528040218/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/PLUGIN",
+      "retrieved": "2022-05-28"
+    },
+    "0022/0002": {
+      "name": "PLUGIN__UPDATE_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PLUGIN_UPDATE_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220131033127/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PLUGIN_UPDATE_QUERY",
+      "retrieved": "2022-01-31"
+    }
+  }
+}

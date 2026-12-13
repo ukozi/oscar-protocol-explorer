@@ -1,0 +1,53 @@
+{
+  "source": "nina",
+  "places": {
+    "000F": {
+      "name": "ODIR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ODIR",
+      "archiveUrl": "https://web.archive.org/web/20220731180201/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ODIR",
+      "retrieved": "2022-07-31"
+    },
+    "000F/0001": {
+      "name": "ODIR__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220130211948/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_ERR",
+      "retrieved": "2022-01-30"
+    },
+    "000F/0003": {
+      "name": "ODIR__INFO_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_INFO_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20250910233423/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_INFO_REPLY",
+      "retrieved": "2025-09-10"
+    },
+    "000F/0004": {
+      "name": "ODIR__KEYWORD_LIST_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_KEYWORD_LIST_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220130211944/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_KEYWORD_LIST_QUERY",
+      "retrieved": "2022-01-30"
+    },
+    "000F/0005": {
+      "name": "ODIR__KEYWORD_LIST_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.8",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_KEYWORD_LIST_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220123111151/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ODIR_KEYWORD_LIST_REPLY",
+      "retrieved": "2022-01-23"
+    }
+  }
+}

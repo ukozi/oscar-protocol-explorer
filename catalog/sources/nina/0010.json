@@ -1,0 +1,70 @@
+{
+  "source": "nina",
+  "places": {
+    "0010": {
+      "name": "BART",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/BART",
+      "archiveUrl": "https://web.archive.org/web/20220731180204/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/BART",
+      "retrieved": "2022-07-31"
+    },
+    "0010/0001": {
+      "name": "BART__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220808150845/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_ERR",
+      "retrieved": "2022-08-08"
+    },
+    "0010/0003": {
+      "name": "BART__UPLOAD_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "fields": [
+        {
+          "name": "code",
+          "type": "uint8 (byte)",
+          "size": 1
+        },
+        {
+          "name": "id",
+          "type": "BART__ID"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_UPLOAD_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_UPLOAD_REPLY",
+      "retrieved": "2022-08-08"
+    },
+    "0010/0005": {
+      "name": "BART__DOWNLOAD_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_DOWNLOAD_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220808150834/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_DOWNLOAD_REPLY",
+      "retrieved": "2022-08-08"
+    },
+    "0010/0006": {
+      "name": "BART__DOWNLOAD2_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.9",
+      "fields": [
+        {
+          "name": "request",
+          "type": "Rest of SNAC array of BART__IDs_wName"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_DOWNLOAD2_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250910233324/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BART_DOWNLOAD2_QUERY",
+      "retrieved": "2025-09-10"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "source": "iserverd",
+  "places": {
+    "0015": {
+      "label": "ICQ specific extensions service",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "0015/0001": {
+      "label": "Client / server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "struct",
+          "type": "struct"
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_15_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215047/http://iserverd.khstu.ru/oscar/snac_15_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "0015/0002": {
+      "label": "Meta information request",
+      "direction": "client",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        },
+        {
+          "name": "dword (LE)",
+          "type": "dword (LE)",
+          "size": 4
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_15_02.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215048/http://iserverd.khstu.ru/oscar/snac_15_02.html",
+      "retrieved": "2021-10-23"
+    },
+    "0015/0003": {
+      "label": "Meta information response",
+      "direction": "server",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        },
+        {
+          "name": "dword (LE)",
+          "type": "dword (LE)",
+          "size": 4
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        },
+        {
+          "name": "word (LE)",
+          "type": "word (LE)",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_15_03.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215041/http://iserverd.khstu.ru/oscar/snac_15_03.html",
+      "retrieved": "2021-10-23"
+    }
+  }
+}

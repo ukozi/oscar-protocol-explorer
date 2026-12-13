@@ -1,0 +1,24 @@
+{
+  "source": "nina",
+  "places": {
+    "0040": {
+      "name": "AOL",
+      "service": "BOS",
+      "status": "Pending",
+      "version": "1.3",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/AOL",
+      "archiveUrl": "https://web.archive.org/web/20220731174640/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/AOL",
+      "retrieved": "2022-07-31"
+    },
+    "0040/0001": {
+      "name": "AOL__ERR",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Pending",
+      "version": "1.3",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AOL_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220731180151/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AOL_ERR",
+      "retrieved": "2022-07-31"
+    }
+  }
+}

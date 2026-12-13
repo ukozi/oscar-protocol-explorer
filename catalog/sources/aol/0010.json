@@ -1,0 +1,114 @@
+{
+  "source": "aol",
+  "places": {
+    "0010": {
+      "name": "BART",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0010/0001": {
+      "name": "BART__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0010/0002": {
+      "name": "BART__UPLOAD",
+      "fields": [
+        {
+          "name": "type",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "len",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "data",
+          "type": "Array of u08 length len"
+        }
+      ],
+      "uses": [
+        "BART__ID_TYPES"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0010/0003": {
+      "name": "BART__UPLOAD_REPLY",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u08",
+          "size": 1
+        },
+        {
+          "name": "id",
+          "type": "BART__ID"
+        }
+      ],
+      "uses": [
+        "BART__REPLY_CODES"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0010/0006": {
+      "name": "BART__DOWNLOAD2",
+      "fields": [
+        {
+          "name": "request",
+          "type": "Rest of SNAC array of BART__IDs_wName"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0010/0007": {
+      "name": "BART__DOWNLOAD_REPLY2",
+      "fields": [
+        {
+          "name": "refname",
+          "type": "string08"
+        },
+        {
+          "name": "qr_id",
+          "type": "BART__QUERY_REPLY_ID"
+        },
+        {
+          "name": "len",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "data",
+          "type": "Array of u08 length len"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

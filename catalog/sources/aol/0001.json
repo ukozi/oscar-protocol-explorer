@@ -1,0 +1,299 @@
+{
+  "source": "aol",
+  "places": {
+    "0001": {
+      "name": "OSERVICE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0001": {
+      "name": "OSERVICE__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0002": {
+      "name": "OSERVICE__CLIENT_ONLINE",
+      "fields": [
+        {
+          "name": "groupVersions",
+          "type": "Rest of SNAC array of OSERVICE__Version"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0003": {
+      "name": "OSERVICE__HOST_ONLINE",
+      "fields": [
+        {
+          "name": "groups",
+          "type": "Rest of SNAC array of u16"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0004": {
+      "name": "OSERVICE__SERVICE_REQUEST",
+      "fields": [
+        {
+          "name": "foodgroup",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "qualifyingParameters",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "OSERVICE__SERVICE_REQUEST_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0005": {
+      "name": "OSERVICE__SERVICE_RESPONSE",
+      "fields": [
+        {
+          "name": "connectInfo",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "OSERVICE__SERVICE_RESPONSE_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0006": {
+      "name": "OSERVICE__RATE_PARAMS_QUERY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0007": {
+      "name": "OSERVICE__RATE_PARAMS_REPLY",
+      "fields": [
+        {
+          "name": "numClasses",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "rateParameters",
+          "type": "Array of OSERVICE__Rate_Parameters length numClasses"
+        },
+        {
+          "name": "rateMembers",
+          "type": "Array of OSERVICE__Rate_Class_Members length numClasses"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0008": {
+      "name": "OSERVICE__RATE_ADD_PARAM_SUB",
+      "fields": [
+        {
+          "name": "classIds",
+          "type": "Rest of SNAC array of u16"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0009": {
+      "name": "OSERVICE__RATE_DEL_PARAM_SUB",
+      "fields": [
+        {
+          "name": "classIds",
+          "type": "Rest of SNAC array of u16"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000A": {
+      "name": "OSERVICE__RATE_PARAM_CHANGE",
+      "fields": [
+        {
+          "name": "rateCode",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "rateParameters",
+          "type": "Rest of SNAC array of OSERVICE__Rate_Parameters"
+        }
+      ],
+      "uses": [
+        "OSERVICE__RATE_CODE"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000B": {
+      "name": "OSERVICE__PAUSE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000C": {
+      "name": "OSERVICE__PAUSE_ACK",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000D": {
+      "name": "OSERVICE__RESUME",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000E": {
+      "name": "OSERVICE__NICK_INFO_QUERY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/000F": {
+      "name": "OSERVICE__NICK_INFO_UPDATE",
+      "fields": [
+        {
+          "name": "info",
+          "type": "Rest of SNAC array of OSERVICE__NickwInfo"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0010": {
+      "name": "OSERVICE__EVIL_NOTIFICATION",
+      "fields": [
+        {
+          "name": "newEvil",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "vilifier",
+          "type": "OSERVICE__NickwInfo"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0011": {
+      "name": "OSERVICE__IDLE_NOTIFICATION",
+      "fields": [
+        {
+          "name": "idleTime",
+          "type": "u32",
+          "size": 4
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0012": {
+      "name": "OSERVICE__MIGRATE_GROUPS",
+      "fields": [
+        {
+          "name": "allGroups",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "tlvAuthData",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "OSERVICE__MIGRATE_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/001E": {
+      "name": "OSERVICE__SET_NICKINFO_FIELDS",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "OSERVICE__NICK_INFO_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0021": {
+      "name": "OSERVICE__BART_REPLY",
+      "fields": [
+        {
+          "name": "replyIds",
+          "type": "Rest of SNAC array of BART__ID"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0022": {
+      "name": "OSERVICE__BART_QUERY2",
+      "fields": [
+        {
+          "name": "ids",
+          "type": "Rest of SNAC array of BART__ID"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0001/0023": {
+      "name": "OSERVICE__BART_REPLY2",
+      "fields": [
+        {
+          "name": "reply_ids",
+          "type": "Rest of SNAC array of BART__QUERY_REPLY_ID"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

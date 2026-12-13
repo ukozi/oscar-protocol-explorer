@@ -1,0 +1,53 @@
+{
+  "source": "aol",
+  "places": {
+    "0006": {
+      "name": "INVITE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0006/0001": {
+      "name": "INVITE__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0006/0002": {
+      "name": "INVITE__REQUEST",
+      "fields": [
+        {
+          "name": "inviteTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "INVITE__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0006/0003": {
+      "name": "REQUEST_ACK",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

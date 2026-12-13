@@ -1,0 +1,347 @@
+{
+  "source": "aol",
+  "places": {
+    "0004": {
+      "name": "ICBM",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0001": {
+      "name": "ICBM__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0002": {
+      "name": "ICBM__ADD_PARAMETERS",
+      "fields": [
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "icbmFlags",
+          "type": "u32",
+          "size": 4
+        },
+        {
+          "name": "maxIncomingICBMLen",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "maxSourceEvil",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "maxDestinationEvil",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "minInterICBMInterval",
+          "type": "u32",
+          "size": 4
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__PARAMETER_FLAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0003": {
+      "name": "ICBM__DELETE_PARAMETERS",
+      "fields": [
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0004": {
+      "name": "ICBM__PARAMETER_QUERY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0005": {
+      "name": "ICBM__PARAMETER_REPLY",
+      "fields": [
+        {
+          "name": "maxSlots",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "icbmFlags",
+          "type": "u32",
+          "size": 4
+        },
+        {
+          "name": "maxIncomingICBMLen",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "maxSourceEvil",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "maxDestinationEvil",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "minInterICBMInterval",
+          "type": "u32",
+          "size": 4
+        }
+      ],
+      "uses": [
+        "ICBM__PARAMETER_FLAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0006": {
+      "name": "ICBM__CHANNEL_MSG_TOHOST",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM__Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "destLoginId",
+          "type": "string08"
+        },
+        {
+          "name": "icbmTlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0007": {
+      "name": "ICBM__CHANNEL_MSG_TOCLIENT",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM__Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "info",
+          "type": "OSERVICE__NickwInfo"
+        },
+        {
+          "name": "icbmTlvs",
+          "type": "TLV"
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0008": {
+      "name": "ICBM__EVIL_REQUEST",
+      "fields": [
+        {
+          "name": "evilFlags",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "evilLoginId",
+          "type": "string08"
+        }
+      ],
+      "uses": [
+        "ICBM__EVIL_REQUEST_FLAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0009": {
+      "name": "ICBM__EVIL_REPLY",
+      "fields": [
+        {
+          "name": "evilDeltaApplied",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "updatedEvilValue",
+          "type": "u16",
+          "size": 2
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/000A": {
+      "name": "ICBM__MISSED_CALLS",
+      "fields": [
+        {
+          "name": "missedCallArray",
+          "type": "Rest of SNAC array of ICBM__Missed_Call"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/000B": {
+      "name": "ICBM__CLIENT_ERR",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM__Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "loginId",
+          "type": "string08"
+        },
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorInfo",
+          "type": "blob"
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__CLIENT_ERRORS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/000C": {
+      "name": "ICBM__HOST_ACK",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM__Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "loginId",
+          "type": "string08"
+        },
+        {
+          "name": "ackTlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__ACK_TLV_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0010": {
+      "name": "ICBM__OFFLINE_RETRIEVE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0014": {
+      "name": "ICBM__CLIENT_EVENT",
+      "fields": [
+        {
+          "name": "cookie",
+          "type": "ICBM__Cookie"
+        },
+        {
+          "name": "channel",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "loginId",
+          "type": "string08"
+        },
+        {
+          "name": "event",
+          "type": "u16",
+          "size": 2
+        }
+      ],
+      "uses": [
+        "ICBM__CHANNELS",
+        "ICBM__EVENTS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0004/0017": {
+      "name": "ICBM__OFFLINE_RETRIEVE_REPLY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

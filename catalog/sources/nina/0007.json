@@ -1,0 +1,103 @@
+{
+  "source": "nina",
+  "places": {
+    "0007": {
+      "name": "ADMIN",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ADMIN",
+      "archiveUrl": "https://web.archive.org/web/20220731180214/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ADMIN",
+      "retrieved": "2022-07-31"
+    },
+    "0007/0001": {
+      "name": "ADMIN__ERR",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ERR",
+      "archiveUrl": "https://web.archive.org/web/20211018063928/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ERR",
+      "retrieved": "2021-10-18"
+    },
+    "0007/0002": {
+      "name": "ADMIN__INFO_QUERY",
+      "direction": "client",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20220528051803/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_QUERY",
+      "retrieved": "2022-05-28"
+    },
+    "0007/0003": {
+      "name": "ADMIN__INFO_REPLY",
+      "direction": "server",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528051329/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0007/0004": {
+      "name": "ADMIN__INFO_CHANGE_REQUEST",
+      "direction": "client",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_CHANGE_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20211128032812/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_CHANGE_REQUEST",
+      "retrieved": "2021-11-28"
+    },
+    "0007/0005": {
+      "name": "ADMIN__INFO_CHANGE_REPLY",
+      "direction": "server",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_CHANGE_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528034442/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_INFO_CHANGE_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0007/0006": {
+      "name": "ADMIN__ACCT_CONFIRM_REQUEST",
+      "direction": "client",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_CONFIRM_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220528032731/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_CONFIRM_REQUEST",
+      "retrieved": "2022-05-28"
+    },
+    "0007/0007": {
+      "name": "ADMIN__ACCT_CONFIRM_REPLY",
+      "direction": "server",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_CONFIRM_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528041557/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_CONFIRM_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0007/0008": {
+      "name": "ADMIN__ACCT_DELETE_REQUEST",
+      "direction": "client",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_DELETE_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20211128032617/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_DELETE_REQUEST",
+      "retrieved": "2021-11-28"
+    },
+    "0007/0009": {
+      "name": "ADMIN__ACCT_DELETE_REPLY",
+      "direction": "server",
+      "service": "ADMIN",
+      "status": "Active",
+      "version": "1.9",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_DELETE_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528034053/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ADMIN_ACCT_DELETE_REPLY",
+      "retrieved": "2022-05-28"
+    }
+  }
+}

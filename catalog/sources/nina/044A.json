@@ -1,0 +1,63 @@
+{
+  "source": "nina",
+  "places": {
+    "044A": {
+      "name": "ARS",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ARS",
+      "archiveUrl": "https://web.archive.org/web/20220731180159/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ARS",
+      "retrieved": "2022-07-31"
+    },
+    "044A/0001": {
+      "name": "ARS__ERR",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250910233251/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_ERR",
+      "retrieved": "2025-09-10"
+    },
+    "044A/0002": {
+      "name": "ARS__LISTEN_QUERY",
+      "direction": "client",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_LISTEN_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250705124511/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_LISTEN_QUERY",
+      "retrieved": "2025-07-05"
+    },
+    "044A/0003": {
+      "name": "ARS__LISTEN_REPLY",
+      "direction": "server",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_LISTEN_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220214172622/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_LISTEN_REPLY",
+      "retrieved": "2022-02-14"
+    },
+    "044A/0004": {
+      "name": "ARS__CONNECT_REQ",
+      "direction": "client",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_CONNECT_REQ",
+      "archiveUrl": "https://web.archive.org/web/20250705124352/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_CONNECT_REQ",
+      "retrieved": "2025-07-05"
+    },
+    "044A/0005": {
+      "name": "ARS__CONNECT_ACK",
+      "direction": "server",
+      "service": "ARS",
+      "status": "Active",
+      "version": "1.5",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_CONNECT_ACK",
+      "archiveUrl": "https://web.archive.org/web/20250705124436/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ARS_CONNECT_ACK",
+      "retrieved": "2025-07-05"
+    }
+  }
+}

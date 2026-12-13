@@ -1,0 +1,33 @@
+{
+  "source": "nina",
+  "places": {
+    "0008": {
+      "name": "POPUP",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/POPUP",
+      "archiveUrl": "https://web.archive.org/web/20211018073252/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/POPUP",
+      "retrieved": "2021-10-18"
+    },
+    "0008/0001": {
+      "name": "POPUP__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/POPUP_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250705124353/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/POPUP_ERR",
+      "retrieved": "2025-07-05"
+    },
+    "0008/0002": {
+      "name": "POPUP__DISPLAY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.1",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/POPUP_DISPLAY",
+      "archiveUrl": "https://web.archive.org/web/20250705124424/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/POPUP_DISPLAY",
+      "retrieved": "2025-07-05"
+    }
+  }
+}

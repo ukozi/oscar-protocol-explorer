@@ -1,0 +1,303 @@
+{
+  "source": "nina",
+  "places": {
+    "0015": {
+      "name": "ICQ",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQ",
+      "archiveUrl": "https://web.archive.org/web/20220731180158/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ICQ",
+      "retrieved": "2022-07-31"
+    },
+    "0015/0001": {
+      "name": "ICQ__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250705124323/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_ERR",
+      "retrieved": "2025-07-05"
+    },
+    "0015/0002": {
+      "name": "ICQ__DB_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250705124245/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY",
+      "retrieved": "2025-07-05"
+    },
+    "0015/0002/meta-07D0-03F3": {
+      "name": "INFO_SET_WORKINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_WORKINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150847/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_WORKINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-03FD": {
+      "name": "INFO_SET_MOREINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_MOREINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150834/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_MOREINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0406": {
+      "name": "INFO_SET_NOTESINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_NOTESINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_NOTESINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-040B": {
+      "name": "INFO_SET_EMAILINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_EMAILINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_EMAILINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0410": {
+      "name": "INFO_SET_INTINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_INTINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150835/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_INTINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-041A": {
+      "name": "INFO_SET_AFFILAT",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_AFFILAT",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_AFFILAT",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0424": {
+      "name": "INFO_SET_PERMS",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_PERMS",
+      "archiveUrl": "https://web.archive.org/web/20220808150833/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_PERMS",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-042E": {
+      "name": "INFO_SET_PASSWORD",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_PASSWORD",
+      "archiveUrl": "https://web.archive.org/web/20220808150834/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_PASSWORD",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-04B2": {
+      "name": "INFO_REQ_FULLINFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_REQ_FULLINFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150913/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_REQ_FULLINFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0515": {
+      "name": "SEARCH_BY_DETAILS",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_DETAILS",
+      "archiveUrl": "https://web.archive.org/web/20220808150834/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_DETAILS",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-051F": {
+      "name": "INFO_REQ_WP_UIN",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_REQ_WP_UIN",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_REQ_WP_UIN",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0533": {
+      "name": "SEARCH_WHITE",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_WHITE",
+      "archiveUrl": "https://web.archive.org/web/20220808150833/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_WHITE",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0547": {
+      "name": "SEARCH_BY_EMAIL2",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_EMAIL2",
+      "archiveUrl": "https://web.archive.org/web/20220808150836/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_EMAIL2",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0551": {
+      "name": "SEARCH_WHITE2",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_WHITE2",
+      "archiveUrl": "https://web.archive.org/web/20221002120521/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_WHITE2",
+      "retrieved": "2022-10-02"
+    },
+    "0015/0002/meta-07D0-0569": {
+      "name": "SEARCH_BY_UIN2",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_UIN2",
+      "archiveUrl": "https://web.archive.org/web/20220808150836/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_UIN2",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0573": {
+      "name": "SEARCH_BY_EMAIL3",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_EMAIL3",
+      "archiveUrl": "https://web.archive.org/web/20220808150847/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEARCH_BY_EMAIL3",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-0C3A": {
+      "name": "INFO_SET_INFO",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220808150843/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/INFO_SET_INFO",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0002/meta-07D0-2008": {
+      "name": "SEND_SPAM_REPORT",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEND_SPAM_REPORT",
+      "archiveUrl": "https://web.archive.org/web/20220808150840/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_QUERY/REQ_INFORMATION/SEND_SPAM_REPORT",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003": {
+      "name": "ICQ__DB_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220130211948/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY",
+      "retrieved": "2022-01-30"
+    },
+    "0015/0003/meta-07DA-008C": {
+      "name": "INFO_SETINT_ACK",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_SETINT_ACK",
+      "archiveUrl": "https://web.archive.org/web/20220808145707/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_SETINT_ACK",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003/meta-07DA-00C8": {
+      "name": "INFO_USER_INFO2",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_USER_INFO2",
+      "archiveUrl": "https://web.archive.org/web/20220808145715/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_USER_INFO2",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003/meta-07DA-00DC": {
+      "name": "INFO_MORE",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_MORE",
+      "archiveUrl": "https://web.archive.org/web/20220808150831/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_MORE",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003/meta-07DA-00FA": {
+      "name": "INFO_AFFILATIONS",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_AFFILATIONS",
+      "archiveUrl": "https://web.archive.org/web/20220808145328/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_AFFILATIONS",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003/meta-07DA-010E": {
+      "name": "INFO_HPAGE_CAT",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_HPAGE_CAT",
+      "archiveUrl": "https://web.archive.org/web/20220808145711/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_HPAGE_CAT",
+      "retrieved": "2022-08-08"
+    },
+    "0015/0003/meta-07DA-01A4": {
+      "name": "WHITE_FOUND",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/WHITE_FOUND",
+      "archiveUrl": "https://web.archive.org/web/20221002125736/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/WHITE_FOUND",
+      "retrieved": "2022-10-02"
+    },
+    "0015/0003/meta-07DA-01AE": {
+      "name": "WHITE_LAST_FOUND",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/WHITE_LAST_FOUND",
+      "archiveUrl": "https://web.archive.org/web/20221002135754/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/WHITE_LAST_FOUND",
+      "retrieved": "2022-10-02"
+    },
+    "0015/0003/meta-07DA-0C3F": {
+      "name": "INFO_SET_RESULT",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.2",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_SET_RESULT",
+      "archiveUrl": "https://web.archive.org/web/20220808150835/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICQ_DB_REPLY/RESP_INFORMATION/INFO_SET_RESULT",
+      "retrieved": "2022-08-08"
+    }
+  }
+}

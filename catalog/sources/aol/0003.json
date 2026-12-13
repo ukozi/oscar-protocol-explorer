@@ -1,0 +1,122 @@
+{
+  "source": "aol",
+  "places": {
+    "0003": {
+      "name": "BUDDY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/0001": {
+      "name": "BUDDY__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/0002": {
+      "name": "BUDDY__RIGHTS_QUERY",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "BUDDY__RIGHTS_QUERY_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/0003": {
+      "name": "BUDDY__RIGHTS_REPLY",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "BUDDY__RIGHTS_REPLY_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/000A": {
+      "name": "BUDDY__REJECT_NOTIFICATION",
+      "fields": [
+        {
+          "name": "loginIds",
+          "type": "Rest of SNAC array of string08"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/000B": {
+      "name": "BUDDY__ARRIVED",
+      "fields": [
+        {
+          "name": "arrivedInfos",
+          "type": "Rest of SNAC array of OSERVICE__NickwInfo"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/000C": {
+      "name": "BUDDY__DEPARTED",
+      "fields": [
+        {
+          "name": "arrivedInfos",
+          "type": "Rest of SNAC array of OSERVICE__NickwInfo"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/000F": {
+      "name": "BUDDY__ADD_TEMP_BUDDIES",
+      "fields": [
+        {
+          "name": "loginIds",
+          "type": "Rest of SNAC array of string08"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0003/0010": {
+      "name": "BUDDY__DEL_TEMP_BUDDIES",
+      "fields": [
+        {
+          "name": "loginIds",
+          "type": "Rest of SNAC array of string08"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

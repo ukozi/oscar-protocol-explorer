@@ -1,0 +1,194 @@
+{
+  "source": "nina",
+  "places": {
+    "0003": {
+      "name": "BUDDY",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/BUDDY",
+      "archiveUrl": "https://web.archive.org/web/20220731180205/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/BUDDY",
+      "retrieved": "2022-07-31"
+    },
+    "0003/0001": {
+      "name": "BUDDY__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ERR",
+      "archiveUrl": "https://web.archive.org/web/20250705124408/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ERR",
+      "retrieved": "2025-07-05"
+    },
+    "0003/0002": {
+      "name": "BUDDY__RIGHTS_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        },
+        {
+          "name": "FLAGS",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20211018085503/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_QUERY",
+      "retrieved": "2021-10-18"
+    },
+    "0003/0003": {
+      "name": "BUDDY__RIGHTS_REPLY",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        },
+        {
+          "name": "BUDDY__TLV_TAGS_PARM_MAX_BUDDIES",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "BUDDY__TLV_TAGS_PARM_MAX_WATCHERS",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "BUDDY__TLV_TAGS_PARM_MAX_ICQ_BROAD",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "BUDDY__TLV_TAGS_PARM_MAX_TEMP_BUDDIES",
+          "type": "uint16 (word)",
+          "size": 2
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20211018083904/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_REPLY",
+      "retrieved": "2021-10-18"
+    },
+    "0003/0004": {
+      "name": "BUDDY__ADD_BUDDIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ADD_BUDDIES",
+      "archiveUrl": "https://web.archive.org/web/20250705124416/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ADD_BUDDIES",
+      "retrieved": "2025-07-05"
+    },
+    "0003/0006": {
+      "name": "BUDDY__WATCHER_LIST_QUERY",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_LIST_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20250705124408/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_LIST_QUERY",
+      "retrieved": "2025-07-05"
+    },
+    "0003/0007": {
+      "name": "BUDDY__WATCHER_LIST_RESPONSE",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_LIST_RESPONSE",
+      "archiveUrl": "https://web.archive.org/web/20220130211945/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_LIST_RESPONSE",
+      "retrieved": "2022-01-30"
+    },
+    "0003/0008": {
+      "name": "BUDDY__WATCHER_SUB_REQUEST",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_SUB_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220808145328/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_SUB_REQUEST",
+      "retrieved": "2022-08-08"
+    },
+    "0003/0009": {
+      "name": "BUDDY__WATCHER_NOTIFICATION",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_NOTIFICATION",
+      "archiveUrl": "https://web.archive.org/web/20211018083521/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_WATCHER_NOTIFICATION",
+      "retrieved": "2021-10-18"
+    },
+    "0003/000A": {
+      "name": "BUDDY__REJECT_NOTIFICATION",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "usernames",
+          "type": "Rest of SNAC array of string08"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_REJECT_NOTIFICATION",
+      "archiveUrl": "https://web.archive.org/web/20211018083140/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_REJECT_NOTIFICATION",
+      "retrieved": "2021-10-18"
+    },
+    "0003/000B": {
+      "name": "BUDDY__ARRIVED",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "arrivedInfos",
+          "type": "Rest of SNAC array of OSERVICE__USERINFO"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ARRIVED",
+      "archiveUrl": "https://web.archive.org/web/20221006010907/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ARRIVED",
+      "retrieved": "2022-10-06"
+    },
+    "0003/000C": {
+      "name": "BUDDY__DEPARTED",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "arrivedInfos",
+          "type": "Rest of SNAC array of OSERVICE__USERINFO"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_DEPARTED",
+      "archiveUrl": "https://web.archive.org/web/20250705124407/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_DEPARTED",
+      "retrieved": "2025-07-05"
+    },
+    "0003/000F": {
+      "name": "BUDDY__ADD_TEMP_BUDDIES",
+      "direction": "client",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.10",
+      "fields": [
+        {
+          "name": "usernames",
+          "type": "Rest of SNAC array of string08"
+        }
+      ],
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ADD_TEMP_BUDDIES",
+      "archiveUrl": "https://web.archive.org/web/20211018084706/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_ADD_TEMP_BUDDIES",
+      "retrieved": "2021-10-18"
+    }
+  }
+}

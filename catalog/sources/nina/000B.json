@@ -1,0 +1,43 @@
+{
+  "source": "nina",
+  "places": {
+    "000B": {
+      "name": "STATS",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.13",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/STATS",
+      "archiveUrl": "https://web.archive.org/web/20220528051515/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/STATS",
+      "retrieved": "2022-05-28"
+    },
+    "000B/0001": {
+      "name": "STATS__ERR",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.13",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220808145734/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_ERR",
+      "retrieved": "2022-08-08"
+    },
+    "000B/0002": {
+      "name": "STATS__SET_MIN_REPORT_INTERVAL",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.13",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_SET_MIN_REPORT_INTERVAL",
+      "archiveUrl": "https://web.archive.org/web/20250705124349/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_SET_MIN_REPORT_INTERVAL",
+      "retrieved": "2025-07-05"
+    },
+    "000B/0004": {
+      "name": "STATS__REPORT_ACK",
+      "direction": "server",
+      "service": "BOS",
+      "status": "Active",
+      "version": "1.13",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_REPORT_ACK",
+      "archiveUrl": "https://web.archive.org/web/20250705124312/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/STATS_REPORT_ACK",
+      "retrieved": "2025-07-05"
+    }
+  }
+}

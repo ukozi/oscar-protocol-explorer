@@ -1,0 +1,169 @@
+{
+  "source": "aol",
+  "places": {
+    "0013": {
+      "name": "FEEDBAG",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0001": {
+      "name": "FEEDBAG__ERROR",
+      "fields": [
+        {
+          "name": "code",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "errorTLVs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "ERROR__CODE",
+        "ERROR__TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0002": {
+      "name": "FEEDBAG__RIGHTS_QUERY",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "FEEDBAG__RIGHTS_QUERY_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0003": {
+      "name": "FEEDBAG__RIGHTS_REPLY",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "uses": [
+        "FEEDBAG__RIGHTS_REPLY_TAGS"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0004": {
+      "name": "FEEDBAG__QUERY",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0006": {
+      "name": "FEEDBAG__REPLY",
+      "fields": [
+        {
+          "name": "numClasses",
+          "type": "u08",
+          "size": 1
+        },
+        {
+          "name": "numItems",
+          "type": "u16",
+          "size": 2
+        },
+        {
+          "name": "items",
+          "type": "Array of FEEDBAG__Item length numItems"
+        },
+        {
+          "name": "lastUpdate",
+          "type": "t70"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0007": {
+      "name": "FEEDBAG__USE",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0008": {
+      "name": "FEEDBAG__INSERT_ITEMS",
+      "fields": [
+        {
+          "name": "items",
+          "type": "Rest of SNAC array of FEEDBAG__Item"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0009": {
+      "name": "FEEDBAG__UPDATE_ITEMS",
+      "fields": [
+        {
+          "name": "items",
+          "type": "Rest of SNAC array of FEEDBAG__Item"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/000A": {
+      "name": "FEEDBAG__DELETE_ITEMS",
+      "fields": [
+        {
+          "name": "items",
+          "type": "Rest of SNAC array of FEEDBAG__Item"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/000E": {
+      "name": "STATUS",
+      "fields": [
+        {
+          "name": "statuses",
+          "type": "Rest of SNAC array of u16"
+        }
+      ],
+      "uses": [
+        "FEEDBAG__STATUS_CODES"
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0011": {
+      "name": "FEEDBAG__START_CLUSTER",
+      "fields": [
+        {
+          "name": "tlvs",
+          "type": "Rest of SNAC array of TLV"
+        }
+      ],
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    },
+    "0013/0012": {
+      "name": "FEEDBAG__END_CLUSTER",
+      "url": "http://dev.aol.com/aim/oscar/",
+      "archiveUrl": "https://web.archive.org/web/20090420103942/http://dev.aol.com/aim/oscar/",
+      "retrieved": "2009-04-20"
+    }
+  }
+}

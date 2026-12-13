@@ -1,0 +1,68 @@
+{
+  "source": "nina",
+  "places": {
+    "0016": {
+      "name": "AEG",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/AEG",
+      "archiveUrl": "https://web.archive.org/web/20220808141704/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/AEG",
+      "retrieved": "2022-08-08"
+    },
+    "0016/0001": {
+      "name": "AEG__ERR",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_ERR",
+      "archiveUrl": "https://web.archive.org/web/20220528035808/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_ERR",
+      "retrieved": "2022-05-28"
+    },
+    "0016/0002": {
+      "name": "AEG__CONFIG_QUERY",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CONFIG_QUERY",
+      "archiveUrl": "https://web.archive.org/web/20211018074929/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CONFIG_QUERY",
+      "retrieved": "2021-10-18"
+    },
+    "0016/0003": {
+      "name": "AEG__CONFIG_REPLY",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CONFIG_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20211018074442/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CONFIG_REPLY",
+      "retrieved": "2021-10-18"
+    },
+    "0016/0004": {
+      "name": "AEG__SET_CHAT_KEY_INFO",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_SET_CHAT_KEY_INFO",
+      "archiveUrl": "https://web.archive.org/web/20220528040403/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_SET_CHAT_KEY_INFO",
+      "retrieved": "2022-05-28"
+    },
+    "0016/0005": {
+      "name": "AEG__SET_CHAT_KEY_REPLY",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_SET_CHAT_KEY_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528051252/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_SET_CHAT_KEY_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0016/0006": {
+      "name": "AEG__CLIENT_CONTROL",
+      "service": "AEG",
+      "status": "Pending",
+      "version": "1.0",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CLIENT_CONTROL",
+      "archiveUrl": "https://web.archive.org/web/20220528041849/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/AEG_CLIENT_CONTROL",
+      "retrieved": "2022-05-28"
+    }
+  }
+}

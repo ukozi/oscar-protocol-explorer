@@ -1,0 +1,215 @@
+{
+  "source": "nina",
+  "places": {
+    "0018": {
+      "name": "ALERT",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ALERT",
+      "archiveUrl": "https://web.archive.org/web/20220731180205/https://wiki.nina.chat/wiki/Protocols/OSCAR/Foodgroups/ALERT",
+      "retrieved": "2022-07-31"
+    },
+    "0018/0001": {
+      "name": "ALERT__ERR",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_ERR",
+      "archiveUrl": "https://web.archive.org/web/20211018070733/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_ERR",
+      "retrieved": "2021-10-18"
+    },
+    "0018/0002": {
+      "name": "ALERT__SET_ALERT_REQUEST",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220528035044/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REQUEST",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0003": {
+      "name": "ALERT__SET_ALERT_REPLY",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528035508/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0004": {
+      "name": "ALERT__GET_SUBS_REQUEST",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_SUBS_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220528033329/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_SUBS_REQUEST",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0005": {
+      "name": "ALERT__GET_SUBS_RESPONSE",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_SUBS_RESPONSE",
+      "archiveUrl": "https://web.archive.org/web/20220528042905/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_SUBS_RESPONSE",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0006": {
+      "name": "ALERT__NOTIFY_CAPABILITIES",
+      "direction": "client",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_CAPABILITIES",
+      "archiveUrl": "https://web.archive.org/web/20220528041957/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_CAPABILITIES",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0007": {
+      "name": "ALERT__NOTIFY",
+      "direction": "server",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY",
+      "archiveUrl": "https://web.archive.org/web/20220528044917/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0008": {
+      "name": "ALERT__GET_RULE_REQUEST",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_RULE_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220528042624/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_RULE_REQUEST",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0009": {
+      "name": "ALERT__GET_RULE_REPLY",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_RULE_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528045326/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_RULE_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0018/000A": {
+      "name": "ALERT__GET_FEED_REQUEST",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_FEED_REQUEST",
+      "archiveUrl": "https://web.archive.org/web/20220528043217/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_FEED_REQUEST",
+      "retrieved": "2022-05-28"
+    },
+    "0018/000B": {
+      "name": "ALERT__GET_FEED_REPLY",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_FEED_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220528045922/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_GET_FEED_REPLY",
+      "retrieved": "2022-05-28"
+    },
+    "0018/000D": {
+      "name": "ALERT__REFRESH_FEED",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_REFRESH_FEED",
+      "archiveUrl": "https://web.archive.org/web/20220528040833/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_REFRESH_FEED",
+      "retrieved": "2022-05-28"
+    },
+    "0018/000E": {
+      "name": "ALERT__EVENT",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_EVENT",
+      "archiveUrl": "https://web.archive.org/web/20220528041446/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_EVENT",
+      "retrieved": "2022-05-28"
+    },
+    "0018/000F": {
+      "name": "ALERT__QOG_SNAC",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_QOG_SNAC",
+      "archiveUrl": "https://web.archive.org/web/20220528043438/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_QOG_SNAC",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0010": {
+      "name": "ALERT__REFRESH_FEED_STOCK",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_REFRESH_FEED_STOCK",
+      "archiveUrl": "https://web.archive.org/web/20211018071738/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_REFRESH_FEED_STOCK",
+      "retrieved": "2021-10-18"
+    },
+    "0018/0011": {
+      "name": "ALERT__NOTIFY_TRANSPORT",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_TRANSPORT",
+      "archiveUrl": "https://web.archive.org/web/20220528042412/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_TRANSPORT",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0012": {
+      "name": "ALERT__SET_ALERT_REQUEST_V2",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REQUEST_V2",
+      "archiveUrl": "https://web.archive.org/web/20220528042655/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REQUEST_V2",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0013": {
+      "name": "ALERT__SET_ALERT_REPLY_V2",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REPLY_V2",
+      "archiveUrl": "https://web.archive.org/web/20220528041521/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_SET_ALERT_REPLY_V2",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0014": {
+      "name": "ALERT__TRANSIT_REPLY",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_TRANSIT_REPLY",
+      "archiveUrl": "https://web.archive.org/web/20220703082301/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_TRANSIT_REPLY",
+      "retrieved": "2022-07-03"
+    },
+    "0018/0015": {
+      "name": "ALERT__NOTIFY_ACK",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_ACK",
+      "archiveUrl": "https://web.archive.org/web/20220528035356/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_ACK",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0016": {
+      "name": "ALERT__NOTIFY_DISPLAY_CAPABILITIES",
+      "direction": "client",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_DISPLAY_CAPABILITIES",
+      "archiveUrl": "https://web.archive.org/web/20220528034209/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_NOTIFY_DISPLAY_CAPABILITIES",
+      "retrieved": "2022-05-28"
+    },
+    "0018/0017": {
+      "name": "ALERT__USER_ONLINE",
+      "service": "BOS, ALERT",
+      "status": "Active",
+      "version": "1.139",
+      "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_USER_ONLINE",
+      "archiveUrl": "https://web.archive.org/web/20250705124435/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ALERT_USER_ONLINE",
+      "retrieved": "2025-07-05"
+    }
+  }
+}

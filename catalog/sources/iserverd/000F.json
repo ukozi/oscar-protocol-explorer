@@ -1,0 +1,68 @@
+{
+  "source": "iserverd",
+  "places": {
+    "000F": {
+      "label": "Directory search (aim new search)",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "000F/0001": {
+      "label": "Client / server error",
+      "direction": "both",
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "http://iserverd.khstu.ru/oscar/snac_0f_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215048/http://iserverd.khstu.ru/oscar/snac_0f_01.html",
+      "retrieved": "2021-10-23"
+    },
+    "000F/0002": {
+      "label": "Client search user request",
+      "direction": "client",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "000F/0003": {
+      "label": "Server reply for search request (found users)",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    },
+    "000F/0004": {
+      "label": "Request interests list from server",
+      "direction": "client",
+      "url": "http://iserverd.khstu.ru/oscar/snac_0f_04.html",
+      "archiveUrl": "https://web.archive.org/web/20211023215027/http://iserverd.khstu.ru/oscar/snac_0f_04.html",
+      "retrieved": "2021-10-23"
+    },
+    "000F/0005": {
+      "label": "Server response to interests list request",
+      "direction": "server",
+      "url": "http://iserverd.khstu.ru/oscar/families.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
+      "retrieved": "2021-10-28"
+    }
+  }
+}
