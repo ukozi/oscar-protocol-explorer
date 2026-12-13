@@ -1,0 +1,93 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000D": {
+      "state": "named",
+      "constant": "ChatNav",
+      "value": "000D"
+    },
+    "000D/0001": {
+      "state": "sent",
+      "constant": "ChatNavErr",
+      "value": "0001"
+    },
+    "000D/0002": {
+      "state": "handled",
+      "constant": "ChatNavRequestChatRights",
+      "value": "0002",
+      "handler": "ChatNavRequestChatRights"
+    },
+    "000D/0003": {
+      "state": "handled",
+      "constant": "ChatNavRequestExchangeInfo",
+      "value": "0003",
+      "struct": "SNAC_0x0D_0x03_ChatNavRequestExchangeInfo",
+      "handler": "ChatNavRequestExchangeInfo",
+      "fields": [
+        {
+          "name": "Exchange",
+          "type": "uint16"
+        }
+      ]
+    },
+    "000D/0004": {
+      "state": "handled",
+      "constant": "ChatNavRequestRoomInfo",
+      "value": "0004",
+      "struct": "SNAC_0x0D_0x04_ChatNavRequestRoomInfo",
+      "handler": "ChatNavRequestRoomInfo",
+      "fields": [
+        {
+          "name": "Exchange",
+          "type": "uint16"
+        },
+        {
+          "name": "Cookie",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "InstanceNumber",
+          "type": "uint16"
+        },
+        {
+          "name": "DetailLevel",
+          "type": "uint8"
+        }
+      ]
+    },
+    "000D/0005": {
+      "state": "defined",
+      "constant": "ChatNavRequestMoreRoomInfo",
+      "value": "0005"
+    },
+    "000D/0006": {
+      "state": "defined",
+      "constant": "ChatNavRequestOccupantList",
+      "value": "0006"
+    },
+    "000D/0007": {
+      "state": "defined",
+      "constant": "ChatNavSearchForRoom",
+      "value": "0007"
+    },
+    "000D/0008": {
+      "state": "handled",
+      "constant": "ChatNavCreateRoom",
+      "value": "0008",
+      "handler": "ChatNavCreateRoom"
+    },
+    "000D/0009": {
+      "state": "sent",
+      "constant": "ChatNavNavInfo",
+      "value": "0009",
+      "struct": "SNAC_0x0D_0x09_ChatNavNavInfo",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    }
+  }
+}

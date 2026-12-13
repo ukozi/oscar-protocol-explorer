@@ -1,0 +1,40 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000A": {
+      "state": "named",
+      "constant": "UserLookup",
+      "value": "000A"
+    },
+    "000A/0001": {
+      "state": "sent",
+      "constant": "UserLookupErr",
+      "value": "0001"
+    },
+    "000A/0002": {
+      "state": "handled",
+      "constant": "UserLookupFindByEmail",
+      "value": "0002",
+      "struct": "SNAC_0x0A_0x02_UserLookupFindByEmail",
+      "handler": "UserLookupFindByEmail",
+      "fields": [
+        {
+          "name": "Email",
+          "type": "[]byte"
+        }
+      ]
+    },
+    "000A/0003": {
+      "state": "sent",
+      "constant": "UserLookupFindReply",
+      "value": "0003",
+      "struct": "SNAC_0x0A_0x03_UserLookupFindReply",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    }
+  }
+}

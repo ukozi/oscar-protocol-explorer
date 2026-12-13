@@ -1,0 +1,22 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0006": {
+      "state": "named",
+      "constant": "Invite",
+      "value": "0006"
+    },
+    "0006/0002": {
+      "state": "handled",
+      "constant": "InviteRequestQuery",
+      "value": "0002",
+      "handler": "InviteRequest"
+    },
+    "0006/0003": {
+      "state": "handled",
+      "constant": "InviteRequestReply",
+      "value": "0003",
+      "handler": "InviteRequest"
+    }
+  }
+}

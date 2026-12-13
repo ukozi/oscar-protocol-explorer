@@ -1,0 +1,47 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000B": {
+      "state": "named",
+      "constant": "Stats",
+      "value": "000B"
+    },
+    "000B/0001": {
+      "state": "defined",
+      "constant": "StatsErr",
+      "value": "0001"
+    },
+    "000B/0002": {
+      "state": "sent",
+      "constant": "StatsSetMinReportInterval",
+      "value": "0002",
+      "struct": "SNAC_0x0B_0x02_StatsSetMinReportInterval",
+      "fields": [
+        {
+          "name": "MinReportInterval",
+          "type": "uint16"
+        }
+      ]
+    },
+    "000B/0003": {
+      "state": "handled",
+      "constant": "StatsReportEvents",
+      "value": "0003",
+      "struct": "SNAC_0x0B_0x03_StatsReportEvents",
+      "handler": "StatsReportEvents",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "000B/0004": {
+      "state": "sent",
+      "constant": "StatsReportAck",
+      "value": "0004",
+      "struct": "SNAC_0x0B_0x04_StatsReportAck",
+      "fields": []
+    }
+  }
+}

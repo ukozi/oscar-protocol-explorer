@@ -1,0 +1,107 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0007": {
+      "state": "named",
+      "constant": "Admin",
+      "value": "0007"
+    },
+    "0007/0001": {
+      "state": "sent",
+      "constant": "AdminErr",
+      "value": "0001"
+    },
+    "0007/0002": {
+      "state": "handled",
+      "constant": "AdminInfoQuery",
+      "value": "0002",
+      "struct": "SNAC_0x07_0x02_AdminInfoQuery",
+      "handler": "AdminInfoQuery",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0007/0003": {
+      "state": "sent",
+      "constant": "AdminInfoReply",
+      "value": "0003",
+      "struct": "SNAC_0x07_0x03_AdminInfoReply",
+      "fields": [
+        {
+          "name": "Permissions",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVBlock",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "0007/0004": {
+      "state": "handled",
+      "constant": "AdminInfoChangeRequest",
+      "value": "0004",
+      "struct": "SNAC_0x07_0x04_AdminInfoChangeRequest",
+      "handler": "AdminInfoChangeRequest",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0007/0005": {
+      "state": "sent",
+      "constant": "AdminInfoChangeReply",
+      "value": "0005",
+      "struct": "SNAC_0x07_0x05_AdminChangeReply",
+      "fields": [
+        {
+          "name": "Permissions",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVBlock",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "0007/0006": {
+      "state": "handled",
+      "constant": "AdminAcctConfirmRequest",
+      "value": "0006",
+      "struct": "SNAC_0x07_0x06_AdminConfirmRequest",
+      "handler": "AdminConfirmRequest",
+      "fields": []
+    },
+    "0007/0007": {
+      "state": "sent",
+      "constant": "AdminAcctConfirmReply",
+      "value": "0007",
+      "struct": "SNAC_0x07_0x07_AdminConfirmReply",
+      "fields": [
+        {
+          "name": "Status",
+          "type": "uint16"
+        },
+        {
+          "name": "TLV",
+          "type": "TLV"
+        }
+      ]
+    },
+    "0007/0008": {
+      "state": "defined",
+      "constant": "AdminAcctDeleteRequest",
+      "value": "0008"
+    },
+    "0007/0009": {
+      "state": "defined",
+      "constant": "AdminAcctDeleteReply",
+      "value": "0009"
+    }
+  }
+}

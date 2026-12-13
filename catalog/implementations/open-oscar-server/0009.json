@@ -1,0 +1,113 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0009": {
+      "state": "named",
+      "constant": "PermitDeny",
+      "value": "0009"
+    },
+    "0009/0001": {
+      "state": "defined",
+      "constant": "PermitDenyErr",
+      "value": "0001"
+    },
+    "0009/0002": {
+      "state": "handled",
+      "constant": "PermitDenyRightsQuery",
+      "value": "0002",
+      "handler": "PermitDenyRightsQuery"
+    },
+    "0009/0003": {
+      "state": "sent",
+      "constant": "PermitDenyRightsReply",
+      "value": "0003",
+      "struct": "SNAC_0x09_0x03_PermitDenyRightsReply",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0009/0004": {
+      "state": "handled",
+      "constant": "PermitDenySetGroupPermitMask",
+      "value": "0004",
+      "struct": "SNAC_0x09_0x04_PermitDenySetGroupPermitMask",
+      "handler": "PermitDenySetGroupPermitMask",
+      "fields": [
+        {
+          "name": "PermMask",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0009/0005": {
+      "state": "handled",
+      "constant": "PermitDenyAddPermListEntries",
+      "value": "0005",
+      "struct": "SNAC_0x09_0x05_PermitDenyAddPermListEntries",
+      "handler": "PermitDenyAddPermListEntries",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0009/0006": {
+      "state": "handled",
+      "constant": "PermitDenyDelPermListEntries",
+      "value": "0006",
+      "struct": "SNAC_0x09_0x06_PermitDenyDelPermListEntries",
+      "handler": "PermitDenyDelPermListEntries",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0009/0007": {
+      "state": "handled",
+      "constant": "PermitDenyAddDenyListEntries",
+      "value": "0007",
+      "struct": "SNAC_0x09_0x07_PermitDenyAddDenyListEntries",
+      "handler": "PermitDenyAddDenyListEntries",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0009/0008": {
+      "state": "handled",
+      "constant": "PermitDenyDelDenyListEntries",
+      "value": "0008",
+      "struct": "SNAC_0x09_0x08_PermitDenyDelDenyListEntries",
+      "handler": "PermitDenyDelDenyListEntries",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0009/0009": {
+      "state": "defined",
+      "constant": "PermitDenyBosErr",
+      "value": "0009"
+    },
+    "0009/000A": {
+      "state": "defined",
+      "constant": "PermitDenyAddTempPermitListEntries",
+      "value": "000A"
+    },
+    "0009/000B": {
+      "state": "defined",
+      "constant": "PermitDenyDelTempPermitListEntries",
+      "value": "000B"
+    }
+  }
+}

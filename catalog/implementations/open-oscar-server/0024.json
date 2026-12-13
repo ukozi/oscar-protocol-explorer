@@ -1,0 +1,10 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0024": {
+      "state": "named",
+      "constant": "UnnamedFG24",
+      "value": "0024"
+    }
+  }
+}

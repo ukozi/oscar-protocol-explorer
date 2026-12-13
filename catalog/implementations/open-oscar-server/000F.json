@@ -1,0 +1,62 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000F": {
+      "state": "named",
+      "constant": "ODir",
+      "value": "000F"
+    },
+    "000F/0001": {
+      "state": "defined",
+      "constant": "ODirErr",
+      "value": "0001"
+    },
+    "000F/0002": {
+      "state": "handled",
+      "constant": "ODirInfoQuery",
+      "value": "0002",
+      "struct": "SNAC_0x0F_0x02_InfoQuery",
+      "handler": "ODirInfoQuery",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "000F/0003": {
+      "state": "sent",
+      "constant": "ODirInfoReply",
+      "value": "0003",
+      "struct": "SNAC_0x0F_0x03_InfoReply",
+      "fields": [
+        {
+          "name": "Status",
+          "type": "uint16"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint16"
+        },
+        {
+          "name": "Results",
+          "type": "struct{List []TLVBlock}",
+          "tag": "count_prefix=uint16"
+        }
+      ]
+    },
+    "000F/0004": {
+      "state": "handled",
+      "constant": "ODirKeywordListQuery",
+      "value": "0004",
+      "struct": "SNAC_0x0F_0x04_KeywordListQuery",
+      "handler": "ODirKeywordListQuery",
+      "fields": []
+    },
+    "000F/0005": {
+      "state": "sent",
+      "constant": "ODirKeywordListReply",
+      "value": "0005"
+    }
+  }
+}

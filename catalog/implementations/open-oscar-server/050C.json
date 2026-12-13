@@ -1,0 +1,165 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "050C": {
+      "state": "named",
+      "constant": "Kerberos",
+      "value": "050C"
+    },
+    "050C/0002": {
+      "state": "defined",
+      "struct": "SNAC_0x050C_0x0002_KerberosLoginRequest",
+      "fields": [
+        {
+          "name": "RequestID",
+          "type": "uint32"
+        },
+        {
+          "name": "ClientIP",
+          "type": "uint32"
+        },
+        {
+          "name": "ClientCOOLVersionMajor",
+          "type": "uint32"
+        },
+        {
+          "name": "ClientCOOLVersionMinor",
+          "type": "uint32"
+        },
+        {
+          "name": "PaddingOrZero",
+          "type": "uint32"
+        },
+        {
+          "name": "KerberosPayload",
+          "type": "TLVBlock"
+        },
+        {
+          "name": "LocaleFlags1",
+          "type": "uint32"
+        },
+        {
+          "name": "LocaleFlags2",
+          "type": "uint32"
+        },
+        {
+          "name": "CountryCode",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "LanguageCode",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "ServiceContextBlock",
+          "type": "TLVBlock"
+        },
+        {
+          "name": "VersionOrFlags",
+          "type": "uint32"
+        },
+        {
+          "name": "AuthType",
+          "type": "byte"
+        },
+        {
+          "name": "ClientPrincipal",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "ServicePrincipal",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Reserved1",
+          "type": "uint32"
+        },
+        {
+          "name": "RealmCount",
+          "type": "uint16"
+        },
+        {
+          "name": "TicketRequestMetadata",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "050C/0003": {
+      "state": "sent",
+      "constant": "KerberosLoginSuccessResponse",
+      "value": "0003",
+      "struct": "SNAC_0x050C_0x0003_KerberosLoginSuccessResponse",
+      "fields": [
+        {
+          "name": "RequestID",
+          "type": "uint32"
+        },
+        {
+          "name": "Epoch",
+          "type": "uint32"
+        },
+        {
+          "name": "Reserved",
+          "type": "uint32"
+        },
+        {
+          "name": "ClientPrincipal",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "ClientRealm",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Tickets",
+          "type": "[]KerberosTicket",
+          "tag": "count_prefix=uint16"
+        },
+        {
+          "name": "Extensions",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "050C/0004": {
+      "state": "sent",
+      "constant": "KerberosKerberosLoginErrResponse",
+      "value": "0004",
+      "struct": "SNAC_0x050C_0x0004_KerberosLoginErrResponse",
+      "fields": [
+        {
+          "name": "KerbRequestID",
+          "type": "uint32"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "ErrCode",
+          "type": "uint16"
+        },
+        {
+          "name": "Message",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Unknown1",
+          "type": "uint32"
+        },
+        {
+          "name": "Metadata",
+          "type": "TLVBlock"
+        }
+      ]
+    }
+  }
+}

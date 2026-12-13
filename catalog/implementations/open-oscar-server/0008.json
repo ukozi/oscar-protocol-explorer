@@ -1,0 +1,10 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0008": {
+      "state": "named",
+      "constant": "Popup",
+      "value": "0008"
+    }
+  }
+}

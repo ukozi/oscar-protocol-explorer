@@ -1,0 +1,122 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0018": {
+      "state": "named",
+      "constant": "Alert",
+      "value": "0018"
+    },
+    "0018/0001": {
+      "state": "defined",
+      "constant": "AlertErr",
+      "value": "0001"
+    },
+    "0018/0002": {
+      "state": "defined",
+      "constant": "AlertSetAlertRequest",
+      "value": "0002"
+    },
+    "0018/0003": {
+      "state": "defined",
+      "constant": "AlertSetAlertReply",
+      "value": "0003"
+    },
+    "0018/0004": {
+      "state": "defined",
+      "constant": "AlertGetSubsRequest",
+      "value": "0004"
+    },
+    "0018/0005": {
+      "state": "defined",
+      "constant": "AlertGetSubsResponse",
+      "value": "0005"
+    },
+    "0018/0006": {
+      "state": "handled",
+      "constant": "AlertNotifyCapabilities",
+      "value": "0006",
+      "handler": "AlertNotifyCapabilities"
+    },
+    "0018/0007": {
+      "state": "defined",
+      "constant": "AlertNotify",
+      "value": "0007"
+    },
+    "0018/0008": {
+      "state": "defined",
+      "constant": "AlertGetRuleRequest",
+      "value": "0008"
+    },
+    "0018/0009": {
+      "state": "defined",
+      "constant": "AlertGetRuleReply",
+      "value": "0009"
+    },
+    "0018/000A": {
+      "state": "defined",
+      "constant": "AlertGetFeedRequest",
+      "value": "000A"
+    },
+    "0018/000B": {
+      "state": "defined",
+      "constant": "AlertGetFeedReply",
+      "value": "000B"
+    },
+    "0018/000D": {
+      "state": "defined",
+      "constant": "AlertRefreshFeed",
+      "value": "000D"
+    },
+    "0018/000E": {
+      "state": "defined",
+      "constant": "AlertEvent",
+      "value": "000E"
+    },
+    "0018/000F": {
+      "state": "defined",
+      "constant": "AlertQogSnac",
+      "value": "000F"
+    },
+    "0018/0010": {
+      "state": "defined",
+      "constant": "AlertRefreshFeedStock",
+      "value": "0010"
+    },
+    "0018/0011": {
+      "state": "defined",
+      "constant": "AlertNotifyTransport",
+      "value": "0011"
+    },
+    "0018/0012": {
+      "state": "defined",
+      "constant": "AlertSetAlertRequestV2",
+      "value": "0012"
+    },
+    "0018/0013": {
+      "state": "defined",
+      "constant": "AlertSetAlertReplyV2",
+      "value": "0013"
+    },
+    "0018/0014": {
+      "state": "defined",
+      "constant": "AlertTransitReply",
+      "value": "0014"
+    },
+    "0018/0015": {
+      "state": "defined",
+      "constant": "AlertNotifyAck",
+      "value": "0015"
+    },
+    "0018/0016": {
+      "state": "handled",
+      "constant": "AlertNotifyDisplayCapabilities",
+      "value": "0016",
+      "handler": "AlertNotifyDisplayCapabilities"
+    },
+    "0018/0017": {
+      "state": "defined",
+      "constant": "AlertUserOnline",
+      "value": "0017"
+    }
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000E": {
+      "state": "named",
+      "constant": "Chat",
+      "value": "000E"
+    },
+    "000E/0001": {
+      "state": "defined",
+      "constant": "ChatErr",
+      "value": "0001"
+    },
+    "000E/0002": {
+      "state": "sent",
+      "constant": "ChatRoomInfoUpdate",
+      "value": "0002",
+      "struct": "SNAC_0x0E_0x02_ChatRoomInfoUpdate",
+      "fields": [
+        {
+          "name": "Exchange",
+          "type": "uint16"
+        },
+        {
+          "name": "Cookie",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "InstanceNumber",
+          "type": "uint16"
+        },
+        {
+          "name": "DetailLevel",
+          "type": "uint8"
+        },
+        {
+          "name": "TLVBlock",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "000E/0003": {
+      "state": "sent",
+      "constant": "ChatUsersJoined",
+      "value": "0003",
+      "struct": "SNAC_0x0E_0x03_ChatUsersJoined",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]TLVUserInfo"
+        }
+      ]
+    },
+    "000E/0004": {
+      "state": "sent",
+      "constant": "ChatUsersLeft",
+      "value": "0004",
+      "struct": "SNAC_0x0E_0x04_ChatUsersLeft",
+      "fields": [
+        {
+          "name": "Users",
+          "type": "[]TLVUserInfo"
+        }
+      ]
+    },
+    "000E/0005": {
+      "state": "handled",
+      "constant": "ChatChannelMsgToHost",
+      "value": "0005",
+      "struct": "SNAC_0x0E_0x05_ChatChannelMsgToHost",
+      "handler": "ChatChannelMsgToHost",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "Channel",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "000E/0006": {
+      "state": "sent",
+      "constant": "ChatChannelMsgToClient",
+      "value": "0006",
+      "struct": "SNAC_0x0E_0x06_ChatChannelMsgToClient",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "Channel",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "000E/0007": {
+      "state": "defined",
+      "constant": "ChatEvilRequest",
+      "value": "0007"
+    },
+    "000E/0008": {
+      "state": "defined",
+      "constant": "ChatEvilReply",
+      "value": "0008"
+    },
+    "000E/0009": {
+      "state": "defined",
+      "constant": "ChatClientErr",
+      "value": "0009"
+    },
+    "000E/000A": {
+      "state": "defined",
+      "constant": "ChatPauseRoomReq",
+      "value": "000A"
+    },
+    "000E/000B": {
+      "state": "defined",
+      "constant": "ChatPauseRoomAck",
+      "value": "000B"
+    },
+    "000E/000C": {
+      "state": "defined",
+      "constant": "ChatResumeRoom",
+      "value": "000C"
+    },
+    "000E/000D": {
+      "state": "defined",
+      "constant": "ChatShowMyRow",
+      "value": "000D"
+    },
+    "000E/000E": {
+      "state": "defined",
+      "constant": "ChatShowRowByUsername",
+      "value": "000E"
+    },
+    "000E/000F": {
+      "state": "defined",
+      "constant": "ChatShowRowByNumber",
+      "value": "000F"
+    },
+    "000E/0010": {
+      "state": "defined",
+      "constant": "ChatShowRowByName",
+      "value": "0010"
+    },
+    "000E/0011": {
+      "state": "defined",
+      "constant": "ChatRowInfo",
+      "value": "0011"
+    },
+    "000E/0012": {
+      "state": "defined",
+      "constant": "ChatListRows",
+      "value": "0012"
+    },
+    "000E/0013": {
+      "state": "defined",
+      "constant": "ChatRowListInfo",
+      "value": "0013"
+    },
+    "000E/0014": {
+      "state": "defined",
+      "constant": "ChatMoreRows",
+      "value": "0014"
+    },
+    "000E/0015": {
+      "state": "defined",
+      "constant": "ChatMoveToRow",
+      "value": "0015"
+    },
+    "000E/0016": {
+      "state": "defined",
+      "constant": "ChatToggleChat",
+      "value": "0016"
+    },
+    "000E/0017": {
+      "state": "defined",
+      "constant": "ChatSendQuestion",
+      "value": "0017"
+    },
+    "000E/0018": {
+      "state": "defined",
+      "constant": "ChatSendComment",
+      "value": "0018"
+    },
+    "000E/0019": {
+      "state": "defined",
+      "constant": "ChatTallyVote",
+      "value": "0019"
+    },
+    "000E/001A": {
+      "state": "defined",
+      "constant": "ChatAcceptBid",
+      "value": "001A"
+    },
+    "000E/001B": {
+      "state": "defined",
+      "constant": "ChatSendInvite",
+      "value": "001B"
+    },
+    "000E/001C": {
+      "state": "defined",
+      "constant": "ChatDeclineInvite",
+      "value": "001C"
+    },
+    "000E/001D": {
+      "state": "defined",
+      "constant": "ChatAcceptInvite",
+      "value": "001D"
+    },
+    "000E/001E": {
+      "state": "defined",
+      "constant": "ChatNotifyMessage",
+      "value": "001E"
+    },
+    "000E/001F": {
+      "state": "defined",
+      "constant": "ChatGotoRow",
+      "value": "001F"
+    },
+    "000E/0020": {
+      "state": "defined",
+      "constant": "ChatStageUserJoin",
+      "value": "0020"
+    },
+    "000E/0021": {
+      "state": "defined",
+      "constant": "ChatStageUserLeft",
+      "value": "0021"
+    },
+    "000E/0022": {
+      "state": "defined",
+      "constant": "ChatUnnamedSnac22",
+      "value": "0022"
+    },
+    "000E/0023": {
+      "state": "defined",
+      "constant": "ChatClose",
+      "value": "0023"
+    },
+    "000E/0024": {
+      "state": "defined",
+      "constant": "ChatUserBan",
+      "value": "0024"
+    },
+    "000E/0025": {
+      "state": "defined",
+      "constant": "ChatUserUnban",
+      "value": "0025"
+    },
+    "000E/0026": {
+      "state": "defined",
+      "constant": "ChatJoined",
+      "value": "0026"
+    },
+    "000E/0027": {
+      "state": "defined",
+      "constant": "ChatUnnamedSnac27",
+      "value": "0027"
+    },
+    "000E/0028": {
+      "state": "defined",
+      "constant": "ChatUnnamedSnac28",
+      "value": "0028"
+    },
+    "000E/0029": {
+      "state": "defined",
+      "constant": "ChatUnnamedSnac29",
+      "value": "0029"
+    },
+    "000E/0030": {
+      "state": "defined",
+      "constant": "ChatRoomInfoOwner",
+      "value": "0030"
+    }
+  }
+}

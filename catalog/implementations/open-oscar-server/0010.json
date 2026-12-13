@@ -1,0 +1,134 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0010": {
+      "state": "named",
+      "constant": "BART",
+      "value": "0010"
+    },
+    "0010/0001": {
+      "state": "defined",
+      "constant": "BARTErr",
+      "value": "0001"
+    },
+    "0010/0002": {
+      "state": "handled",
+      "constant": "BARTUploadQuery",
+      "value": "0002",
+      "struct": "SNAC_0x10_0x02_BARTUploadQuery",
+      "handler": "BARTUploadQuery",
+      "fields": [
+        {
+          "name": "Type",
+          "type": "uint16"
+        },
+        {
+          "name": "Data",
+          "type": "[]byte",
+          "tag": "len_prefix=uint16"
+        }
+      ]
+    },
+    "0010/0003": {
+      "state": "sent",
+      "constant": "BARTUploadReply",
+      "value": "0003",
+      "struct": "SNAC_0x10_0x03_BARTUploadReply",
+      "fields": [
+        {
+          "name": "Code",
+          "type": "uint8"
+        },
+        {
+          "name": "ID",
+          "type": "BARTID"
+        }
+      ]
+    },
+    "0010/0004": {
+      "state": "handled",
+      "constant": "BARTDownloadQuery",
+      "value": "0004",
+      "struct": "SNAC_0x10_0x04_BARTDownloadQuery",
+      "handler": "BARTDownloadQuery",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Command",
+          "type": "uint8"
+        },
+        {
+          "name": "BARTID",
+          "type": "BARTID"
+        }
+      ]
+    },
+    "0010/0005": {
+      "state": "sent",
+      "constant": "BARTDownloadReply",
+      "value": "0005",
+      "struct": "SNAC_0x10_0x05_BARTDownloadReply",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "BARTID",
+          "type": "BARTID"
+        },
+        {
+          "name": "Data",
+          "type": "[]byte",
+          "tag": "len_prefix=uint16"
+        }
+      ]
+    },
+    "0010/0006": {
+      "state": "handled",
+      "constant": "BARTDownload2Query",
+      "value": "0006",
+      "struct": "SNAC_0x10_0x06_BARTDownload2Query",
+      "handler": "BARTDownload2Query",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "IDs",
+          "type": "[]BARTID",
+          "tag": "count_prefix=uint8"
+        }
+      ]
+    },
+    "0010/0007": {
+      "state": "sent",
+      "constant": "BARTDownload2Reply",
+      "value": "0007",
+      "struct": "SNAC_0x10_0x07_BARTDownload2Reply",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "ReplyID",
+          "type": "BartQueryReplyID"
+        },
+        {
+          "name": "Data",
+          "type": "[]byte",
+          "tag": "len_prefix=uint16"
+        }
+      ]
+    }
+  }
+}

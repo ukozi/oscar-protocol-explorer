@@ -1,0 +1,10 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "000C": {
+      "state": "named",
+      "constant": "Translate",
+      "value": "000C"
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0013": {
+      "state": "named",
+      "constant": "Feedbag",
+      "value": "0013"
+    },
+    "0013/0001": {
+      "state": "sent",
+      "constant": "FeedbagErr",
+      "value": "0001"
+    },
+    "0013/0002": {
+      "state": "handled",
+      "constant": "FeedbagRightsQuery",
+      "value": "0002",
+      "struct": "SNAC_0x13_0x02_FeedbagRightsQuery",
+      "handler": "FeedbagRightsQuery",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0013/0003": {
+      "state": "sent",
+      "constant": "FeedbagRightsReply",
+      "value": "0003",
+      "struct": "SNAC_0x13_0x03_FeedbagRightsReply",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0013/0004": {
+      "state": "handled",
+      "constant": "FeedbagQuery",
+      "value": "0004",
+      "handler": "FeedbagQuery"
+    },
+    "0013/0005": {
+      "state": "handled",
+      "constant": "FeedbagQueryIfModified",
+      "value": "0005",
+      "struct": "SNAC_0x13_0x05_FeedbagQueryIfModified",
+      "handler": "FeedbagQueryIfModified",
+      "fields": [
+        {
+          "name": "LastUpdate",
+          "type": "uint32"
+        },
+        {
+          "name": "Count",
+          "type": "uint8"
+        }
+      ]
+    },
+    "0013/0006": {
+      "state": "sent",
+      "constant": "FeedbagReply",
+      "value": "0006",
+      "struct": "SNAC_0x13_0x06_FeedbagReply",
+      "fields": [
+        {
+          "name": "Version",
+          "type": "uint8"
+        },
+        {
+          "name": "Items",
+          "type": "[]FeedbagItem",
+          "tag": "count_prefix=uint16"
+        },
+        {
+          "name": "LastUpdate",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0013/0007": {
+      "state": "handled",
+      "constant": "FeedbagUse",
+      "value": "0007",
+      "handler": "FeedbagUse"
+    },
+    "0013/0008": {
+      "state": "handled",
+      "constant": "FeedbagInsertItem",
+      "value": "0008",
+      "struct": "SNAC_0x13_0x08_FeedbagInsertItem",
+      "handler": "FeedbagInsertItem",
+      "fields": [
+        {
+          "name": "Items",
+          "type": "[]FeedbagItem"
+        }
+      ]
+    },
+    "0013/0009": {
+      "state": "handled",
+      "constant": "FeedbagUpdateItem",
+      "value": "0009",
+      "struct": "SNAC_0x13_0x09_FeedbagUpdateItem",
+      "handler": "FeedbagUpdateItem",
+      "fields": [
+        {
+          "name": "Items",
+          "type": "[]FeedbagItem"
+        }
+      ]
+    },
+    "0013/000A": {
+      "state": "handled",
+      "constant": "FeedbagDeleteItem",
+      "value": "000A",
+      "struct": "SNAC_0x13_0x0A_FeedbagDeleteItem",
+      "handler": "FeedbagDeleteItem",
+      "fields": [
+        {
+          "name": "Items",
+          "type": "[]FeedbagItem"
+        }
+      ]
+    },
+    "0013/000B": {
+      "state": "defined",
+      "constant": "FeedbagInsertClass",
+      "value": "000B"
+    },
+    "0013/000C": {
+      "state": "defined",
+      "constant": "FeedbagUpdateClass",
+      "value": "000C"
+    },
+    "0013/000D": {
+      "state": "defined",
+      "constant": "FeedbagDeleteClass",
+      "value": "000D"
+    },
+    "0013/000E": {
+      "state": "sent",
+      "constant": "FeedbagStatus",
+      "value": "000E",
+      "struct": "SNAC_0x13_0x0E_FeedbagStatus",
+      "fields": [
+        {
+          "name": "Results",
+          "type": "[]uint16"
+        }
+      ]
+    },
+    "0013/000F": {
+      "state": "sent",
+      "constant": "FeedbagReplyNotModified",
+      "value": "000F"
+    },
+    "0013/0010": {
+      "state": "defined",
+      "constant": "FeedbagDeleteUser",
+      "value": "0010"
+    },
+    "0013/0011": {
+      "state": "handled",
+      "constant": "FeedbagStartCluster",
+      "value": "0011",
+      "struct": "SNAC_0x13_0x11_FeedbagStartCluster",
+      "handler": "FeedbagStartCluster",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0013/0012": {
+      "state": "handled",
+      "constant": "FeedbagEndCluster",
+      "value": "0012",
+      "struct": "SNAC_0x13_0x12_FeedbagEndCluster",
+      "handler": "FeedbagEndCluster",
+      "fields": []
+    },
+    "0013/0013": {
+      "state": "defined",
+      "constant": "FeedbagAuthorizeBuddy",
+      "value": "0013"
+    },
+    "0013/0014": {
+      "state": "handled",
+      "constant": "FeedbagPreAuthorizeBuddy",
+      "value": "0014",
+      "struct": "SNAC_0x13_0x14_FeedbagPreAuthorizeBuddy",
+      "handler": "FeedbagPreAuthorizeBuddy",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Message",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Flags",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/0015": {
+      "state": "sent",
+      "constant": "FeedbagPreAuthorizedBuddy",
+      "value": "0015",
+      "struct": "SNAC_0x13_0x15_FeedbagPreAuthorizedBuddy",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Message",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Flags",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/0016": {
+      "state": "defined",
+      "constant": "FeedbagRemoveMe",
+      "value": "0016"
+    },
+    "0013/0017": {
+      "state": "defined",
+      "constant": "FeedbagRemoveMe2",
+      "value": "0017"
+    },
+    "0013/0018": {
+      "state": "handled",
+      "constant": "FeedbagRequestAuthorizeToHost",
+      "value": "0018",
+      "struct": "SNAC_0x13_0x18_FeedbagRequestAuthorizationToHost",
+      "handler": "FeedbagRequestAuthorizeToHost",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Reason",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/0019": {
+      "state": "sent",
+      "constant": "FeedbagRequestAuthorizeToClient",
+      "value": "0019",
+      "struct": "SNAC_0x13_0x19_FeedbagRequestAuthorizeToClient",
+      "fields": [
+        {
+          "name": "TLVLBlock",
+          "type": "TLVLBlock"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Reason",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Unknown",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/001A": {
+      "state": "handled",
+      "constant": "FeedbagRespondAuthorizeToHost",
+      "value": "001A",
+      "struct": "SNAC_0x13_0x1A_FeedbagRespondAuthorizeToHost",
+      "handler": "FeedbagRespondAuthorizeToHost",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Accepted",
+          "type": "uint8"
+        },
+        {
+          "name": "Reason",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        }
+      ]
+    },
+    "0013/001B": {
+      "state": "sent",
+      "constant": "FeedbagRespondAuthorizeToClient",
+      "value": "001B",
+      "struct": "SNAC_0x13_0x1B_FeedbagRespondAuthorizeToClient",
+      "fields": [
+        {
+          "name": "TLVLBlock",
+          "type": "TLVLBlock"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Accepted",
+          "type": "uint8"
+        },
+        {
+          "name": "Reason",
+          "type": "string",
+          "tag": "len_prefix=uint16"
+        },
+        {
+          "name": "Nullterm",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/001C": {
+      "state": "sent",
+      "constant": "FeedbagBuddyAdded",
+      "value": "001C",
+      "struct": "SNAC_0x13_0x1C_FeedbagBuddyAdded",
+      "fields": [
+        {
+          "name": "TLVLBlock",
+          "type": "TLVLBlock"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Nullterm",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0013/001D": {
+      "state": "defined",
+      "constant": "FeedbagRequestAuthorizeToBadog",
+      "value": "001D"
+    },
+    "0013/001E": {
+      "state": "defined",
+      "constant": "FeedbagRespondAuthorizeToBadog",
+      "value": "001E"
+    },
+    "0013/001F": {
+      "state": "defined",
+      "constant": "FeedbagBuddyAddedToBadog",
+      "value": "001F"
+    },
+    "0013/0021": {
+      "state": "defined",
+      "constant": "FeedbagTestSnac",
+      "value": "0021"
+    },
+    "0013/0022": {
+      "state": "defined",
+      "constant": "FeedbagForwardMsg",
+      "value": "0022"
+    },
+    "0013/0023": {
+      "state": "defined",
+      "constant": "FeedbagIsAuthRequiredQuery",
+      "value": "0023"
+    },
+    "0013/0024": {
+      "state": "defined",
+      "constant": "FeedbagIsAuthRequiredReply",
+      "value": "0024"
+    },
+    "0013/0025": {
+      "state": "defined",
+      "constant": "FeedbagRecentBuddyUpdate",
+      "value": "0025"
+    }
+  }
+}

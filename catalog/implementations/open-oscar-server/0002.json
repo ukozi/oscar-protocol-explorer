@@ -1,0 +1,219 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0002": {
+      "state": "named",
+      "constant": "Locate",
+      "value": "0002"
+    },
+    "0002/0001": {
+      "state": "sent",
+      "constant": "LocateErr",
+      "value": "0001"
+    },
+    "0002/0002": {
+      "state": "handled",
+      "constant": "LocateRightsQuery",
+      "value": "0002",
+      "handler": "LocateRightsQuery"
+    },
+    "0002/0003": {
+      "state": "sent",
+      "constant": "LocateRightsReply",
+      "value": "0003",
+      "struct": "SNAC_0x02_0x03_LocateRightsReply",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0002/0004": {
+      "state": "handled",
+      "constant": "LocateSetInfo",
+      "value": "0004",
+      "struct": "SNAC_0x02_0x04_LocateSetInfo",
+      "handler": "LocateSetInfo",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock",
+          "tag": "quirk=jimm_locate_set_info"
+        }
+      ]
+    },
+    "0002/0005": {
+      "state": "handled",
+      "constant": "LocateUserInfoQuery",
+      "value": "0005",
+      "struct": "SNAC_0x02_0x05_LocateUserInfoQuery",
+      "handler": "LocateUserInfoQuery",
+      "fields": [
+        {
+          "name": "Type",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        }
+      ]
+    },
+    "0002/0006": {
+      "state": "sent",
+      "constant": "LocateUserInfoReply",
+      "value": "0006",
+      "struct": "SNAC_0x02_0x06_LocateUserInfoReply",
+      "fields": [
+        {
+          "name": "TLVUserInfo",
+          "type": "TLVUserInfo"
+        },
+        {
+          "name": "LocateInfo",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0002/0007": {
+      "state": "defined",
+      "constant": "LocateWatcherSubRequest",
+      "value": "0007"
+    },
+    "0002/0008": {
+      "state": "defined",
+      "constant": "LocateWatcherNotification",
+      "value": "0008"
+    },
+    "0002/0009": {
+      "state": "handled",
+      "constant": "LocateSetDirInfo",
+      "value": "0009",
+      "struct": "SNAC_0x02_0x09_LocateSetDirInfo",
+      "handler": "LocateSetDirInfo",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0002/000A": {
+      "state": "sent",
+      "constant": "LocateSetDirReply",
+      "value": "000A",
+      "struct": "SNAC_0x02_0x0A_LocateSetDirReply",
+      "fields": [
+        {
+          "name": "Result",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0002/000B": {
+      "state": "handled",
+      "constant": "LocateGetDirInfo",
+      "value": "000B",
+      "struct": "SNAC_0x02_0x0B_LocateGetDirInfo",
+      "handler": "LocateGetDirInfo",
+      "fields": [
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        }
+      ]
+    },
+    "0002/000C": {
+      "state": "sent",
+      "constant": "LocateGetDirReply",
+      "value": "000C",
+      "struct": "SNAC_0x02_0x0C_LocateGetDirReply",
+      "fields": [
+        {
+          "name": "Status",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVBlock",
+          "type": "TLVBlock"
+        }
+      ]
+    },
+    "0002/000D": {
+      "state": "defined",
+      "constant": "LocateGroupCapabilityQuery",
+      "value": "000D"
+    },
+    "0002/000E": {
+      "state": "defined",
+      "constant": "LocateGroupCapabilityReply",
+      "value": "000E"
+    },
+    "0002/000F": {
+      "state": "handled",
+      "constant": "LocateSetKeywordInfo",
+      "value": "000F",
+      "struct": "SNAC_0x02_0x0F_LocateSetKeywordInfo",
+      "handler": "LocateSetKeywordInfo",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0002/0010": {
+      "state": "sent",
+      "constant": "LocateSetKeywordReply",
+      "value": "0010",
+      "struct": "SNAC_0x02_0x10_LocateSetKeywordReply",
+      "fields": [
+        {
+          "name": "Unknown",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0002/0011": {
+      "state": "defined",
+      "constant": "LocateGetKeywordInfo",
+      "value": "0011"
+    },
+    "0002/0012": {
+      "state": "defined",
+      "constant": "LocateGetKeywordReply",
+      "value": "0012"
+    },
+    "0002/0013": {
+      "state": "defined",
+      "constant": "LocateFindListByEmail",
+      "value": "0013"
+    },
+    "0002/0014": {
+      "state": "defined",
+      "constant": "LocateFindListReply",
+      "value": "0014"
+    },
+    "0002/0015": {
+      "state": "handled",
+      "constant": "LocateUserInfoQuery2",
+      "value": "0015",
+      "struct": "SNAC_0x02_0x15_LocateUserInfoQuery2",
+      "handler": "LocateUserInfoQuery2",
+      "fields": [
+        {
+          "name": "Type2",
+          "type": "uint32"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        }
+      ]
+    }
+  }
+}

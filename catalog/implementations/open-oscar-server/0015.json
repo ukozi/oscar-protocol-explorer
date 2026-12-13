@@ -1,0 +1,33 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0015": {
+      "state": "named",
+      "constant": "ICQ",
+      "value": "0015"
+    },
+    "0015/0001": {
+      "state": "defined",
+      "constant": "ICQErr",
+      "value": "0001"
+    },
+    "0015/0002": {
+      "state": "handled",
+      "constant": "ICQDBQuery",
+      "value": "0002",
+      "struct": "SNAC_0x15_0x02_BQuery",
+      "handler": "ICQDBQuery",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0015/0003": {
+      "state": "sent",
+      "constant": "ICQDBReply",
+      "value": "0003"
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0004": {
+      "state": "named",
+      "constant": "ICBM",
+      "value": "0004"
+    },
+    "0004/0001": {
+      "state": "sent",
+      "constant": "ICBMErr",
+      "value": "0001"
+    },
+    "0004/0002": {
+      "state": "handled",
+      "constant": "ICBMAddParameters",
+      "value": "0002",
+      "struct": "SNAC_0x04_0x02_ICBMAddParameters",
+      "handler": "ICBMAddParameters",
+      "fields": [
+        {
+          "name": "Channel",
+          "type": "uint16"
+        },
+        {
+          "name": "ICBMFlags",
+          "type": "uint32"
+        },
+        {
+          "name": "MaxIncomingICBMLen",
+          "type": "uint16"
+        },
+        {
+          "name": "MaxSourceEvil",
+          "type": "uint16"
+        },
+        {
+          "name": "MaxDestinationEvil",
+          "type": "uint16"
+        },
+        {
+          "name": "MinInterICBMInterval",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0004/0003": {
+      "state": "defined",
+      "constant": "ICBMDelParameters",
+      "value": "0003"
+    },
+    "0004/0004": {
+      "state": "handled",
+      "constant": "ICBMParameterQuery",
+      "value": "0004",
+      "handler": "ICBMParameterQuery"
+    },
+    "0004/0005": {
+      "state": "sent",
+      "constant": "ICBMParameterReply",
+      "value": "0005",
+      "struct": "SNAC_0x04_0x05_ICBMParameterReply",
+      "fields": [
+        {
+          "name": "MaxSlots",
+          "type": "uint16"
+        },
+        {
+          "name": "ICBMFlags",
+          "type": "uint32"
+        },
+        {
+          "name": "MaxIncomingICBMLen",
+          "type": "uint16"
+        },
+        {
+          "name": "MaxSourceEvil",
+          "type": "uint16"
+        },
+        {
+          "name": "MaxDestinationEvil",
+          "type": "uint16"
+        },
+        {
+          "name": "MinInterICBMInterval",
+          "type": "uint32"
+        }
+      ]
+    },
+    "0004/0006": {
+      "state": "handled",
+      "constant": "ICBMChannelMsgToHost",
+      "value": "0006",
+      "struct": "SNAC_0x04_0x06_ICBMChannelMsgToHost",
+      "handler": "ICBMChannelMsgToHost",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "ChannelID",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0004/0007": {
+      "state": "sent",
+      "constant": "ICBMChannelMsgToClient",
+      "value": "0007",
+      "struct": "SNAC_0x04_0x07_ICBMChannelMsgToClient",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "ChannelID",
+          "type": "uint16"
+        },
+        {
+          "name": "TLVUserInfo",
+          "type": "TLVUserInfo"
+        },
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0004/0008": {
+      "state": "handled",
+      "constant": "ICBMEvilRequest",
+      "value": "0008",
+      "struct": "SNAC_0x04_0x08_ICBMEvilRequest",
+      "handler": "ICBMEvilRequest",
+      "fields": [
+        {
+          "name": "SendAs",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        }
+      ]
+    },
+    "0004/0009": {
+      "state": "sent",
+      "constant": "ICBMEvilReply",
+      "value": "0009",
+      "struct": "SNAC_0x04_0x09_ICBMEvilReply",
+      "fields": [
+        {
+          "name": "EvilDeltaApplied",
+          "type": "uint16"
+        },
+        {
+          "name": "UpdatedEvilValue",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0004/000A": {
+      "state": "defined",
+      "constant": "ICBMMissedCalls",
+      "value": "000A",
+      "struct": "SNAC_0x04_0x0A_ICBMOfflineRetrieve",
+      "fields": []
+    },
+    "0004/000B": {
+      "state": "handled",
+      "constant": "ICBMClientErr",
+      "value": "000B",
+      "struct": "SNAC_0x04_0x0B_ICBMClientErr",
+      "handler": "ICBMClientErr",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "ChannelID",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Code",
+          "type": "uint16"
+        },
+        {
+          "name": "ErrInfo",
+          "type": "[]byte"
+        }
+      ]
+    },
+    "0004/000C": {
+      "state": "sent",
+      "constant": "ICBMHostAck",
+      "value": "000C",
+      "struct": "SNAC_0x04_0x0C_ICBMHostAck",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "ChannelID",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        }
+      ]
+    },
+    "0004/000D": {
+      "state": "defined",
+      "constant": "ICBMSinStored",
+      "value": "000D"
+    },
+    "0004/000E": {
+      "state": "defined",
+      "constant": "ICBMSinListQuery",
+      "value": "000E"
+    },
+    "0004/000F": {
+      "state": "defined",
+      "constant": "ICBMSinListReply",
+      "value": "000F"
+    },
+    "0004/0010": {
+      "state": "handled",
+      "constant": "ICBMOfflineRetrieve",
+      "value": "0010",
+      "handler": "ICBMOfflineRetrieve"
+    },
+    "0004/0011": {
+      "state": "defined",
+      "constant": "ICBMSinDelete",
+      "value": "0011"
+    },
+    "0004/0012": {
+      "state": "defined",
+      "constant": "ICBMNotifyRequest",
+      "value": "0012"
+    },
+    "0004/0013": {
+      "state": "defined",
+      "constant": "ICBMNotifyReply",
+      "value": "0013"
+    },
+    "0004/0014": {
+      "state": "handled",
+      "constant": "ICBMClientEvent",
+      "value": "0014",
+      "struct": "SNAC_0x04_0x14_ICBMClientEvent",
+      "handler": "ICBMClientEvent",
+      "fields": [
+        {
+          "name": "Cookie",
+          "type": "uint64"
+        },
+        {
+          "name": "ChannelID",
+          "type": "uint16"
+        },
+        {
+          "name": "ScreenName",
+          "type": "string",
+          "tag": "len_prefix=uint8"
+        },
+        {
+          "name": "Event",
+          "type": "uint16"
+        }
+      ]
+    },
+    "0004/0017": {
+      "state": "sent",
+      "constant": "ICBMOfflineRetrieveReply",
+      "value": "0017",
+      "struct": "SNAC_0x04_0x17_ICBMOfflineRetrieveReply",
+      "fields": []
+    }
+  }
+}

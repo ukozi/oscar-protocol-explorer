@@ -1,0 +1,10 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0025": {
+      "state": "named",
+      "constant": "MDir",
+      "value": "0025"
+    }
+  }
+}

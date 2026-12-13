@@ -1,0 +1,10 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "044A": {
+      "state": "named",
+      "constant": "ARS",
+      "value": "044A"
+    }
+  }
+}

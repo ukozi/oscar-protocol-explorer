@@ -1,0 +1,148 @@
+{
+  "implementation": "open-oscar-server",
+  "places": {
+    "0003": {
+      "state": "named",
+      "constant": "Buddy",
+      "value": "0003"
+    },
+    "0003/0001": {
+      "state": "defined",
+      "constant": "BuddyErr",
+      "value": "0001"
+    },
+    "0003/0002": {
+      "state": "handled",
+      "constant": "BuddyRightsQuery",
+      "value": "0002",
+      "struct": "SNAC_0x03_0x02_BuddyRightsQuery",
+      "handler": "BuddyRightsQuery",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0003/0003": {
+      "state": "sent",
+      "constant": "BuddyRightsReply",
+      "value": "0003",
+      "struct": "SNAC_0x03_0x03_BuddyRightsReply",
+      "fields": [
+        {
+          "name": "TLVRestBlock",
+          "type": "TLVRestBlock"
+        }
+      ]
+    },
+    "0003/0004": {
+      "state": "handled",
+      "constant": "BuddyAddBuddies",
+      "value": "0004",
+      "struct": "SNAC_0x03_0x04_BuddyAddBuddies",
+      "handler": "BuddyAddBuddies",
+      "fields": [
+        {
+          "name": "Buddies",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0003/0005": {
+      "state": "handled",
+      "constant": "BuddyDelBuddies",
+      "value": "0005",
+      "struct": "SNAC_0x03_0x05_BuddyDelBuddies",
+      "handler": "BuddyDelBuddies",
+      "fields": [
+        {
+          "name": "Buddies",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0003/0006": {
+      "state": "defined",
+      "constant": "BuddyWatcherListQuery",
+      "value": "0006"
+    },
+    "0003/0007": {
+      "state": "defined",
+      "constant": "BuddyWatcherListResponse",
+      "value": "0007"
+    },
+    "0003/0008": {
+      "state": "defined",
+      "constant": "BuddyWatcherSubRequest",
+      "value": "0008"
+    },
+    "0003/0009": {
+      "state": "defined",
+      "constant": "BuddyWatcherNotification",
+      "value": "0009"
+    },
+    "0003/000A": {
+      "state": "sent",
+      "constant": "BuddyRejectNotification",
+      "value": "000A",
+      "struct": "SNAC_0x03_0x0A_BuddyRejectNotification",
+      "fields": [
+        {
+          "name": "Buddies",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0003/000B": {
+      "state": "sent",
+      "constant": "BuddyArrived",
+      "value": "000B",
+      "struct": "SNAC_0x03_0x0B_BuddyArrived",
+      "fields": [
+        {
+          "name": "TLVUserInfo",
+          "type": "TLVUserInfo"
+        }
+      ]
+    },
+    "0003/000C": {
+      "state": "sent",
+      "constant": "BuddyDeparted",
+      "value": "000C",
+      "struct": "SNAC_0x03_0x0C_BuddyDeparted",
+      "fields": [
+        {
+          "name": "TLVUserInfo",
+          "type": "TLVUserInfo"
+        }
+      ]
+    },
+    "0003/000F": {
+      "state": "handled",
+      "constant": "BuddyAddTempBuddies",
+      "value": "000F",
+      "struct": "SNAC_0x03_0x0F_BuddyAddTempBuddies",
+      "handler": "BuddyAddTempBuddies",
+      "fields": [
+        {
+          "name": "Buddies",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    },
+    "0003/0010": {
+      "state": "handled",
+      "constant": "BuddyDelTempBuddies",
+      "value": "0010",
+      "struct": "SNAC_0x03_0x10_BuddyDelTempBuddies",
+      "handler": "BuddyDelTempBuddies",
+      "fields": [
+        {
+          "name": "Buddies",
+          "type": "[]struct{ScreenName string}"
+        }
+      ]
+    }
+  }
+}

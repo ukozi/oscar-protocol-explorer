@@ -7,7 +7,8 @@
   "scripts": {
     "test": "vitest run",
     "check": "tsx tools/src/check.ts",
-    "build": "tsx tools/src/build.ts"
+    "build": "tsx tools/src/build.ts",
+    "generate": "cd tools/oosgen && go run . generate ../../catalog"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
