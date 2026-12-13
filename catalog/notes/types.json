@@ -1,10 +1,12 @@
 {
   "places": {
     "types/feedbag-item": {
-      "kind": "type"
+      "kind": "type",
+      "name": "Feedbag item"
     },
     "types/user-info": {
-      "kind": "type"
+      "kind": "type",
+      "name": "User info"
     }
   }
 }
