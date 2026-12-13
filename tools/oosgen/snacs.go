@@ -240,18 +240,57 @@ func (s *Source) sentFrames(fgOf map[string]string) []route {
 	return out
 }
 
+// oscarTag gives the oscar key of a field tag.
+func oscarTag(f *ast.Field) string {
+	if f.Tag == nil {
+		return ""
+	}
+	raw, err := strconv.Unquote(f.Tag.Value)
+	if err != nil {
+		panic(err)
+	}
+	return reflect.StructTag(raw).Get("oscar")
+}
+
+// typeString prints a type like types.ExprString, but keeps the oscar tag of each field of an anonymous struct.
+func typeString(e ast.Expr) string {
+	switch t := e.(type) {
+	case *ast.ArrayType:
+		n := ""
+		if t.Len != nil {
+			n = types.ExprString(t.Len)
+		}
+		return "[" + n + "]" + typeString(t.Elt)
+	case *ast.StarExpr:
+		return "*" + typeString(t.X)
+	case *ast.MapType:
+		return "map[" + typeString(t.Key) + "]" + typeString(t.Value)
+	case *ast.StructType:
+		var parts []string
+		for _, f := range t.Fields.List {
+			var names []string
+			for _, n := range f.Names {
+				names = append(names, n.Name)
+			}
+			p := typeString(f.Type)
+			if len(names) > 0 {
+				p = strings.Join(names, ", ") + " " + p
+			}
+			if tag := oscarTag(f); tag != "" {
+				p += " `oscar:" + strconv.Quote(tag) + "`"
+			}
+			parts = append(parts, p)
+		}
+		return "struct{" + strings.Join(parts, "; ") + "}"
+	}
+	return types.ExprString(e)
+}
+
 func structFields(st *ast.StructType) []ImplField {
 	out := []ImplField{}
 	for _, f := range st.Fields.List {
-		typ := types.ExprString(f.Type)
-		tag := ""
-		if f.Tag != nil {
-			raw, err := strconv.Unquote(f.Tag.Value)
-			if err != nil {
-				panic(err)
-			}
-			tag = reflect.StructTag(raw).Get("oscar")
-		}
+		typ := typeString(f.Type)
+		tag := oscarTag(f)
 		if len(f.Names) == 0 {
 			e := f.Type
 			if star, ok := e.(*ast.StarExpr); ok {

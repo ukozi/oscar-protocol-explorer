@@ -236,7 +236,7 @@
       "fields": [
         {
           "name": "Emails",
-          "type": "[]struct{Publish uint8; Email string}",
+          "type": "[]struct{Publish uint8; Email string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         }
       ]
@@ -250,7 +250,7 @@
       "fields": [
         {
           "name": "Interests",
-          "type": "[]struct{Code uint16; Keyword string}",
+          "type": "[]struct{Code uint16; Keyword string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         }
       ]
@@ -264,12 +264,12 @@
       "fields": [
         {
           "name": "PastAffiliations",
-          "type": "[]struct{Code uint16; Keyword string}",
+          "type": "[]struct{Code uint16; Keyword string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         },
         {
           "name": "Affiliations",
-          "type": "[]struct{Code uint16; Keyword string}",
+          "type": "[]struct{Code uint16; Keyword string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         }
       ]
@@ -929,7 +929,7 @@
         },
         {
           "name": "Emails",
-          "type": "[]struct{Flag uint8; Email string}",
+          "type": "[]struct{Flag uint8; Email string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         }
       ]
@@ -954,7 +954,7 @@
         },
         {
           "name": "Interests",
-          "type": "[]struct{Code uint16; Keyword string}",
+          "type": "[]struct{Code uint16; Keyword string `oscar:\"len_prefix=uint16,nullterm\"`}",
           "tag": "count_prefix=uint8"
         }
       ]

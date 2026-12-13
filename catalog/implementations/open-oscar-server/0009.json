@@ -230,7 +230,7 @@
       "fields": [
         {
           "name": "Users",
-          "type": "[]struct{ScreenName string}"
+          "type": "[]struct{ScreenName string `oscar:\"len_prefix=uint8\"`}"
         }
       ]
     },
@@ -243,7 +243,7 @@
       "fields": [
         {
           "name": "Users",
-          "type": "[]struct{ScreenName string}"
+          "type": "[]struct{ScreenName string `oscar:\"len_prefix=uint8\"`}"
         }
       ]
     },
@@ -256,7 +256,7 @@
       "fields": [
         {
           "name": "Users",
-          "type": "[]struct{ScreenName string}"
+          "type": "[]struct{ScreenName string `oscar:\"len_prefix=uint8\"`}"
         }
       ]
     },
@@ -269,7 +269,7 @@
       "fields": [
         {
           "name": "Users",
-          "type": "[]struct{ScreenName string}"
+          "type": "[]struct{ScreenName string `oscar:\"len_prefix=uint8\"`}"
         }
       ]
     },

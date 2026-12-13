@@ -644,7 +644,7 @@
         },
         {
           "name": "RateGroups",
-          "type": "[]struct{ID uint16; Pairs []struct{FoodGroup uint16; SubGroup uint16}}"
+          "type": "[]struct{ID uint16; Pairs []struct{FoodGroup uint16; SubGroup uint16} `oscar:\"count_prefix=uint16\"`}"
         }
       ],
       "example": {

@@ -40,7 +40,7 @@
         },
         {
           "name": "Results",
-          "type": "struct{List []TLVBlock}",
+          "type": "struct{List []TLVBlock `oscar:\"count_prefix=uint16\"`}",
           "tag": "count_prefix=uint16"
         }
       ]

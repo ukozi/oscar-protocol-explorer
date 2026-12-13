@@ -113,3 +113,25 @@ func TestSnacRecordsBlockConstants(t *testing.T) {
 		}
 	}
 }
+
+// A field of an anonymous struct keeps its wire tag.
+func TestSnacRecordsNestedTags(t *testing.T) {
+	recs := snacRecords(mustLoad(t))
+	for id, want := range map[string]ImplField{
+		"0003/0004": {Name: "Buddies", Type: "[]struct{ScreenName string `oscar:\"len_prefix=uint8\"`}"},
+		"0001/0007": {Name: "RateGroups", Type: "[]struct{ID uint16; Pairs []struct{FoodGroup uint16; SubGroup uint16} `oscar:\"count_prefix=uint16\"`}"},
+	} {
+		found := false
+		for _, f := range recs[id].Fields {
+			if f.Name == want.Name {
+				found = true
+				if !reflect.DeepEqual(f, want) {
+					t.Errorf("%s %s: got %+v, want %+v", id, want.Name, f, want)
+				}
+			}
+		}
+		if !found {
+			t.Errorf("%s: no field %s", id, want.Name)
+		}
+	}
+}
