@@ -1,5 +1,48 @@
 {
-  "places": {},
+  "places": {
+    "0004/0006": {
+      "example": {
+        "title": "An IM that says hi to chattyKathy",
+        "struct": "SNAC_0x04_0x06_ICBMChannelMsgToHost",
+        "values": {
+          "flap": {
+            "sequence": 47
+          },
+          "snac": {
+            "requestId": 7
+          },
+          "Cookie": "0x4a3f910c5e77a218",
+          "ChannelID": 1,
+          "ScreenName": "chattyKathy",
+          "TLVRestBlock": [
+            {
+              "tag": "0002",
+              "name": "IM_DATA",
+              "tlvs": [
+                {
+                  "tag": "0501",
+                  "hex": "01"
+                },
+                {
+                  "tag": "0101",
+                  "struct": "ICBMCh1Message",
+                  "values": {
+                    "Charset": 0,
+                    "Language": 0,
+                    "Text": "hi"
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "0003",
+              "name": "REQUEST_HOST_ACK"
+            }
+          ]
+        }
+      }
+    }
+  },
   "constants": {
     "open-oscar-server": [
       {

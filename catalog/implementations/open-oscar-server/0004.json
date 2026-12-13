@@ -111,7 +111,229 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "An IM that says hi to chattyKathy",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "2f",
+          "00",
+          "37",
+          "00",
+          "04",
+          "00",
+          "06",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "07",
+          "4a",
+          "3f",
+          "91",
+          "0c",
+          "5e",
+          "77",
+          "a2",
+          "18",
+          "00",
+          "01",
+          "0b",
+          "63",
+          "68",
+          "61",
+          "74",
+          "74",
+          "79",
+          "4b",
+          "61",
+          "74",
+          "68",
+          "79",
+          "00",
+          "02",
+          "00",
+          "0f",
+          "05",
+          "01",
+          "00",
+          "01",
+          "01",
+          "01",
+          "01",
+          "00",
+          "06",
+          "00",
+          "00",
+          "00",
+          "00",
+          "68",
+          "69",
+          "00",
+          "03",
+          "00",
+          "00"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x002F",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0037",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0006",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000007",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 45,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x04_0x06_ICBMChannelMsgToHost",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 8,
+            "layer": 3,
+            "label": "Cookie",
+            "value": "0x4A3F910C5E77A218",
+            "place": null
+          },
+          {
+            "offset": 24,
+            "length": 2,
+            "layer": 3,
+            "label": "ChannelID",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 26,
+            "length": 12,
+            "layer": 3,
+            "label": "ScreenName",
+            "value": "chattyKathy",
+            "place": null
+          },
+          {
+            "offset": 38,
+            "length": 19,
+            "layer": 3,
+            "label": "IM_DATA",
+            "value": "",
+            "place": "0004/0006/0002"
+          },
+          {
+            "offset": 42,
+            "length": 5,
+            "layer": 4,
+            "label": "TLV 0501",
+            "value": "01",
+            "place": null
+          },
+          {
+            "offset": 47,
+            "length": 10,
+            "layer": 4,
+            "label": "TLV 0101",
+            "value": "ICBMCh1Message",
+            "place": null
+          },
+          {
+            "offset": 51,
+            "length": 2,
+            "layer": 5,
+            "label": "Charset",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 53,
+            "length": 2,
+            "layer": 5,
+            "label": "Language",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 55,
+            "length": 2,
+            "layer": 5,
+            "label": "Text",
+            "value": "hi",
+            "place": null
+          },
+          {
+            "offset": 57,
+            "length": 4,
+            "layer": 3,
+            "label": "REQUEST_HOST_ACK",
+            "value": "",
+            "place": "0004/0006/0003"
+          }
+        ]
+      }
     },
     "0004/0006/0002": {
       "state": "named",

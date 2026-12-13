@@ -24,6 +24,24 @@ type ImplRecord struct {
 	Struct   string      `json:"struct,omitempty"`
 	Handler  string      `json:"handler,omitempty"`
 	Fields   []ImplField `json:"fields,omitzero"`
+	Example  *Example    `json:"example,omitempty"`
+}
+
+type Example struct {
+	Title     string    `json:"title"`
+	Note      *string   `json:"note"`
+	BuiltFrom string    `json:"builtFrom"`
+	Bytes     []string  `json:"bytes"`
+	Segments  []Segment `json:"segments"`
+}
+
+type Segment struct {
+	Offset int     `json:"offset"`
+	Length int     `json:"length"`
+	Layer  int     `json:"layer"`
+	Label  string  `json:"label"`
+	Value  string  `json:"value"`
+	Place  *string `json:"place"`
 }
 
 type implFile struct {
