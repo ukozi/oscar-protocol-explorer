@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Notes file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["places"],
+  "properties": {
+    "places": { "type": "object", "additionalProperties": { "$ref": "#/$defs/place" } },
+    "constants": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["prefix", "under"],
+          "properties": {
+            "prefix": { "type": "string" },
+            "under": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "removed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "reason"],
+        "properties": {
+          "id": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "mark": { "enum": ["complete", "partial", "stub", "read", "passed through", "ignored", "not reviewed"] },
+    "place": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["type", "variant", "frame"] },
+        "name": { "type": "string" },
+        "summary": { "type": "string" },
+        "reading": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["from", "reason"],
+          "properties": { "from": { "type": "string" }, "reason": { "type": "string" } }
+        },
+        "uses": { "type": "array", "items": { "type": "string" } },
+        "selector": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["field", "value"],
+          "properties": { "field": { "type": "string" }, "value": { "type": "string" } }
+        },
+        "cites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source", "note"],
+            "properties": { "source": { "enum": ["aol", "iserverd", "nina"] }, "note": { "type": "string" } }
+          }
+        },
+        "example": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "values"],
+          "properties": {
+            "title": { "type": "string" },
+            "note": { "type": "string" },
+            "struct": { "type": "string" },
+            "values": true
+          }
+        },
+        "reviews": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["mark"],
+            "properties": { "mark": { "$ref": "#/$defs/mark" }, "reason": { "type": "string" } }
+          }
+        },
+        "order": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

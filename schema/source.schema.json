@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "places"],
+  "properties": {
+    "source": { "enum": ["aol", "iserverd", "nina"] },
+    "places": { "type": "object", "additionalProperties": { "$ref": "#/$defs/record" } }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "archiveUrl", "retrieved"],
+      "properties": {
+        "name": { "type": "string" },
+        "label": { "type": "string" },
+        "direction": { "enum": ["client", "server", "both"] },
+        "service": { "type": "string" },
+        "status": { "type": "string" },
+        "version": { "type": "string" },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "type"],
+            "properties": {
+              "name": { "type": "string" },
+              "type": { "type": "string" },
+              "size": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "tlvs": { "type": "array", "items": { "type": "string" } },
+        "uses": { "type": "array", "items": { "type": "string" } },
+        "url": { "type": "string" },
+        "archiveUrl": { "type": "string" },
+        "retrieved": { "type": "string" }
+      }
+    }
+  }
+}

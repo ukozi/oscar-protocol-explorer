@@ -1,0 +1,31 @@
+{
+  "source": "nina",
+  "places": {
+    "00F0": {
+      "name": "EXAMPLE",
+      "service": "BOS",
+      "url": "https://example.test/nina/fg",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/fg",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0001": {
+      "name": "EXAMPLE__THING",
+      "direction": "server",
+      "fields": [
+        { "name": "count", "type": "uint16 (word)", "size": 2 },
+        { "name": "label", "type": "string08" }
+      ],
+      "tlvs": ["0001"],
+      "uses": ["types/user-info"],
+      "url": "https://example.test/nina/thing",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/thing",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0001/0001": {
+      "name": "EXAMPLE_TLV_NAME",
+      "url": "https://example.test/nina/fg",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/fg",
+      "retrieved": "2026-12-13"
+    }
+  }
+}

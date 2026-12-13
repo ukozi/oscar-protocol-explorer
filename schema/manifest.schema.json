@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["sources", "implementations"],
+  "properties": {
+    "sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aol", "iserverd", "nina"],
+      "properties": {
+        "aol": { "$ref": "#/$defs/source" },
+        "iserverd": { "$ref": "#/$defs/source" },
+        "nina": { "$ref": "#/$defs/source" }
+      }
+    },
+    "implementations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "url", "version", "generated"],
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "version": { "type": "string" },
+          "generated": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "year", "home", "pages"],
+      "properties": {
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "year": { "type": "integer" },
+        "home": { "type": "string" },
+        "pages": {
+          "type": "object",
+          "additionalProperties": { "type": "string", "pattern": "^[0-9]{14}$" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "aol": {
+      "title": "OSCAR Protocol",
+      "year": 2008,
+      "home": "http://dev.aol.com/aim/oscar/",
+      "pages": {
+        "http://dev.aol.com/aim/oscar/": "20090420103942"
+      }
+    },
+    "iserverd": {
+      "title": "OSCAR protocol pages",
+      "author": "Aleksandr Shutko",
+      "year": 2005,
+      "home": "http://iserverd.khstu.ru/oscar/families.html",
+      "pages": {
+        "http://iserverd.khstu.ru/oscar/families.html": "20211028020827"
+      }
+    },
+    "nina": {
+      "title": "NINA wiki, OSCAR protocol",
+      "year": 2024,
+      "home": "https://wiki.nina.chat/wiki/Protocols/OSCAR",
+      "pages": {}
+    }
+  },
+  "implementations": {
+    "open-oscar-server": {
+      "name": "Open OSCAR Server",
+      "url": "https://github.com/mk6i/open-oscar-server",
+      "version": "v0.25.0",
+      "generated": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source": "iserverd",
+  "places": {
+    "00F0/0001": {
+      "label": "Example thing",
+      "direction": "both",
+      "fields": [{ "name": "word", "type": "word", "size": 2 }],
+      "url": "https://example.test/iserverd/snac_f0_01.html",
+      "archiveUrl": "https://web.archive.org/web/20211028020827/https://example.test/iserverd/snac_f0_01.html",
+      "retrieved": "2026-12-13"
+    }
+  }
+}

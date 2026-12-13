@@ -1,0 +1,5 @@
+{
+  "places": {
+    "types/user-info": { "kind": "type", "name": "User info" }
+  }
+}

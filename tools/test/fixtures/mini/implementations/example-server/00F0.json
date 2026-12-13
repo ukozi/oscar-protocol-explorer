@@ -1,0 +1,28 @@
+{
+  "implementation": "example-server",
+  "places": {
+    "00F0/0001": {
+      "state": "handled",
+      "constant": "ExampleThing",
+      "value": "0x0001",
+      "struct": "SNAC_0x00F0_0x0001_ExampleThing",
+      "handler": "HandleThing",
+      "fields": [
+        { "name": "Count", "type": "uint16" },
+        { "name": "Label", "type": "string", "tag": "0001" }
+      ],
+      "example": {
+        "title": "A thing",
+        "note": null,
+        "builtFrom": "example-server",
+        "bytes": ["00", "01", "61"],
+        "segments": [
+          { "offset": 0, "length": 2, "layer": 1, "label": "count", "value": "1", "place": null },
+          { "offset": 2, "length": 1, "layer": 1, "label": "label", "value": "a", "place": "00F0/0001/0001" }
+        ]
+      },
+      "proof": "https://example.test/server/thing.go"
+    },
+    "00F0/0002": { "state": "defined" }
+  }
+}

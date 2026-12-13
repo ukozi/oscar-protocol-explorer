@@ -1,0 +1,18 @@
+{
+  "places": {
+    "00F0/0001": {
+      "name": "Example thing",
+      "summary": "A synthetic SNAC.",
+      "reading": { "from": "example-server", "reason": "It has a struct." },
+      "uses": ["types/user-info"],
+      "cites": [{ "source": "nina", "note": "Names the TLV." }],
+      "example": { "title": "A thing", "struct": "SNAC_0x00F0_0x0001_ExampleThing", "values": { "Count": 1 } },
+      "reviews": { "example-server": { "mark": "complete" } },
+      "order": ["0001"]
+    },
+    "00F0/0002": { "name": "Other thing" },
+    "00F0/0001/0001/ch-0002": { "kind": "variant", "name": "Channel 2", "selector": { "field": "channel", "value": "0002" } }
+  },
+  "constants": { "example-server": [{ "prefix": "ExampleTLV", "under": ["00F0/0001"] }] },
+  "removed": []
+}

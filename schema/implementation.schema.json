@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Implementation file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["implementation", "places"],
+  "properties": {
+    "implementation": { "type": "string" },
+    "places": { "type": "object", "additionalProperties": { "$ref": "#/$defs/record" } }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["state"],
+      "properties": {
+        "state": { "enum": ["handled", "sent", "defined", "named"] },
+        "constant": { "type": "string" },
+        "value": { "type": "string" },
+        "struct": { "type": "string" },
+        "handler": { "type": "string" },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "type"],
+            "properties": {
+              "name": { "type": "string" },
+              "type": { "type": "string" },
+              "tag": { "type": "string" }
+            }
+          }
+        },
+        "example": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["title", "note", "builtFrom", "bytes", "segments"],
+          "properties": {
+            "title": { "type": "string" },
+            "note": { "type": ["string", "null"] },
+            "builtFrom": { "type": "string" },
+            "bytes": { "type": "array", "items": { "type": "string", "pattern": "^[0-9A-Fa-f]{2}$" } },
+            "segments": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["offset", "length", "layer", "label", "value", "place"],
+                "properties": {
+                  "offset": { "type": "integer", "minimum": 0 },
+                  "length": { "type": "integer", "minimum": 0 },
+                  "layer": { "type": "integer", "minimum": 0 },
+                  "label": { "type": "string" },
+                  "value": { "type": "string" },
+                  "place": { "type": ["string", "null"] }
+                }
+              }
+            }
+          }
+        },
+        "proof": { "type": "string" }
+      }
+    }
+  }
+}
