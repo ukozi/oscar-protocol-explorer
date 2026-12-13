@@ -195,4 +195,20 @@ describe('check with a base', () => {
     edit(head, 'notes/00F0.json', (j) => { j.removed.push({ id: '00F0/0020', reason: 'Merged into 0001.' }); });
     expect(check(head, { base })).toEqual([]);
   });
+
+  it('reports a schema failure for an example with no bytes and does not throw', () => {
+    const dir = copy();
+    edit(dir, IMPL, (j) => { delete exampleOf(j).bytes; });
+    const out = check(dir);
+    expect(out.length).toBeGreaterThan(0);
+    expect(out.every((m) => m.startsWith(IMPL))).toBe(true);
+  });
+
+  it('reports a schema failure for constants that are not a list and does not throw', () => {
+    const dir = copy();
+    edit(dir, 'notes/00F0.json', (j) => { j.constants['open-oscar-server'] = 'x'; });
+    const out = check(dir);
+    expect(out.length).toBeGreaterThan(0);
+    expect(out.every((m) => m.startsWith('notes/00F0.json'))).toBe(true);
+  });
 });

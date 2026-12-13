@@ -43,11 +43,15 @@ export function check(dir: string, opts: { base?: string } = {}): string[] {
   }
 
   const named = new Set<string>();
+  const invalid = new Set<string>();
   const placed: { rel: string; id: string; parent: string | null }[] = [];
 
   for (const f of files) {
     const ok = validate[f.kind](f.data);
-    if (!ok) for (const e of validate[f.kind].errors ?? []) failures.push(`${f.rel}: ${describe(e)}`);
+    if (!ok) {
+      invalid.add(f.rel);
+      for (const e of validate[f.kind].errors ?? []) failures.push(`${f.rel}: ${describe(e)}`);
+    }
     if (f.kind === 'manifest' || !f.data || typeof f.data.places !== 'object') continue;
 
     for (const id of Object.keys(f.data.places)) {
@@ -75,6 +79,7 @@ export function check(dir: string, opts: { base?: string } = {}): string[] {
     if (!named.has(target)) failures.push(`${rel}: ${id}: ${what} ${target} is named by no layer`);
   };
   for (const f of files) {
+    if (invalid.has(f.rel)) continue;
     if (f.kind === 'implementation') {
       for (const [id, rec] of Object.entries<any>(f.data?.places ?? {})) {
         if (!rec?.example) continue;
