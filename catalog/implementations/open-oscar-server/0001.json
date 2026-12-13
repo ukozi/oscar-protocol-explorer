@@ -588,45 +588,10 @@
         }
       ]
     },
-    "0001/0004/0002": {
-      "state": "named",
-      "constant": "OServiceTLVTagsLinkedAccounts",
-      "value": "0002"
-    },
-    "0001/0004/0005": {
-      "state": "named",
-      "constant": "OServiceTLVTagsReconnectHere",
-      "value": "0005"
-    },
-    "0001/0004/0006": {
-      "state": "named",
-      "constant": "OServiceTLVTagsLoginCookie",
-      "value": "0006"
-    },
-    "0001/0004/000B": {
-      "state": "named",
-      "constant": "OServiceTLVTagsMOTDMessage",
-      "value": "000B"
-    },
-    "0001/0004/000D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsGroupID",
-      "value": "000D"
-    },
     "0001/0004/008C": {
       "state": "named",
       "constant": "OserviceTLVTagsSSLUseSSL",
       "value": "008C"
-    },
-    "0001/0004/008D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLCertName",
-      "value": "008D"
-    },
-    "0001/0004/008E": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLState",
-      "value": "008E"
     },
     "0001/0005": {
       "state": "sent",
@@ -640,11 +605,6 @@
         }
       ]
     },
-    "0001/0005/0002": {
-      "state": "named",
-      "constant": "OServiceTLVTagsLinkedAccounts",
-      "value": "0002"
-    },
     "0001/0005/0005": {
       "state": "named",
       "constant": "OServiceTLVTagsReconnectHere",
@@ -655,20 +615,10 @@
       "constant": "OServiceTLVTagsLoginCookie",
       "value": "0006"
     },
-    "0001/0005/000B": {
-      "state": "named",
-      "constant": "OServiceTLVTagsMOTDMessage",
-      "value": "000B"
-    },
     "0001/0005/000D": {
       "state": "named",
       "constant": "OServiceTLVTagsGroupID",
       "value": "000D"
-    },
-    "0001/0005/008C": {
-      "state": "named",
-      "constant": "OserviceTLVTagsSSLUseSSL",
-      "value": "008C"
     },
     "0001/0005/008D": {
       "state": "named",
@@ -1452,45 +1402,10 @@
         }
       ]
     },
-    "0001/0013/0002": {
-      "state": "named",
-      "constant": "OServiceTLVTagsLinkedAccounts",
-      "value": "0002"
-    },
-    "0001/0013/0005": {
-      "state": "named",
-      "constant": "OServiceTLVTagsReconnectHere",
-      "value": "0005"
-    },
-    "0001/0013/0006": {
-      "state": "named",
-      "constant": "OServiceTLVTagsLoginCookie",
-      "value": "0006"
-    },
     "0001/0013/000B": {
       "state": "named",
       "constant": "OServiceTLVTagsMOTDMessage",
       "value": "000B"
-    },
-    "0001/0013/000D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsGroupID",
-      "value": "000D"
-    },
-    "0001/0013/008C": {
-      "state": "named",
-      "constant": "OserviceTLVTagsSSLUseSSL",
-      "value": "008C"
-    },
-    "0001/0013/008D": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLCertName",
-      "value": "008D"
-    },
-    "0001/0013/008E": {
-      "state": "named",
-      "constant": "OServiceTLVTagsSSLState",
-      "value": "008E"
     },
     "0001/0014": {
       "state": "handled",

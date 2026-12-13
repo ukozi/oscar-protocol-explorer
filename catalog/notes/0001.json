@@ -240,18 +240,45 @@
         ]
       },
       {
-        "prefix": "OServiceTLVTags",
+        "prefix": "OServiceTLVTagsLinked",
         "under": [
-          "0001/0004",
+          "0017/0003"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTagsReconnect",
+        "under": [
+          "0001/0005"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTagsLogin",
+        "under": [
+          "0001/0005"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTagsGroup",
+        "under": [
+          "0001/0005"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTagsSSL",
+        "under": [
           "0001/0005",
-          "0001/0013"
+          "0017/0003"
         ]
       },
       {
         "prefix": "OserviceTLVTags",
         "under": [
-          "0001/0004",
-          "0001/0005",
+          "0001/0004"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTagsMOTD",
+        "under": [
           "0001/0013"
         ]
       }

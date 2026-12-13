@@ -512,7 +512,7 @@
             "layer": 3,
             "label": "SSL_STATE",
             "value": "00",
-            "place": null
+            "place": "0017/0003/008E"
           }
         ]
       }
@@ -524,7 +524,7 @@
     },
     "0017/0003/0002": {
       "state": "named",
-      "constant": "LoginTLVTagsRoastedPassword",
+      "constant": "OServiceTLVTagsLinkedAccounts",
       "value": "0002"
     },
     "0017/0003/0003": {
@@ -556,6 +556,16 @@
       "state": "named",
       "constant": "LoginTLVTagsMultiConnFlags",
       "value": "004A"
+    },
+    "0017/0003/008D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLCertName",
+      "value": "008D"
+    },
+    "0017/0003/008E": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLState",
+      "value": "008E"
     },
     "0017/0003/1335": {
       "state": "named",
