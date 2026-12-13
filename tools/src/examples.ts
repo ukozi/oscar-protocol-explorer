@@ -18,7 +18,7 @@ function noun(list: number[]): string {
   return list.length === 1 ? 'byte' : 'bytes';
 }
 
-// Returns a list of failures. Layer 1 is the FLAP header, layer 2 the SNAC header, layer 3 the body.
+// Returns a list of failures. Layer 1 is the FLAP header, layer 2 the SNAC header and one segment for the body, layer 3 the body.
 export function checkExample(e: Example): string[] {
   const out: string[] = [];
   e.bytes.forEach((b, i) => {
@@ -34,18 +34,23 @@ export function checkExample(e: Example): string[] {
   const count: Record<number, number[]> = {};
   for (const layer of [1, 2, 3]) count[layer] = new Array(spans[layer][1] - spans[layer][0]).fill(0);
 
+  let bodies = 0;
   for (const s of e.segments) {
     const end = s.offset + s.length;
     if (s.layer < 1) {
       out.push(`segment "${s.label}" is in layer ${s.layer}; layers start at 1`);
     } else if (end > size) {
       out.push(`layer ${s.layer}: segment "${s.label}" runs past the end of the packet`);
+    } else if (s.layer === 2 && s.offset === HEADERS && end === size && size > HEADERS) {
+      bodies++;
     } else if (s.layer <= 3) {
       const [from, to] = spans[s.layer];
       if (s.offset < from || end > to) out.push(`layer ${s.layer}: segment "${s.label}" is outside bytes ${from} to ${to - 1}`);
       else for (let i = s.offset; i < end; i++) count[s.layer][i - from]++;
     }
   }
+
+  if (bodies > 1) out.push(`layer 2: ${bodies} segments cover the body`);
 
   for (const layer of [1, 2, 3]) {
     const from = spans[layer][0];

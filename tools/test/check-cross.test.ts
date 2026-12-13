@@ -53,6 +53,31 @@ describe('checkExample', () => {
     expect(checkExample(e)).toEqual([]);
   });
 
+  it('passes a packet with one segment for the body in layer 2', () => {
+    const e = example();
+    e.bytes.push('61', '62');
+    e.segments.push(seg(16, 2, 2), seg(16, 1, 3), seg(17, 1, 3));
+    expect(checkExample(e)).toEqual([]);
+  });
+
+  it('reports a layer-2 segment that is not the whole body', () => {
+    const e = example();
+    e.bytes.push('61', '62');
+    e.segments.push(seg(16, 1, 2), seg(16, 1, 3), seg(17, 1, 3));
+    const out = checkExample(e);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('layer 2');
+  });
+
+  it('reports two body segments in layer 2', () => {
+    const e = example();
+    e.bytes.push('61', '62');
+    e.segments.push(seg(16, 2, 2), seg(16, 2, 2), seg(16, 1, 3), seg(17, 1, 3));
+    const out = checkExample(e);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('layer 2');
+  });
+
   it('reports a byte in no segment', () => {
     const e = example();
     e.segments = [seg(0, 6, 1), seg(6, 3, 2), seg(10, 6, 2)];
