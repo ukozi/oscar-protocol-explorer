@@ -1,4 +1,4 @@
-import { archiveUrl, cite } from '../fetch';
+import { archiveUrl, cite, NoCaptureError } from '../fetch';
 import { readTables } from '../html';
 import type { Direction, SourceField, SourceRecord } from '../types';
 import type { ImportContext, Importer, ImportResult } from './run';
@@ -59,8 +59,8 @@ async function importIserverd(ctx: ImportContext): Promise<ImportResult> {
   const places: Record<string, SourceRecord> = {};
   const home = Object.keys(ctx.pages).find((u) => u.endsWith('/families.html'));
   if (!home) throw new Error('no families page in the manifest');
-  const archived = archiveUrl(home, ctx.pages[home]);
   const entries = parseIserverdFamilies(await ctx.fetch(home, ctx.pages[home]));
+  const archived = archiveUrl(home, ctx.pages[home]);
 
   for (const e of entries) {
     const record: SourceRecord = { label: e.label, ...(e.direction ? { direction: e.direction } : {}), ...cite(archived) };
@@ -75,8 +75,16 @@ async function importIserverd(ctx: ImportContext): Promise<ImportResult> {
       report.push(`${e.id}: ${url} is not in the manifest`);
       continue;
     }
+    let html: string;
     try {
-      const page = parseIserverdSnac(await ctx.fetch(url, ctx.pages[url]), archiveUrl(url, ctx.pages[url]));
+      html = await ctx.fetch(url, ctx.pages[url]);
+    } catch (err) {
+      if (!(err instanceof NoCaptureError)) throw err;
+      report.push(err.message);
+      continue;
+    }
+    try {
+      const page = parseIserverdSnac(html, archiveUrl(url, ctx.pages[url]));
       places[e.id] = { ...page, label: e.label, ...(e.direction ? { direction: e.direction } : {}) };
     } catch (err) {
       report.push(`${url}: ${(err as Error).message}`);
