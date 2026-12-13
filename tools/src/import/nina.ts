@@ -61,7 +61,11 @@ function fields(tables: Table[]): SourceField[] {
   return out;
 }
 
-function record(box: Record<string, string>, list: SourceField[], archived: string): SourceRecord {
+// A cell that shows the name of a missing template has no value.
+const value = (cell = '') => (cell.startsWith('Template:') ? '' : cell);
+
+function record(cells: Record<string, string>, list: SourceField[], archived: string): SourceRecord {
+  const box = Object.fromEntries(Object.entries(cells).map(([k, v]) => [k, value(v)]));
   const out: Partial<SourceRecord> = {};
   const dir = direction(box.Origin ?? '');
   if (box.Name) out.name = box.Name;

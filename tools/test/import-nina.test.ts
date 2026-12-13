@@ -68,6 +68,18 @@ describe('parseNinaFoodgroup', () => {
     });
     expect(JSON.stringify(parsed)).not.toMatch(/Zebra/);
   });
+
+  it('stores no info box value that is a link to a missing template', () => {
+    const url = `${WIKI}/Foodgroups/EXAMPLE`;
+    const missing = (n: string) => `<td><a href="/w/index.php?title=Template:Protocols/OSCAR/Foodgroups/EXAMPLE/${n}&amp;action=edit&amp;redlink=1"`
+      + ` class="new">Template:Protocols/OSCAR/Foodgroups/EXAMPLE/${n}</a></td>`;
+    const html = '<div id="mw-content-text"><table class="wikitable"><tbody>'
+      + '<tr><th>ID</th><th>Name</th><th>Service</th><th>Status</th><th>Version</th></tr>'
+      + `<tr><td>0x00F0</td><td>EXAMPLE</td>${missing('Service')}${missing('Status')}${missing('Version')}</tr>`
+      + '</tbody></table></div>';
+    expect(parseNinaFoodgroup(html, archived(url)).record)
+      .toEqual({ name: 'EXAMPLE', url, archiveUrl: archived(url), retrieved: '2024-01-01' });
+  });
 });
 
 describe('parseNinaMeta', () => {
