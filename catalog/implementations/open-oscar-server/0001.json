@@ -657,7 +657,7 @@
           "00",
           "03",
           "00",
-          "36",
+          "3b",
           "00",
           "01",
           "00",
@@ -700,6 +700,11 @@
           "00",
           "17",
           "70",
+          "6b",
+          "1c",
+          "0b",
+          "3f",
+          "00",
           "00",
           "01",
           "00",
@@ -743,7 +748,7 @@
             "length": 2,
             "layer": 1,
             "label": "Length",
-            "value": "0x0036",
+            "value": "0x003B",
             "place": null
           },
           {
@@ -780,7 +785,7 @@
           },
           {
             "offset": 16,
-            "length": 44,
+            "length": 49,
             "layer": 2,
             "label": "Body",
             "value": "SNAC_0x01_0x07_OServiceRateParamsReply",
@@ -788,7 +793,7 @@
           },
           {
             "offset": 16,
-            "length": 32,
+            "length": 37,
             "layer": 3,
             "label": "RateClasses",
             "value": "",
@@ -804,7 +809,7 @@
           },
           {
             "offset": 18,
-            "length": 30,
+            "length": 35,
             "layer": 4,
             "label": "RateClasses[0]",
             "value": "RateParamsSNAC",
@@ -876,6 +881,30 @@
           },
           {
             "offset": 48,
+            "length": 5,
+            "layer": 5,
+            "label": "V2Params",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 4,
+            "layer": 6,
+            "label": "LastTime",
+            "value": "0x6B1C0B3F",
+            "place": null
+          },
+          {
+            "offset": 52,
+            "length": 1,
+            "layer": 6,
+            "label": "DroppingSNACs",
+            "value": "0x00",
+            "place": null
+          },
+          {
+            "offset": 53,
             "length": 12,
             "layer": 3,
             "label": "RateGroups",
@@ -883,7 +912,7 @@
             "place": null
           },
           {
-            "offset": 48,
+            "offset": 53,
             "length": 12,
             "layer": 4,
             "label": "RateGroups[0]",
@@ -891,7 +920,7 @@
             "place": null
           },
           {
-            "offset": 48,
+            "offset": 53,
             "length": 2,
             "layer": 5,
             "label": "ID",
@@ -899,7 +928,7 @@
             "place": null
           },
           {
-            "offset": 50,
+            "offset": 55,
             "length": 10,
             "layer": 5,
             "label": "Pairs",
@@ -907,7 +936,7 @@
             "place": null
           },
           {
-            "offset": 50,
+            "offset": 55,
             "length": 2,
             "layer": 6,
             "label": "Count",
@@ -915,7 +944,7 @@
             "place": null
           },
           {
-            "offset": 52,
+            "offset": 57,
             "length": 4,
             "layer": 6,
             "label": "Pairs[0]",
@@ -923,7 +952,7 @@
             "place": null
           },
           {
-            "offset": 52,
+            "offset": 57,
             "length": 2,
             "layer": 7,
             "label": "FoodGroup",
@@ -931,7 +960,7 @@
             "place": null
           },
           {
-            "offset": 54,
+            "offset": 59,
             "length": 2,
             "layer": 7,
             "label": "SubGroup",
@@ -939,7 +968,7 @@
             "place": null
           },
           {
-            "offset": 56,
+            "offset": 61,
             "length": 4,
             "layer": 6,
             "label": "Pairs[1]",
@@ -947,7 +976,7 @@
             "place": null
           },
           {
-            "offset": 56,
+            "offset": 61,
             "length": 2,
             "layer": 7,
             "label": "FoodGroup",
@@ -955,7 +984,7 @@
             "place": null
           },
           {
-            "offset": 58,
+            "offset": 63,
             "length": 2,
             "layer": 7,
             "label": "SubGroup",
@@ -1163,10 +1192,10 @@
           "0f",
           "00",
           "00",
+          "80",
           "00",
           "00",
           "00",
-          "04",
           "0b",
           "63",
           "68",
@@ -1268,7 +1297,7 @@
             "length": 4,
             "layer": 2,
             "label": "RequestID",
-            "value": "0x00000004",
+            "value": "0x80000000",
             "place": null
           },
           {

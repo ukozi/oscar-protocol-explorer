@@ -91,7 +91,11 @@
               "LimitLevel": 1500,
               "DisconnectLevel": 800,
               "CurrentLevel": 6000,
-              "MaxLevel": 6000
+              "MaxLevel": 6000,
+              "V2Params": {
+                "LastTime": 1796999999,
+                "DroppingSNACs": 0
+              }
             }
           ],
           "RateGroups": [
@@ -143,7 +147,7 @@
             "sequence": 5
           },
           "snac": {
-            "requestId": 4
+            "requestId": "0x80000000"
           },
           "UserInfo": [
             {
