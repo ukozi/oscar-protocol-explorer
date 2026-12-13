@@ -1,0 +1,33 @@
+<html>
+<head><title>Example protocol document</title></head>
+<body>
+<h1>Example document</h1>
+<a name="EXAMPLE"></a><h2>Foodgroup: EXAMPLE</h2>
+<p>Zebra paragraph of the food group.</p>
+<a name="EXAMPLE__Pair"></a><h3>Datatype: EXAMPLE__Pair</h3><p>Zebra datatype text.</p><table border=1>
+<tr><th>Name</th><th>Type</th><th>Notes</th></tr>
+<tr><td>left</td><td>u16</td><td>Zebra</td></tr>
+</table>
+<a name="EXAMPLE__CODE"></a><h3>Class: EXAMPLE__CODE</h3><p>Zebra class text.</p><table border=1>
+<tr><th>Name</th><th>Value</th><th>Notes</th></tr>
+<tr><td>ONE</td><td>1</td><td>Zebra</td></tr>
+</table>
+<a name="EXAMPLE__TAGS"></a><h3>TLV Class: EXAMPLE__TAGS</h3><p>Zebra tag text.</p><table border=1>
+<tr><th>Name</th><th>Tag</th><th>Type</th><th>Notes</th></tr>
+<tr><td>FIRST_TAG</td><td>1</td><td>string</td><td>Zebra first</td></tr>
+<tr><td>BIG_TAG</td><td>74</td><td>u08</td><td><em>[Class:<a href="#EXAMPLE__CODE">EXAMPLE__CODE</a>]</em> Zebra</td></tr>
+</table>
+<a name="EXAMPLE__THING"></a><h3>SNAC: EXAMPLE__THING - Foodgroup:240 Type:1</h3><p>Zebra SNAC text.</p><table border=1>
+<tr><th>Name</th><th>Type</th><th>Notes</th></tr>
+<tr><td>count</td><td>u16</td><td>Zebra count</td></tr>
+<tr><td>label</td><td>string08</td><td><em>[Class: <a href="#EXAMPLE__CODE">EXAMPLE__CODE</a>]</em> Zebra label</td></tr>
+<tr><td>tags</td><td>Rest of SNAC array of <a href="#TLV">TLV</a></td><td><em>[Class: <a href="#EXAMPLE__TAGS">EXAMPLE__TAGS</a>]</em> Zebra tags</td></tr>
+</table>
+<a name="EXAMPLE__EMPTY"></a><h3>SNAC: EXAMPLE__EMPTY - Foodgroup:240 Type:11</h3><p>Zebra.</p><p><b>This SNAC has no fields and is always empty.</b></p>
+<a name="OTHER"></a><h2>Foodgroup: OTHER</h2>
+<a name="OTHER__PING"></a><h3>SNAC: OTHER__PING - Foodgroup:3 Type:2</h3><p>Zebra.</p><table border=1>
+<tr><th>Name</th><th>Type</th><th>Notes</th></tr>
+<tr><td>time</td><td>u32</td><td>Zebra</td></tr>
+</table>
+</body>
+</html>
