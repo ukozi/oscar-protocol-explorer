@@ -29,11 +29,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "FLAGS",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_QUERY",
@@ -50,26 +45,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "BUDDY__TLV_TAGS_PARM_MAX_BUDDIES",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "BUDDY__TLV_TAGS_PARM_MAX_WATCHERS",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "BUDDY__TLV_TAGS_PARM_MAX_ICQ_BROAD",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "BUDDY__TLV_TAGS_PARM_MAX_TEMP_BUDDIES",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/BUDDY_RIGHTS_REPLY",

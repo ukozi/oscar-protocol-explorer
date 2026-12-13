@@ -39,31 +39,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_SIG_LEN",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_CAPABILITIES_LEN",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_FIND_BY_EMAIL_LIST",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_CERTS_LEN",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "LOCATE__TLV_TAGS_RIGHTS_MAX_MAX_SHORT_CAPABILITIES",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_RIGHTS_REPLY",
@@ -260,14 +235,6 @@
         {
           "name": "infos",
           "type": "Rest of SNAC array of LOCATE__USERINFO_EMAIL"
-        },
-        {
-          "name": "info",
-          "type": "OSERVICE__USERINFO"
-        },
-        {
-          "name": "email",
-          "type": "string16"
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/LOCATE_FIND_LIST_REPLY",

@@ -29,26 +29,6 @@
         {
           "name": "groupVersions",
           "type": "Rest of SNAC array of OSERVICE__CLIENT_VERSIONS"
-        },
-        {
-          "name": "foodgroup",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "version",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "tool_id",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "tool_version",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_CLIENT_ONLINE",
@@ -77,12 +57,6 @@
       "service": "BOS",
       "status": "Active",
       "version": "4.0",
-      "fields": [
-        {
-          "name": "OSERVICE__TLV_TAGS_SSL_USE_SSL",
-          "type": "empty"
-        }
-      ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_SERVICE_REQUEST",
       "archiveUrl": "https://web.archive.org/web/20221127150655/https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_SERVICE_REQUEST",
       "retrieved": "2022-11-27"
@@ -97,28 +71,6 @@
         {
           "name": "connectInfo",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_RECONNECT_HERE",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_LOGIN_COOKIE",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_GROUP_ID",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_SSL_CERTNAME",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_SSL_STATE",
-          "type": "uint8 (byte)",
-          "size": 1
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_SERVICE_RESPONSE",
@@ -322,23 +274,6 @@
         {
           "name": "tlvAuthData",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_RECONNECT_HERE",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_LOGIN_COOKIE",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_SSL_CERTNAME",
-          "type": "string"
-        },
-        {
-          "name": "OSERVICE__TLV_TAGS_SSL_STATE",
-          "type": "uint8 (byte)",
-          "size": 1
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/OSERVICE_MIGRATE_GROUPS",

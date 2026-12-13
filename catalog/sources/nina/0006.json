@@ -20,14 +20,6 @@
         {
           "name": "inviteTLVs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "INVITE__TLV_TAGS_EMAIL",
-          "type": "string"
-        },
-        {
-          "name": "INVITE__TLV_TAGS_PERSONALIZED_TEXT",
-          "type": "string"
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/INVITE_REQUEST_QUERY",

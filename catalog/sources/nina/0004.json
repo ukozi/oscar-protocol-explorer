@@ -241,25 +241,6 @@
         {
           "name": "missedCallArray",
           "type": "Rest of SNAC array of ICBM Missed Call"
-        },
-        {
-          "name": "channel",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "senderInfo",
-          "type": "OSERVICE__USERINFO"
-        },
-        {
-          "name": "numMissed",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "reason",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/ICBM_MISSED_CALLS",

@@ -39,21 +39,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "PD__TLV_TAGS_RIGHT_MAX_PERMITS",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "PD__TLV_TAGS_RIGHT_MAX_DENIES",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "PD__TLV_TAGS_RIGHT_MAX_TEMP_PERMITS",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/PD_RIGHTS_REPLY",

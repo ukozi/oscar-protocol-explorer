@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Protocols/OSCAR/SNAC/EXAMPLE__LIST - Test Wiki</title>
+</head>
+<body>
+<div id="content">
+<h1 id="firstHeading" class="firstHeading">Protocols/OSCAR/SNAC/EXAMPLE__LIST</h1>
+<div id="mw-content-text" class="mw-body-content"><div class="mw-parser-output">
+<table class="wikitable">
+<tbody><tr><th>ID</th><th>Origin</th><th>Name</th><th>Foodgroup</th><th>Service</th><th>Status</th><th>Version</th></tr>
+<tr><td>0x00F0, 0x0003</td><td>Host</td><td>EXAMPLE__LIST</td><td>Unspecified</td><td>BOS</td><td>Active</td><td>1.25</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Contents">Contents</span></h2>
+<h3><span class="mw-headline" id="SNAC_Header">SNAC Header</span></h3>
+<table class="wikitable">
+<tbody><tr><td>Foodgroup</td><td>uint16 (word)</td><td>00 F0</td></tr>
+</tbody></table>
+<h3><span class="mw-headline" id="SNAC_Data">SNAC Data</span></h3>
+<table class="wikitable">
+<tbody><tr><th>Name</th><th>Type</th><th>Notes</th></tr>
+<tr><td>entries</td><td>Rest of SNAC array of EXAMPLE__ENTRY</td><td>Zebra entries.</td></tr>
+<tr><td>extra</td><td>Rest of SNAC array of TLV</td><td>[Class: EXAMPLE__LIST_TAGS] Zebra tags.</td></tr>
+</tbody></table>
+<h4><span class="mw-headline" id="Datatype:_EXAMPLE_ENTRY">Datatype: EXAMPLE__ENTRY</span></h4>
+<table class="wikitable">
+<tbody><tr><th>Name</th><th>Type</th><th>Notes</th></tr>
+<tr><td>entry_id</td><td>uint32 (dword)</td><td>Zebra id.</td></tr>
+<tr><td>entry_label</td><td>string16</td><td>Zebra label.</td></tr>
+</tbody></table>
+<h3><span class="mw-headline" id="TLV_Class:_EXAMPLE_LIST_TAGS">TLV Class: EXAMPLE__LIST_TAGS</span></h3>
+<table class="wikitable">
+<tbody><tr><th>Name</th><th>Tag</th><th>Type</th><th>Notes</th></tr>
+<tr><td>EXAMPLE__LIST_TAGS_HOST</td><td>0x05</td><td>string</td><td>Zebra host.</td></tr>
+<tr><td>EXAMPLE__LIST_TAGS_GROUP</td><td>0x0D</td><td>uint16 (word)</td><td>Zebra group.</td></tr>
+</tbody></table>
+</div></div>
+</div>
+</body>
+</html>

@@ -44,6 +44,15 @@ describe('parseNinaSnac', () => {
     expect(record.fields?.map((f) => f.name)).toEqual(['tags', 'flags']);
   });
 
+  it('reads only the SNAC Data table, not the datatype and TLV tables below it', () => {
+    const { id, record } = parseNinaSnac(fixture('snac-nested.html'), archived(`${WIKI}/SNAC/EXAMPLE__LIST`));
+    expect(id).toBe('00F0/0003');
+    expect(record.fields).toEqual([
+      { name: 'entries', type: 'Rest of SNAC array of EXAMPLE__ENTRY' },
+      { name: 'extra', type: 'Rest of SNAC array of TLV' },
+    ]);
+  });
+
   it('reads the origin Host as the server', () => {
     const html = fixture('snac-thing.html').replace('<td>Server</td>', '<td>Host</td>');
     expect(parseNinaSnac(html, archived(url)).record.direction).toBe('server');

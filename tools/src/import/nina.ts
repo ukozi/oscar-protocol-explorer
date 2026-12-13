@@ -9,6 +9,8 @@ const FIELDS = ['Name', 'Type', 'Notes'];
 const CLASS = ['Name', 'Value', 'Notes'];
 // Sections with this heading hold IServerd's text.
 const QUOTED = 'From Aleksandr Shutko';
+// The heading of the SNAC's own field table.
+const DATA = 'SNAC Data';
 // The SNACs whose sub-pages are ICQ meta variants.
 const META: Record<string, string> = { ICQ_DB_QUERY: '0015/0002', ICQ_DB_REPLY: '0015/0003' };
 
@@ -48,6 +50,7 @@ function direction(origin: string): Direction | undefined {
 function fields(tables: Table[]): SourceField[] {
   const out: SourceField[] = [];
   for (const t of own(tables)) {
+    if (t.headings[t.headings.length - 1] !== DATA) continue;
     const c = columns(t, FIELDS);
     if (!c) continue;
     for (const row of c.rows) {

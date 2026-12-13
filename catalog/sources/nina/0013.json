@@ -29,11 +29,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_QUERY_TLV_TAGS_FLAGS",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/FEEDBAG_RIGHTS_QUERY",
@@ -50,68 +45,6 @@
         {
           "name": "tlvs",
           "type": "Rest of SNAC array of TLV"
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_CLASS_ATTRS",
-          "type": "NCD"
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_ITEM_ATTRS",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_ITEMS_BY_CLASS",
-          "type": "Array of uint16 (word)"
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_CLIENT_ITEMS",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_ITEM_NAME_LEN",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_RECENT_BUDDIES",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_INTERACTION_BUDDIES",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_INTERACTION_HALF_LIFE",
-          "type": "uint32 (dword)",
-          "size": 4
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_INTERACTION_MAX_SCORE",
-          "type": "uint32 (dword)",
-          "size": 4
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_UNKNOWN_0B",
-          "type": "NCD"
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_BUDDIES_PER_GROUP",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_MEGA_BOTS",
-          "type": "uint16 (word)",
-          "size": 2
-        },
-        {
-          "name": "FEEDBAG__RIGHTS_MAX_SMART_GROUPS",
-          "type": "uint16 (word)",
-          "size": 2
         }
       ],
       "url": "https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/FEEDBAG_RIGHTS_REPLY",
