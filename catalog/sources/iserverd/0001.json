@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0001": {
-      "label": "Generic service controls",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0001/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,7 +35,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0002": {
-      "label": "Client is now online and ready for normal function",
       "direction": "client",
       "fields": [
         {
@@ -86,7 +83,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0003": {
-      "label": "Server supported snac families list",
       "direction": "server",
       "fields": [
         {
@@ -105,7 +101,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0004": {
-      "label": "Request for new service",
       "direction": "client",
       "fields": [
         {
@@ -119,7 +114,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0005": {
-      "label": "Redirect (for 0x0004 subtype)",
       "direction": "server",
       "fields": [
         {
@@ -171,14 +165,12 @@
       "retrieved": "2021-10-23"
     },
     "0001/0006": {
-      "label": "Request rate limits information",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_01_06.html",
       "archiveUrl": "https://web.archive.org/web/20211023215031/http://iserverd.khstu.ru/oscar/snac_01_06.html",
       "retrieved": "2021-10-23"
     },
     "0001/0007": {
-      "label": "Rate limits information response",
       "direction": "server",
       "fields": [
         {
@@ -332,7 +324,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0008": {
-      "label": "Add rate limits group",
       "direction": "client",
       "fields": [
         {
@@ -351,7 +342,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0009": {
-      "label": "Delete rate limits group",
       "direction": "client",
       "fields": [
         {
@@ -370,7 +360,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/000A": {
-      "label": "Rate information changed / rate limit warning",
       "direction": "server",
       "fields": [
         {
@@ -434,7 +423,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/000B": {
-      "label": "Server pause command",
       "direction": "server",
       "fields": [
         {
@@ -453,7 +441,6 @@
       "retrieved": "2021-11-27"
     },
     "0001/000C": {
-      "label": "Client pause ack",
       "direction": "client",
       "fields": [
         {
@@ -472,7 +459,6 @@
       "retrieved": "2021-11-27"
     },
     "0001/000D": {
-      "label": "Server resume command",
       "direction": "server",
       "fields": [
         {
@@ -491,14 +477,12 @@
       "retrieved": "2021-11-27"
     },
     "0001/000E": {
-      "label": "Request own online information",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_01_0e.html",
       "archiveUrl": "https://web.archive.org/web/20211023215034/http://iserverd.khstu.ru/oscar/snac_01_0e.html",
       "retrieved": "2021-10-23"
     },
     "0001/000F": {
-      "label": "Requested online info response",
       "direction": "server",
       "fields": [
         {
@@ -695,7 +679,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0010": {
-      "label": "Evil notification",
       "direction": "server",
       "fields": [
         {
@@ -787,7 +770,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0011": {
-      "label": "Set idle time",
       "direction": "client",
       "fields": [
         {
@@ -801,7 +783,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0012": {
-      "label": "Migration notice and info",
       "direction": "server",
       "fields": [
         {
@@ -853,7 +834,6 @@
       "retrieved": "2021-11-27"
     },
     "0001/0013": {
-      "label": "Message of the day (MOTD)",
       "direction": "server",
       "fields": [
         {
@@ -911,7 +891,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0014": {
-      "label": "Set privacy flags",
       "direction": "client",
       "fields": [
         {
@@ -925,21 +904,18 @@
       "retrieved": "2021-10-23"
     },
     "0001/0015": {
-      "label": "Well known urls",
       "direction": "server",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0001/0016": {
-      "label": "No operation (NOP)",
       "direction": "server",
       "url": "http://iserverd.khstu.ru/oscar/snac_01_16.html",
       "archiveUrl": "https://web.archive.org/web/20211023215106/http://iserverd.khstu.ru/oscar/snac_01_16.html",
       "retrieved": "2021-10-23"
     },
     "0001/0017": {
-      "label": "Request server services versions",
       "direction": "client",
       "fields": [
         {
@@ -968,7 +944,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/0018": {
-      "label": "Server services versions",
       "direction": "server",
       "fields": [
         {
@@ -997,7 +972,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/001E": {
-      "label": "Set status (set location info)",
       "direction": "client",
       "fields": [
         {
@@ -1131,7 +1105,6 @@
       "retrieved": "2021-10-23"
     },
     "0001/001F": {
-      "label": "Client verification request",
       "direction": "server",
       "fields": [
         {
@@ -1150,7 +1123,6 @@
       "retrieved": "2021-11-27"
     },
     "0001/0020": {
-      "label": "Client verification reply",
       "direction": "client",
       "fields": [
         {
@@ -1163,7 +1135,6 @@
       "retrieved": "2021-11-27"
     },
     "0001/0021": {
-      "label": "Client's extended status from server",
       "direction": "server",
       "fields": [
         {

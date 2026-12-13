@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "000D": {
-      "label": "Chat navigation service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "000D/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,14 +35,12 @@
       "retrieved": "2021-10-23"
     },
     "000D/0002": {
-      "label": "Request limits",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_0d_02.html",
       "archiveUrl": "https://web.archive.org/web/20211023215101/http://iserverd.khstu.ru/oscar/snac_0d_02.html",
       "retrieved": "2021-10-23"
     },
     "000D/0003": {
-      "label": "Request exchange information",
       "direction": "client",
       "fields": [
         {
@@ -58,7 +54,6 @@
       "retrieved": "2021-10-23"
     },
     "000D/0004": {
-      "label": "Request room information",
       "direction": "client",
       "fields": [
         {
@@ -91,14 +86,12 @@
       "retrieved": "2021-10-23"
     },
     "000D/0005": {
-      "label": "Request extended room information",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "000D/0006": {
-      "label": "Request member list",
       "direction": "client",
       "fields": [
         {
@@ -126,7 +119,6 @@
       "retrieved": "2021-10-23"
     },
     "000D/0007": {
-      "label": "Search for room",
       "direction": "client",
       "fields": [
         {
@@ -140,7 +132,6 @@
       "retrieved": "2021-10-23"
     },
     "000D/0008": {
-      "label": "Create room",
       "direction": "client",
       "fields": [
         {
@@ -178,7 +169,6 @@
       "retrieved": "2021-10-23"
     },
     "000D/0009": {
-      "label": "Requested information response",
       "direction": "server",
       "fields": [
         {

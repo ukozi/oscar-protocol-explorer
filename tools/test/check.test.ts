@@ -39,6 +39,15 @@ describe('check', () => {
     expect(out[0]).toContain('extra');
   });
 
+  it('rejects a label in a source record', () => {
+    const dir = copy();
+    edit(dir, 'sources/iserverd/00F0.json', (j) => { j.places['00F0/0001'].label = 'Example thing'; });
+    const out = check(dir);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('sources/iserverd/00F0.json');
+    expect(out[0]).toContain('label');
+  });
+
   it('rejects an id filed under the wrong food group', () => {
     const dir = copy();
     edit(dir, 'sources/nina/00F0.json', (j) => { j.places['00F1/0001'] = j.places['00F0/0001']; });

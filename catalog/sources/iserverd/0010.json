@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0010": {
-      "label": "Server-stored buddy icons",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0010/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,7 +35,6 @@
       "retrieved": "2021-10-23"
     },
     "0010/0002": {
-      "label": "Upload your icon to server",
       "direction": "client",
       "fields": [
         {
@@ -60,7 +57,6 @@
       "retrieved": "2022-01-20"
     },
     "0010/0003": {
-      "label": "Server ack for icon upload",
       "direction": "server",
       "fields": [
         {
@@ -88,7 +84,6 @@
       "retrieved": "2022-01-20"
     },
     "0010/0004": {
-      "label": "Request buddy icon from server (AIM only)",
       "direction": "client",
       "fields": [
         {
@@ -130,7 +125,6 @@
       "retrieved": "2021-10-23"
     },
     "0010/0005": {
-      "label": "Server response to a buddy icon request (AIM only)",
       "direction": "server",
       "fields": [
         {
@@ -176,7 +170,6 @@
       "retrieved": "2021-10-23"
     },
     "0010/0006": {
-      "label": "Request buddy icon from server (ICQ)",
       "direction": "client",
       "fields": [
         {
@@ -218,7 +211,6 @@
       "retrieved": "2022-01-20"
     },
     "0010/0007": {
-      "label": "Server response to a buddy icon request (ICQ)",
       "direction": "server",
       "fields": [
         {

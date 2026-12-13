@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0015": {
-      "label": "ICQ specific extensions service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0015/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -51,7 +49,6 @@
       "retrieved": "2021-10-23"
     },
     "0015/0002": {
-      "label": "Meta information request",
       "direction": "client",
       "fields": [
         {
@@ -90,7 +87,6 @@
       "retrieved": "2021-10-23"
     },
     "0015/0003": {
-      "label": "Meta information response",
       "direction": "server",
       "fields": [
         {

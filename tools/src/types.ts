@@ -6,7 +6,7 @@ export type ReviewMark = 'complete' | 'partial' | 'stub' | 'read' | 'passed thro
 
 export interface SourceField { name: string; type: string; size?: number }
 export interface SourceRecord {
-  name?: string; label?: string; direction?: Direction;
+  name?: string; direction?: Direction;
   service?: string; status?: string; version?: string;
   fields?: SourceField[]; tlvs?: string[]; uses?: string[];
   url: string; archiveUrl: string; retrieved: string;

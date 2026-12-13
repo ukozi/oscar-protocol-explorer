@@ -15,7 +15,6 @@
       "required": ["url", "archiveUrl", "retrieved"],
       "properties": {
         "name": { "type": "string" },
-        "label": { "type": "string" },
         "direction": { "enum": ["client", "server", "both"] },
         "service": { "type": "string" },
         "status": { "type": "string" },

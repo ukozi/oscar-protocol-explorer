@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0002": {
-      "label": "Location services",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0002/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,14 +35,12 @@
       "retrieved": "2021-10-23"
     },
     "0002/0002": {
-      "label": "Request limitations/params",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_02_02.html",
       "archiveUrl": "https://web.archive.org/web/20211023215051/http://iserverd.khstu.ru/oscar/snac_02_02.html",
       "retrieved": "2021-10-23"
     },
     "0002/0003": {
-      "label": "Limitations/params response",
       "direction": "server",
       "fields": [
         {
@@ -113,7 +109,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0004": {
-      "label": "Set user information",
       "direction": "client",
       "fields": [
         {
@@ -150,7 +145,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0005": {
-      "label": "Request user info",
       "direction": "client",
       "fields": [
         {
@@ -172,7 +166,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0006": {
-      "label": "User information response",
       "direction": "server",
       "fields": [
         {
@@ -444,7 +437,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0007": {
-      "label": "Watcher sub request",
       "direction": "client",
       "fields": [
         {
@@ -458,7 +450,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0008": {
-      "label": "Watcher notification",
       "direction": "server",
       "fields": [
         {
@@ -485,7 +476,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0009": {
-      "label": "Update directory info request",
       "direction": "client",
       "fields": [
         {
@@ -649,7 +639,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/000A": {
-      "label": "Update directory info reply",
       "direction": "server",
       "fields": [
         {
@@ -663,7 +652,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/000B": {
-      "label": "Query for SNAC(02,0C)",
       "direction": "client",
       "fields": [
         {
@@ -681,7 +669,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/000C": {
-      "label": "Reply to SNAC(02,0B)",
       "direction": "server",
       "fields": [
         {
@@ -700,7 +687,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/000F": {
-      "label": "Update user directory interests",
       "direction": "client",
       "fields": [
         {
@@ -752,7 +738,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0010": {
-      "label": "Update user directory interests reply",
       "direction": "server",
       "fields": [
         {
@@ -766,7 +751,6 @@
       "retrieved": "2021-10-23"
     },
     "0002/0015": {
-      "label": "User info query",
       "direction": "client",
       "fields": [
         {

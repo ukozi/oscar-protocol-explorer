@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0009": {
-      "label": "Privacy management service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0009/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,14 +35,12 @@
       "retrieved": "2021-10-23"
     },
     "0009/0002": {
-      "label": "Request service parameters",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_09_02.html",
       "archiveUrl": "https://web.archive.org/web/20211023215049/http://iserverd.khstu.ru/oscar/snac_09_02.html",
       "retrieved": "2021-10-23"
     },
     "0009/0003": {
-      "label": "Requested service parameters",
       "direction": "server",
       "fields": [
         {
@@ -83,7 +79,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0004": {
-      "label": "Set group permissions mask",
       "direction": "client",
       "fields": [
         {
@@ -97,7 +92,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0005": {
-      "label": "Add to visible list",
       "direction": "client",
       "fields": [
         {
@@ -124,7 +118,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0006": {
-      "label": "Delete from visible list",
       "direction": "client",
       "fields": [
         {
@@ -151,7 +144,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0007": {
-      "label": "Add to invisible list",
       "direction": "client",
       "fields": [
         {
@@ -178,7 +170,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0008": {
-      "label": "Delete from invisible list",
       "direction": "client",
       "fields": [
         {
@@ -205,7 +196,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/0009": {
-      "label": "Service error",
       "direction": "server",
       "fields": [
         {
@@ -248,7 +238,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/000A": {
-      "label": "Add to visible list (?)",
       "direction": "client",
       "fields": [
         {
@@ -275,7 +264,6 @@
       "retrieved": "2021-10-23"
     },
     "0009/000B": {
-      "label": "Delete from visible list (?)",
       "direction": "client",
       "fields": [
         {

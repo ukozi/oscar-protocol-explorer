@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0003": {
-      "label": "Buddy List management service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0003/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,14 +35,12 @@
       "retrieved": "2021-10-23"
     },
     "0003/0002": {
-      "label": "Request limitations/params",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_03_02.html",
       "archiveUrl": "https://web.archive.org/web/20211023215043/http://iserverd.khstu.ru/oscar/snac_03_02.html",
       "retrieved": "2021-10-23"
     },
     "0003/0003": {
-      "label": "Limitations/params response",
       "direction": "server",
       "fields": [
         {
@@ -98,7 +94,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/0004": {
-      "label": "Add buddy(s) to contact list",
       "direction": "client",
       "fields": [
         {
@@ -125,7 +120,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/0005": {
-      "label": "Remove buddy(ies) from contact",
       "direction": "client",
       "fields": [
         {
@@ -152,14 +146,12 @@
       "retrieved": "2021-10-23"
     },
     "0003/0006": {
-      "label": "Query for list of watchers",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_03_06.html",
       "archiveUrl": "https://web.archive.org/web/20211023215039/http://iserverd.khstu.ru/oscar/snac_03_06.html",
       "retrieved": "2021-10-23"
     },
     "0003/0007": {
-      "label": "Requested watchers list",
       "direction": "server",
       "fields": [
         {
@@ -186,7 +178,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/0008": {
-      "label": "Watcher sub request",
       "direction": "client",
       "fields": [
         {
@@ -200,7 +191,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/0009": {
-      "label": "Watcher notification",
       "direction": "server",
       "fields": [
         {
@@ -237,7 +227,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/000A": {
-      "label": "Notification rejected",
       "direction": "server",
       "fields": [
         {
@@ -264,7 +253,6 @@
       "retrieved": "2021-10-23"
     },
     "0003/000B": {
-      "label": "User online notification",
       "direction": "server",
       "fields": [
         {
@@ -529,7 +517,6 @@
       "retrieved": "2022-01-20"
     },
     "0003/000C": {
-      "label": "User offline notification",
       "direction": "server",
       "fields": [
         {

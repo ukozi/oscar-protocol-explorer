@@ -35,14 +35,16 @@ describe('buildCatalog', () => {
     expect(() => buildCatalog(layers)).toThrow('00F1/0001');
   });
 
-  it('names a place from notes, then AOL, NINA, the server constant, IServerd, the id', () => {
+  it('names a place from notes, then AOL, NINA, the server constant, the id', () => {
     expect(place('00F0/0001').name).toBe('Example thing');
     expect(place('00F0/0006').name).toBe('AOL NAME');
     expect(place('00F0/0004').name).toBe('FOUR');
     expect(place('00F0/0005').name).toBe('OnlyConstant');
-    expect(place('00F0/0003').name).toBe('Label only');
+    expect(place('00F0/0003').name).toBe('00F0/0003');
     expect(place('00F0/0003/0001').name).toBe('Three one');
     const layers = loadLayers('tools/test/fixtures/mini');
+    Object.assign(layers.sources.iserverd['00F0/0003'], { label: 'A title' });
+    expect(buildCatalog(layers).places['00F0/0003'].name).toBe('00F0/0003');
     delete layers.notes.places['00F0/0005'];
     delete layers.implementations['open-oscar-server']['00F0/0005'];
     layers.sources.nina['00F0/0005'] = { ...layers.sources.nina['00F0/0004'], name: undefined };
@@ -114,7 +116,6 @@ describe('buildCatalog', () => {
     const byAspect = (id: string) => Object.fromEntries(place(id).differences.map((d) => [d.aspect, d.values]));
     expect(byAspect('00F0/0001')).toEqual({
       direction: { iserverd: 'both', nina: 'server' },
-      'field-count': { iserverd: '1', nina: '2', 'open-oscar-server': '2' },
     });
     expect(byAspect('00F0/0006')).toEqual({
       name: { aol: 'AOL NAME', nina: 'NINA NAME' },
@@ -124,17 +125,40 @@ describe('buildCatalog', () => {
       'field-size': { nina: '2,?', 'open-oscar-server': '1,1' },
     });
     expect(byAspect('00F0/0007')).toEqual({
-      'field-order': { iserverd: 'name,id', nina: 'id,name' },
+      'field-order': { aol: 'name,id', nina: 'id,name' },
     });
     expect(byAspect('00F0/0008')).toEqual({ 'tlv-tags': { iserverd: '0001,0002', nina: '0001' } });
     expect(place('00F0/0003').differences).toEqual([]);
   });
 
-  it('ignores the IServerd label when comparing names', () => {
+  it('leaves the IServerd byte rows out of field count, order and size', () => {
     const layers = loadLayers('tools/test/fixtures/mini');
-    layers.sources.iserverd['00F0/0001'].label = 'Completely different label';
-    const aspects = buildCatalog(layers).places['00F0/0001'].differences.map((d) => d.aspect);
-    expect(aspects).not.toContain('name');
+    layers.sources.iserverd['00F0/0004'] = {
+      ...layers.sources.iserverd['00F0/0003'],
+      fields: [{ name: 'word', type: 'word', size: 2 }, { name: 'word', type: 'word', size: 2 }, { name: 'byte', type: 'byte', size: 1 }],
+    };
+    layers.sources.aol['00F0/0001'] = { ...layers.sources.aol['00F0/0007'], fields: [{ name: 'count', type: 'word', size: 2 }] };
+    const differences = (id: string) => buildCatalog(layers).places[id].differences;
+    const count = differences('00F0/0001').find((d) => d.aspect === 'field-count');
+    expect(count?.values).toEqual({ aol: '1', nina: '2', 'open-oscar-server': '2' });
+    for (const id of ['00F0/0001', '00F0/0004', '00F0/0007']) {
+      for (const d of differences(id)) {
+        if (d.aspect.startsWith('field-')) expect(d.values).not.toHaveProperty('iserverd');
+      }
+    }
+    expect(differences('00F0/0004').map((d) => d.aspect)).toEqual(['field-size']);
+  });
+
+  it('takes the TLV tags of an implementation from its TLV child places', () => {
+    expect(place('00F0/0001').differences.map((d) => d.aspect)).not.toContain('tlv-tags');
+    const layers = loadLayers('tools/test/fixtures/mini');
+    layers.implementations['open-oscar-server']['00F0/0008'] = { state: 'defined' };
+    layers.implementations['open-oscar-server']['00F0/0008/0001'] = { state: 'named', constant: 'EightTLVOne' };
+    layers.implementations['open-oscar-server']['00F0/0008/0003'] = { state: 'named', constant: 'EightTLVThree' };
+    layers.notes.places['00F0/0008/ch-0001'] = { kind: 'variant', name: 'Not a TLV' };
+    layers.implementations['open-oscar-server']['00F0/0008/ch-0001'] = { state: 'named' };
+    const tags = buildCatalog(layers).places['00F0/0008'].differences.find((d) => d.aspect === 'tlv-tags');
+    expect(tags?.values).toEqual({ iserverd: '0001,0002', nina: '0001', 'open-oscar-server': '0001,0003' });
   });
 
   it('ignores a leading food group name when comparing names', () => {
@@ -162,8 +186,13 @@ describe('buildCatalog', () => {
     expect(place('00F0/0001').exampleOf).toBeNull();
   });
 
-  it('joins the uses of the notes and the sources', () => {
-    expect(place('00F0/0001').uses).toEqual(['EXAMPLE_CLASS', 'types/user-info']);
+  it('takes uses from the notes only, and keeps the class names of the sources in their records', () => {
+    expect(place('00F0/0001').uses).toEqual(['types/user-info']);
+    const layers = loadLayers('tools/test/fixtures/mini');
+    layers.sources.aol['00F0/0001'] = { ...layers.sources.aol['00F0/0006'], uses: ['EXAMPLE__TAGS', 'USER_INFO_CLASS'] };
+    const p = buildCatalog(layers).places['00F0/0001'];
+    expect(p.uses).toEqual(['types/user-info']);
+    expect(p.records.aol?.uses).toEqual(['EXAMPLE__TAGS', 'USER_INFO_CLASS']);
   });
 
   it('copies summary, selector and cites from the notes', () => {

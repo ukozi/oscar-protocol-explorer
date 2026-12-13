@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0017": {
-      "label": "Authorization/registration service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0017/0001": {
-      "label": "Server error (registration refused)",
       "direction": "both",
       "fields": [
         {
@@ -67,7 +65,6 @@
       "retrieved": "2021-11-27"
     },
     "0017/0002": {
-      "label": "Client login request (md5 login sequence)",
       "direction": "client",
       "fields": [
         {
@@ -250,7 +247,6 @@
       "retrieved": "2021-10-23"
     },
     "0017/0003": {
-      "label": "Server login reply / error reply",
       "direction": "server",
       "fields": [
         {
@@ -358,7 +354,6 @@
       "retrieved": "2021-10-23"
     },
     "0017/0004": {
-      "label": "Request new uin",
       "direction": "client",
       "fields": [
         {
@@ -456,7 +451,6 @@
       "retrieved": "2021-11-27"
     },
     "0017/0005": {
-      "label": "New uin response",
       "direction": "server",
       "fields": [
         {
@@ -545,7 +539,6 @@
       "retrieved": "2021-11-27"
     },
     "0017/0006": {
-      "label": "Request md5 authkey",
       "direction": "client",
       "fields": [
         {
@@ -588,7 +581,6 @@
       "retrieved": "2021-10-23"
     },
     "0017/0007": {
-      "label": "Server md5 authkey response",
       "direction": "server",
       "fields": [
         {
@@ -606,14 +598,12 @@
       "retrieved": "2021-10-23"
     },
     "0017/000A": {
-      "label": "Server SecureID request",
       "direction": "server",
       "url": "http://iserverd.khstu.ru/oscar/snac_17_0a.html",
       "archiveUrl": "https://web.archive.org/web/20211023215036/http://iserverd.khstu.ru/oscar/snac_17_0a.html",
       "retrieved": "2021-10-23"
     },
     "0017/000B": {
-      "label": "Client SecureID reply",
       "direction": "client",
       "fields": [
         {

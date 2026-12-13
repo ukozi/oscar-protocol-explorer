@@ -15,7 +15,7 @@
         {
           "name": "Label",
           "type": "string",
-          "tag": "0001"
+          "tag": "len_prefix=uint16"
         }
       ],
       "example": {

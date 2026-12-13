@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "000A": {
-      "label": "User lookup service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "000A/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,7 +35,6 @@
       "retrieved": "2021-10-23"
     },
     "000A/0002": {
-      "label": "Search user by email",
       "direction": "client",
       "fields": [
         {
@@ -50,7 +47,6 @@
       "retrieved": "2021-10-23"
     },
     "000A/0003": {
-      "label": "Search response",
       "direction": "server",
       "fields": [
         {

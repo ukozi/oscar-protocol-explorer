@@ -3,7 +3,7 @@ import { readTables } from '../html';
 import type { Direction, SourceField, SourceRecord } from '../types';
 import type { ImportContext, Importer, ImportResult } from './run';
 
-export interface IserverdEntry { id: string; label: string; direction?: Direction; page?: string }
+export interface IserverdEntry { id: string; direction?: Direction; page?: string }
 
 const SIZES: Record<string, number> = { byte: 1, word: 2, dword: 4, qword: 8 };
 const DIRECTIONS: Record<string, Direction> = { client: 'client', server: 'server', 'client/server': 'both' };
@@ -18,14 +18,14 @@ export function parseIserverdFamilies(html: string): IserverdEntry[] {
     const head = /^Family 0x([0-9a-f]{4})\b/i.exec(t.rows[0]?.[0] ?? '');
     if (head) {
       family = hex(head[1]);
-      out.push({ id: family, label: t.rows[0][1] ?? '' });
+      out.push({ id: family });
       continue;
     }
     if (!family) continue;
     for (const row of t.rows) {
       const n = /^0x([0-9a-f]{1,4})$/i.exec(row[0] ?? '');
       if (row.length !== 3 || !n) continue;
-      const entry: IserverdEntry = { id: `${family}/${hex(n[1])}`, label: row[2] };
+      const entry: IserverdEntry = { id: `${family}/${hex(n[1])}` };
       const direction = DIRECTIONS[row[1].toLowerCase()];
       if (direction) entry.direction = direction;
       const page = `snac_${family.slice(2).toLowerCase()}_${hex(n[1]).slice(2).toLowerCase()}.html`;
@@ -63,7 +63,7 @@ async function importIserverd(ctx: ImportContext): Promise<ImportResult> {
   const archived = archiveUrl(home, ctx.pages[home]);
 
   for (const e of entries) {
-    const record: SourceRecord = { label: e.label, ...(e.direction ? { direction: e.direction } : {}), ...cite(archived) };
+    const record: SourceRecord = { ...(e.direction ? { direction: e.direction } : {}), ...cite(archived) };
     places[e.id] = record;
     if (e.id.length === 4) continue;
     if (!e.page) {
@@ -85,7 +85,7 @@ async function importIserverd(ctx: ImportContext): Promise<ImportResult> {
     }
     try {
       const page = parseIserverdSnac(html, archiveUrl(url, ctx.pages[url]));
-      places[e.id] = { ...page, label: e.label, ...(e.direction ? { direction: e.direction } : {}) };
+      places[e.id] = { ...page, ...(e.direction ? { direction: e.direction } : {}) };
     } catch (err) {
       report.push(`${url}: ${(err as Error).message}`);
     }

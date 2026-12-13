@@ -11,11 +11,11 @@ const base = 'http://iserverd.khstu.ru/oscar/';
 const archive = (ts: string, page: string) => `https://web.archive.org/web/${ts}/${base}${page}`;
 
 describe('parseIserverdFamilies', () => {
-  it('reads a family and its rows with label, direction and page', () => {
+  it('reads a family and its rows with direction and page, and no title', () => {
     expect(parseIserverdFamilies(families)).toEqual([
-      { id: '00F0', label: 'Example things' },
-      { id: '00F0/0001', label: 'Thing error', direction: 'both', page: 'snac_f0_01.html' },
-      { id: '00F0/0002', label: 'Thing is ready', direction: 'server' },
+      { id: '00F0' },
+      { id: '00F0/0001', direction: 'both', page: 'snac_f0_01.html' },
+      { id: '00F0/0002', direction: 'server' },
     ]);
   });
 
@@ -79,10 +79,11 @@ describe('npm run import -- iserverd', () => {
     const file = JSON.parse(readFileSync(join(dir, 'catalog/sources/iserverd/00F0.json'), 'utf8'));
     expect(file.source).toBe('iserverd');
     expect(Object.keys(file.places)).toEqual(['00F0', '00F0/0001', '00F0/0002']);
-    expect(file.places['00F0']).toMatchObject({ label: 'Example things', archiveUrl: archive('20211028020827', 'families.html') });
-    expect(file.places['00F0/0001']).toMatchObject({ label: 'Thing error', direction: 'both', archiveUrl: archive('20211023215045', 'snac_f0_01.html') });
+    expect(file.places['00F0']).toMatchObject({ archiveUrl: archive('20211028020827', 'families.html') });
+    expect(file.places['00F0/0001']).toMatchObject({ direction: 'both', archiveUrl: archive('20211023215045', 'snac_f0_01.html') });
     expect(file.places['00F0/0001'].fields).toHaveLength(3);
-    expect(file.places['00F0/0002']).toMatchObject({ label: 'Thing is ready', direction: 'server', archiveUrl: archive('20211028020827', 'families.html') });
+    expect(file.places['00F0/0002']).toMatchObject({ direction: 'server', archiveUrl: archive('20211028020827', 'families.html') });
+    for (const r of Object.values(file.places)) expect(r).not.toHaveProperty('label');
     expect(first.report).toEqual(['00F0/0002: no page']);
     expect((await runImport('iserverd', { root: dir, fetch: server() })).diff).toBe('');
   });

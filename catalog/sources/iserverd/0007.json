@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "0007": {
-      "label": "Administrative service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "0007/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,7 +35,6 @@
       "retrieved": "2021-10-23"
     },
     "0007/0002": {
-      "label": "Request account info",
       "direction": "client",
       "fields": [
         {
@@ -76,7 +73,6 @@
       "retrieved": "2021-10-23"
     },
     "0007/0003": {
-      "label": "Requested account info",
       "direction": "server",
       "fields": [
         {
@@ -167,7 +163,6 @@
       "retrieved": "2021-10-23"
     },
     "0007/0004": {
-      "label": "Change account info (screenname, password) request",
       "direction": "client",
       "fields": [
         {
@@ -247,7 +242,6 @@
       "retrieved": "2021-11-27"
     },
     "0007/0005": {
-      "label": "Change account info ack",
       "direction": "server",
       "fields": [
         {
@@ -338,14 +332,12 @@
       "retrieved": "2021-11-27"
     },
     "0007/0006": {
-      "label": "Account confirm request",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_07_06.html",
       "archiveUrl": "https://web.archive.org/web/20211023215050/http://iserverd.khstu.ru/oscar/snac_07_06.html",
       "retrieved": "2021-10-23"
     },
     "0007/0007": {
-      "label": "Account confirm ack",
       "direction": "server",
       "fields": [
         {
@@ -373,14 +365,12 @@
       "retrieved": "2021-10-23"
     },
     "0007/0008": {
-      "label": "Account delete request",
       "direction": "client",
       "url": "http://iserverd.khstu.ru/oscar/snac_07_08.html",
       "archiveUrl": "https://web.archive.org/web/20211023215032/http://iserverd.khstu.ru/oscar/snac_07_08.html",
       "retrieved": "2021-10-23"
     },
     "0007/0009": {
-      "label": "Account delete ack",
       "direction": "server",
       "fields": [
         {

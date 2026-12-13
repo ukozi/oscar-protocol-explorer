@@ -2,13 +2,11 @@
   "source": "iserverd",
   "places": {
     "000E": {
-      "label": "Chat service",
       "url": "http://iserverd.khstu.ru/oscar/families.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/http://iserverd.khstu.ru/oscar/families.html",
       "retrieved": "2021-10-28"
     },
     "000E/0001": {
-      "label": "Client / server error",
       "direction": "both",
       "fields": [
         {
@@ -37,7 +35,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0002": {
-      "label": "Room information update",
       "direction": "server",
       "fields": [
         {
@@ -75,7 +72,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0003": {
-      "label": "Users joined notification",
       "direction": "server",
       "fields": [
         {
@@ -210,7 +206,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0004": {
-      "label": "Users left notification",
       "direction": "server",
       "fields": [
         {
@@ -345,7 +340,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0005": {
-      "label": "Channel message from client",
       "direction": "client",
       "fields": [
         {
@@ -438,7 +432,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0006": {
-      "label": "Channel message to client",
       "direction": "server",
       "fields": [
         {
@@ -593,7 +586,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0007": {
-      "label": "Evil request",
       "direction": "client",
       "fields": [
         {
@@ -621,7 +613,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0008": {
-      "label": "Evil reply",
       "direction": "server",
       "fields": [
         {
@@ -640,7 +631,6 @@
       "retrieved": "2021-10-23"
     },
     "000E/0009": {
-      "label": "Chat error or data",
       "direction": "both",
       "fields": [
         {

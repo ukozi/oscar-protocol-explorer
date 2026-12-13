@@ -63,7 +63,7 @@ function distinct<T>(values: Record<string, T>, key: (v: T) => string): boolean 
   return new Set(Object.values(values).map(key)).size > 1;
 }
 
-function differencesOf(layers: Layers, id: string, groupNames: string[]): Difference[] {
+function differencesOf(layers: Layers, id: string, groupNames: string[], tlvChildren: string[]): Difference[] {
   const out: Difference[] = [];
   const isGroup = id === groupNames.at(-1);
   const strip = (s: string) => {
@@ -88,7 +88,8 @@ function differencesOf(layers: Layers, id: string, groupNames: string[]): Differ
   }
   if (distinct(dirs, (v) => v)) out.push({ aspect: 'direction', values: dirs });
 
-  const parties = [...SOURCES, ...Object.keys(layers.implementations)];
+  // IServerd gives a byte layout, not a field list.
+  const parties = [...SOURCES.filter((s) => s !== 'iserverd'), ...Object.keys(layers.implementations)];
   const lists: Record<string, ReadingField[]> = {};
   for (const p of parties) {
     const f = fieldsOf(layers, p, id);
@@ -116,8 +117,8 @@ function differencesOf(layers: Layers, id: string, groupNames: string[]): Differ
     if (t) tags[s] = [...new Set(t)].sort().join(',');
   }
   for (const [impl, recs] of Object.entries(layers.implementations)) {
-    const t = recs[id]?.fields?.filter((f) => f.tag).map((f) => f.tag!);
-    if (t?.length) tags[impl] = [...new Set(t)].sort().join(',');
+    const t = tlvChildren.filter((c) => recs[c]).map(lastSegment);
+    if (t.length) tags[impl] = t.sort().join(',');
   }
   if (distinct(tags, (v) => v)) out.push({ aspect: 'tlv-tags', values: tags });
   return out;
@@ -172,8 +173,8 @@ export function buildCatalog(layers: Layers): Catalog {
 
     const reading = readingOf(layers, id);
     const server = serverRecord(layers, id);
-    const name = notes.name ?? records.aol?.name ?? records.nina?.name ?? server?.constant ?? records.iserverd?.label ?? id;
-    const uses = [...new Set([...(notes.uses ?? []), ...SOURCES.flatMap((s) => records[s]?.uses ?? [])])].sort();
+    const name = notes.name ?? records.aol?.name ?? records.nina?.name ?? server?.constant ?? id;
+    const uses = [...new Set(notes.uses ?? [])].sort();
 
     let exampleOf: string | null = null;
     if (id !== 'oscar') {
@@ -191,7 +192,7 @@ export function buildCatalog(layers: Layers): Catalog {
       number: HEX.test(lastSegment(id)) ? lastSegment(id) : null,
       name, summary: notes.summary ?? null, direction: directionOf(layers, id, reading),
       records, implementations,
-      differences: differencesOf(layers, id, groupNames(id)),
+      differences: differencesOf(layers, id, groupNames(id), (childrenOf.get(id) ?? []).filter((c) => parsed.get(c)!.kind === 'tlv')),
       reading, uses, selector: notes.selector ?? null, cites: notes.cites ?? [],
       example: server?.example ?? null, exampleOf, counts: null,
     };
