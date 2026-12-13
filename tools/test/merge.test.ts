@@ -162,10 +162,13 @@ describe('buildCatalog', () => {
     expect(place('00F0/0001').exampleOf).toBeNull();
   });
 
-  it('copies summary, uses, selector and cites from the notes', () => {
+  it('joins the uses of the notes and the sources', () => {
+    expect(place('00F0/0001').uses).toEqual(['EXAMPLE_CLASS', 'types/user-info']);
+  });
+
+  it('copies summary, selector and cites from the notes', () => {
     const p = place('00F0/0001');
     expect(p.summary).toBe('A synthetic SNAC.');
-    expect(p.uses).toEqual(['types/user-info']);
     expect(p.cites).toEqual([{ source: 'nina', note: 'Names the TLV.' }]);
     expect(place('00F0/0001/0001/ch-0002').selector).toEqual({ field: 'channel', value: '0002' });
     expect(place('00F0/0002').summary).toBeNull();

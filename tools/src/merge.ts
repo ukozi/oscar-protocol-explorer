@@ -173,7 +173,7 @@ export function buildCatalog(layers: Layers): Catalog {
     const reading = readingOf(layers, id);
     const server = serverRecord(layers, id);
     const name = notes.name ?? records.aol?.name ?? records.nina?.name ?? server?.constant ?? records.iserverd?.label ?? id;
-    const uses = notes.uses ?? [...new Set(SOURCES.flatMap((s) => records[s]?.uses ?? []))].sort();
+    const uses = [...new Set([...(notes.uses ?? []), ...SOURCES.flatMap((s) => records[s]?.uses ?? [])])].sort();
 
     let exampleOf: string | null = null;
     if (id !== 'oscar') {

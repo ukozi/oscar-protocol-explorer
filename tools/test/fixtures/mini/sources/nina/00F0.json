@@ -26,7 +26,7 @@
         "0001"
       ],
       "uses": [
-        "types/user-info"
+        "EXAMPLE_CLASS"
       ],
       "url": "https://example.test/nina/thing",
       "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/thing",
