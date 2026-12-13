@@ -1,0 +1,8 @@
+{
+  "implementation": "hand-server",
+  "places": {
+    "00F0/0002": {
+      "state": "defined"
+    }
+  }
+}

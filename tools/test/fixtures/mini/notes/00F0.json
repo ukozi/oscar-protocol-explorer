@@ -3,16 +3,87 @@
     "00F0/0001": {
       "name": "Example thing",
       "summary": "A synthetic SNAC.",
-      "reading": { "from": "example-server", "reason": "It has a struct." },
-      "uses": ["types/user-info"],
-      "cites": [{ "source": "nina", "note": "Names the TLV." }],
-      "example": { "title": "A thing", "struct": "SNAC_0x00F0_0x0001_ExampleThing", "values": { "Count": 1 } },
-      "reviews": { "example-server": { "mark": "complete" } },
-      "order": ["0001"]
+      "reading": {
+        "from": "open-oscar-server",
+        "reason": "It has a struct."
+      },
+      "uses": [
+        "types/user-info"
+      ],
+      "cites": [
+        {
+          "source": "nina",
+          "note": "Names the TLV."
+        }
+      ],
+      "example": {
+        "title": "A thing",
+        "struct": "SNAC_0x00F0_0x0001_ExampleThing",
+        "values": {
+          "Count": 1
+        }
+      },
+      "reviews": {
+        "open-oscar-server": {
+          "mark": "complete"
+        }
+      },
+      "order": [
+        "0001"
+      ]
     },
-    "00F0/0002": { "name": "Other thing" },
-    "00F0/0001/0001/ch-0002": { "kind": "variant", "name": "Channel 2", "selector": { "field": "channel", "value": "0002" } }
+    "00F0/0002": {
+      "name": "Other thing",
+      "order": [
+        "0002",
+        "0001"
+      ]
+    },
+    "00F0/0001/0001/ch-0002": {
+      "kind": "variant",
+      "name": "Channel 2",
+      "selector": {
+        "field": "channel",
+        "value": "0002"
+      }
+    },
+    "00F0/0002/0001": {
+      "name": "Two one"
+    },
+    "00F0/0002/0002": {
+      "name": "Two two"
+    },
+    "00F0/0003/0001": {
+      "name": "Three one"
+    },
+    "00F0/0003/0002": {
+      "name": "Three two"
+    },
+    "00F0/0003/ch-0001": {
+      "kind": "variant",
+      "name": "Channel 1",
+      "selector": {
+        "field": "channel",
+        "value": "0001"
+      }
+    },
+    "00F0/0004": {
+      "reading": {
+        "from": "nina",
+        "reason": "It lists sizes."
+      }
+    },
+    "00F0/0005": {}
   },
-  "constants": { "example-server": [{ "prefix": "ExampleTLV", "under": ["00F0/0001"] }] },
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "ExampleTLV",
+        "under": [
+          "00F0/0001"
+        ]
+      }
+    ]
+  },
   "removed": []
 }

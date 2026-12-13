@@ -4,9 +4,55 @@
     "00F0/0001": {
       "label": "Example thing",
       "direction": "both",
-      "fields": [{ "name": "word", "type": "word", "size": 2 }],
+      "fields": [
+        {
+          "name": "word",
+          "type": "word",
+          "size": 2
+        }
+      ],
       "url": "https://example.test/iserverd/snac_f0_01.html",
       "archiveUrl": "https://web.archive.org/web/20211028020827/https://example.test/iserverd/snac_f0_01.html",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0003": {
+      "label": "Label only",
+      "fields": [
+        {
+          "name": "x",
+          "type": "byte",
+          "size": 1
+        }
+      ],
+      "url": "https://example.test/iserverd/three",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/iserverd/three",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0007": {
+      "label": "Seven",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "id",
+          "type": "word",
+          "size": 2
+        }
+      ],
+      "url": "https://example.test/iserverd/seven",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/iserverd/seven",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0008": {
+      "label": "Eight",
+      "tlvs": [
+        "0001",
+        "0002"
+      ],
+      "url": "https://example.test/iserverd/eight",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/iserverd/eight",
       "retrieved": "2026-12-13"
     }
   }

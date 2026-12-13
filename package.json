@@ -6,7 +6,8 @@
   "license": "MIT",
   "scripts": {
     "test": "vitest run",
-    "check": "tsx tools/src/check.ts"
+    "check": "tsx tools/src/check.ts",
+    "build": "tsx tools/src/build.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

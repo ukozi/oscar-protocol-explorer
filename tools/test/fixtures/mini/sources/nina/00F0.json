@@ -12,11 +12,22 @@
       "name": "EXAMPLE__THING",
       "direction": "server",
       "fields": [
-        { "name": "count", "type": "uint16 (word)", "size": 2 },
-        { "name": "label", "type": "string08" }
+        {
+          "name": "count",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "label",
+          "type": "string08"
+        }
       ],
-      "tlvs": ["0001"],
-      "uses": ["types/user-info"],
+      "tlvs": [
+        "0001"
+      ],
+      "uses": [
+        "types/user-info"
+      ],
       "url": "https://example.test/nina/thing",
       "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/thing",
       "retrieved": "2026-12-13"
@@ -25,6 +36,56 @@
       "name": "EXAMPLE_TLV_NAME",
       "url": "https://example.test/nina/fg",
       "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/fg",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0004": {
+      "name": "FOUR",
+      "fields": [
+        {
+          "name": "a",
+          "type": "uint16 (word)",
+          "size": 2
+        },
+        {
+          "name": "b",
+          "type": "uint8"
+        }
+      ],
+      "url": "https://example.test/nina/four",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/four",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0006": {
+      "name": "NINA NAME",
+      "direction": "server",
+      "url": "https://example.test/nina/six",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/six",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0007": {
+      "name": "SEVEN",
+      "fields": [
+        {
+          "name": "id",
+          "type": "word",
+          "size": 2
+        },
+        {
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "url": "https://example.test/nina/seven",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/seven",
+      "retrieved": "2026-12-13"
+    },
+    "00F0/0008": {
+      "name": "EIGHT",
+      "tlvs": [
+        "0001"
+      ],
+      "url": "https://example.test/nina/eight",
+      "archiveUrl": "https://web.archive.org/web/20240101000000/https://example.test/nina/eight",
       "retrieved": "2026-12-13"
     }
   }

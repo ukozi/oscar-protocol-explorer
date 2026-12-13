@@ -41,3 +41,21 @@ export interface Manifest {
   sources: Record<SourceId, { title: string; author?: string; year: number; home: string; pages: Record<string, string> }>;
   implementations: Record<string, { name: string; url: string; version: string; generated: boolean }>;
 }
+
+export interface ReadingField { name: string; type: string; size: number | null }
+export interface Difference {
+  aspect: 'name' | 'direction' | 'field-count' | 'field-order' | 'field-size' | 'tlv-tags';
+  values: Record<string, string>;
+}
+export interface Place {
+  id: string; kind: PlaceKind; parent: string | null; children: string[];
+  number: string | null; name: string; summary: string | null; direction: Direction | null;
+  records: Partial<Record<SourceId, SourceRecord>>;
+  implementations: Record<string, MergedImpl>;
+  differences: Difference[];
+  reading: { from: string; fields: ReadingField[] } | null;
+  uses: string[]; selector: { field: string; value: string } | null; cites: { source: SourceId; note: string }[];
+  example: Example | null; exampleOf: string | null;
+  counts: { snacs: number; handled: number; sent: number; defined: number } | null;
+}
+export interface Catalog { version: 1; manifest: Manifest; places: Record<string, Place> }

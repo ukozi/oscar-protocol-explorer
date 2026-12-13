@@ -1,10 +1,39 @@
 {
   "sources": {
-    "aol": { "title": "Example document", "year": 2008, "home": "https://example.test/aol/", "pages": { "https://example.test/aol/": "20090101000000" } },
-    "iserverd": { "title": "Example pages", "author": "Example Author", "year": 2005, "home": "https://example.test/iserverd/", "pages": {} },
-    "nina": { "title": "Example wiki", "year": 2024, "home": "https://example.test/nina/", "pages": {} }
+    "aol": {
+      "title": "Example document",
+      "year": 2008,
+      "home": "https://example.test/aol/",
+      "pages": {
+        "https://example.test/aol/": "20090101000000"
+      }
+    },
+    "iserverd": {
+      "title": "Example pages",
+      "author": "Example Author",
+      "year": 2005,
+      "home": "https://example.test/iserverd/",
+      "pages": {}
+    },
+    "nina": {
+      "title": "Example wiki",
+      "year": 2024,
+      "home": "https://example.test/nina/",
+      "pages": {}
+    }
   },
   "implementations": {
-    "example-server": { "name": "Example Server", "url": "https://example.test/server", "version": "v1.0.0", "generated": false }
+    "open-oscar-server": {
+      "name": "Open Server",
+      "url": "https://example.test/server",
+      "version": "v1.0.0",
+      "generated": true
+    },
+    "hand-server": {
+      "name": "Hand Server",
+      "url": "https://example.test/hand",
+      "version": "v1.0.0",
+      "generated": false
+    }
   }
 }

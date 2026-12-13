@@ -1,0 +1,374 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "manifest",
+    "places"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "manifest": {
+      "$ref": "manifest.schema.json"
+    },
+    "places": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/place"
+      }
+    }
+  },
+  "$defs": {
+    "mark": {
+      "enum": [
+        "complete",
+        "partial",
+        "stub",
+        "read",
+        "passed through",
+        "ignored",
+        "not reviewed"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "client",
+        "server",
+        "both"
+      ]
+    },
+    "place": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "parent",
+        "children",
+        "number",
+        "name",
+        "summary",
+        "direction",
+        "records",
+        "implementations",
+        "differences",
+        "reading",
+        "uses",
+        "selector",
+        "cites",
+        "example",
+        "exampleOf",
+        "counts"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "protocol",
+            "foodgroup",
+            "snac",
+            "tlv",
+            "type",
+            "variant",
+            "frame"
+          ]
+        },
+        "parent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "number": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9A-F]{4}$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "direction": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/direction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "records": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "aol": {
+              "$ref": "source.schema.json#/$defs/record"
+            },
+            "iserverd": {
+              "$ref": "source.schema.json#/$defs/record"
+            },
+            "nina": {
+              "$ref": "source.schema.json#/$defs/record"
+            }
+          }
+        },
+        "implementations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "state",
+              "review"
+            ],
+            "properties": {
+              "state": {
+                "enum": [
+                  "handled",
+                  "sent",
+                  "defined",
+                  "named",
+                  "absent"
+                ]
+              },
+              "constant": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/constant"
+              },
+              "value": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/value"
+              },
+              "struct": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/struct"
+              },
+              "handler": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/handler"
+              },
+              "fields": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/fields"
+              },
+              "example": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/example"
+              },
+              "proof": {
+                "$ref": "implementation.schema.json#/$defs/record/properties/proof"
+              },
+              "review": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "mark"
+                ],
+                "properties": {
+                  "mark": {
+                    "$ref": "#/$defs/mark"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "differences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "aspect",
+              "values"
+            ],
+            "properties": {
+              "aspect": {
+                "enum": [
+                  "name",
+                  "direction",
+                  "field-count",
+                  "field-order",
+                  "field-size",
+                  "tlv-tags"
+                ]
+              },
+              "values": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "reading": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "from",
+                "fields"
+              ],
+              "properties": {
+                "from": {
+                  "type": "string"
+                },
+                "fields": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "name",
+                      "type",
+                      "size"
+                    ],
+                    "properties": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "size": {
+                        "type": [
+                          "integer",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "uses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "selector": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "field",
+                "value"
+              ],
+              "properties": {
+                "field": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+        "cites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source",
+              "note"
+            ],
+            "properties": {
+              "source": {
+                "enum": [
+                  "aol",
+                  "iserverd",
+                  "nina"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "example": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "implementation.schema.json#/$defs/record/properties/example"
+            }
+          ]
+        },
+        "exampleOf": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "counts": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "snacs",
+                "handled",
+                "sent",
+                "defined"
+              ],
+              "properties": {
+                "snacs": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "handled": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "sent": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "defined": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
