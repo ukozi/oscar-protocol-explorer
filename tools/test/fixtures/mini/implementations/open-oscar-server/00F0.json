@@ -23,6 +23,22 @@
         "note": null,
         "builtFrom": "open-oscar-server",
         "bytes": [
+          "2a",
+          "02",
+          "00",
+          "01",
+          "00",
+          "0d",
+          "00",
+          "f0",
+          "00",
+          "01",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
           "00",
           "01",
           "61"
@@ -30,16 +46,32 @@
         "segments": [
           {
             "offset": 0,
-            "length": 2,
+            "length": 6,
             "layer": 1,
+            "label": "FLAP header",
+            "value": "2a 02 00 01 00 0d",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 10,
+            "layer": 2,
+            "label": "SNAC header",
+            "value": "00f0 0001",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 2,
+            "layer": 3,
             "label": "count",
             "value": "1",
             "place": null
           },
           {
-            "offset": 2,
+            "offset": 18,
             "length": 1,
-            "layer": 1,
+            "layer": 3,
             "label": "label",
             "value": "a",
             "place": "00F0/0001/0001"
