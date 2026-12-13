@@ -8,6 +8,8 @@
     },
     "050C/0002": {
       "state": "defined",
+      "constant": "KerberosLoginRequest",
+      "value": "0002",
       "struct": "SNAC_0x050C_0x0002_KerberosLoginRequest",
       "fields": [
         {

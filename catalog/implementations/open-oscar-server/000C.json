@@ -5,6 +5,21 @@
       "state": "named",
       "constant": "Translate",
       "value": "000C"
+    },
+    "000C/0001": {
+      "state": "defined",
+      "constant": "TranslateErr",
+      "value": "0001"
+    },
+    "000C/0002": {
+      "state": "defined",
+      "constant": "TranslateRequest",
+      "value": "0002"
+    },
+    "000C/0003": {
+      "state": "defined",
+      "constant": "TranslateReply",
+      "value": "0003"
     }
   }
 }

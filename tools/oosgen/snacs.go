@@ -56,6 +56,43 @@ func (s *Source) subGroups() (ids map[string]string, fgOf map[string]string) {
 	return ids, fgOf
 }
 
+// addBlockConstants adds the SNAC constants of the food groups that SubGroupName does not list.
+// A SNAC constant starts with the food group name and is in a const block with other constants of that group.
+func (s *Source) addBlockConstants(ids, fgOf map[string]string) {
+	listed := map[string]bool{}
+	for _, e := range s.mapLiteral("subGroupName").Elts {
+		listed[e.(*ast.KeyValueExpr).Key.(*ast.Ident).Name] = true
+	}
+	fgs := s.foodGroups()
+	for _, block := range s.constBlocks() {
+		for _, fg := range fgs {
+			if listed[fg] {
+				continue
+			}
+			var own []string
+			for _, c := range block {
+				if len(c) > len(fg) && strings.HasPrefix(c, fg) && !strings.Contains(c, "TLV") && !isErrorCode(c, fg) {
+					own = append(own, c)
+				}
+			}
+			if len(own) < 2 {
+				continue
+			}
+			for _, c := range own {
+				id := snacID(s.value(fg), s.value(c))
+				if _, ok := ids[id]; !ok {
+					ids[id], fgOf[c] = c, fg
+				}
+			}
+		}
+	}
+}
+
+// isErrorCode is true for <fg>Err<Name>, an error code. <fg>Err is the error SNAC.
+func isErrorCode(c, fg string) bool {
+	return strings.HasPrefix(c, fg+"Err") && len(c) > len(fg+"Err")
+}
+
 type route struct{ fg, sub, handler string }
 
 // handlerRoutes reads the cases of switch inFrame.SubGroup in Handler.Handle.
@@ -255,6 +292,7 @@ func snacRecords(s *Source) map[string]ImplRecord {
 	}
 
 	constants, fgOf := s.subGroups()
+	s.addBlockConstants(constants, fgOf)
 	name := func(id, c string) {
 		if _, ok := constants[id]; !ok {
 			constants[id] = c

@@ -5,6 +5,16 @@
       "state": "named",
       "constant": "Popup",
       "value": "0008"
+    },
+    "0008/0001": {
+      "state": "defined",
+      "constant": "PopupErr",
+      "value": "0001"
+    },
+    "0008/0002": {
+      "state": "defined",
+      "constant": "PopupDisplay",
+      "value": "0002"
     }
   }
 }

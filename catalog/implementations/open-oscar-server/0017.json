@@ -6,6 +6,11 @@
       "constant": "BUCP",
       "value": "0017"
     },
+    "0017/0001": {
+      "state": "defined",
+      "constant": "BUCPErr",
+      "value": "0001"
+    },
     "0017/0002": {
       "state": "handled",
       "constant": "BUCPLoginRequest",
@@ -30,6 +35,11 @@
           "type": "TLVRestBlock"
         }
       ]
+    },
+    "0017/0004": {
+      "state": "defined",
+      "constant": "BUCPRegisterRequest",
+      "value": "0004"
     },
     "0017/0006": {
       "state": "handled",
@@ -56,6 +66,21 @@
           "tag": "len_prefix=uint16"
         }
       ]
+    },
+    "0017/0008": {
+      "state": "defined",
+      "constant": "BUCPAsasnRequest",
+      "value": "0008"
+    },
+    "0017/000A": {
+      "state": "defined",
+      "constant": "BUCPSecuridRequest",
+      "value": "000A"
+    },
+    "0017/000C": {
+      "state": "defined",
+      "constant": "BUCPRegistrationImageRequest",
+      "value": "000C"
     }
   }
 }

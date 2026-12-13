@@ -2,6 +2,7 @@ package main
 
 import (
 	"reflect"
+	"strings"
 	"testing"
 )
 
@@ -81,6 +82,34 @@ func TestSnacRecordsSharedNumber(t *testing.T) {
 	} {
 		if got := recs[id].Struct; got != want {
 			t.Errorf("%s: struct %q, want %q", id, got, want)
+		}
+	}
+}
+
+// A food group that SubGroupName does not list gets its SNAC constants from its const block.
+func TestSnacRecordsBlockConstants(t *testing.T) {
+	recs := snacRecords(mustLoad(t))
+	for id, want := range map[string]ImplRecord{
+		"0005/0001": {State: "defined", Constant: "AdvertErr", Value: "0001"},
+		"0005/0002": {State: "defined", Constant: "AdvertAdsQuery", Value: "0002"},
+		"0005/0003": {State: "defined", Constant: "AdvertAdsReply", Value: "0003"},
+		"0008/0002": {State: "defined", Constant: "PopupDisplay", Value: "0002"},
+	} {
+		if got := recs[id]; !reflect.DeepEqual(got, want) {
+			t.Errorf("%s: got %+v, want %+v", id, got, want)
+		}
+	}
+	if c := recs["050C/0002"].Constant; c != "KerberosLoginRequest" {
+		t.Errorf("050C/0002: constant %q", c)
+	}
+	for _, id := range []string{"000A/0014", "050C/0401"} {
+		if r, ok := recs[id]; ok {
+			t.Errorf("%s: error code %q is not a SNAC", id, r.Constant)
+		}
+	}
+	for id, r := range recs {
+		if strings.Contains(r.Constant, "TLV") {
+			t.Errorf("%s: constant %q is a TLV tag", id, r.Constant)
 		}
 	}
 }
