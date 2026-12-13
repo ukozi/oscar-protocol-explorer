@@ -11,6 +11,31 @@
       "constant": "PermitDenyErr",
       "value": "0001"
     },
+    "0009/0001/0004": {
+      "state": "named",
+      "constant": "ErrorTLVFailURL",
+      "value": "0004"
+    },
+    "0009/0001/0008": {
+      "state": "named",
+      "constant": "ErrorTLVErrorSubcode",
+      "value": "0008"
+    },
+    "0009/0001/001B": {
+      "state": "named",
+      "constant": "ErrorTLVErrorText",
+      "value": "001B"
+    },
+    "0009/0001/0029": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoCLSID",
+      "value": "0029"
+    },
+    "0009/0001/002A": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoData",
+      "value": "002A"
+    },
     "0009/0002": {
       "state": "handled",
       "constant": "PermitDenyRightsQuery",
@@ -27,7 +52,161 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "The server gives three limits for the permit and deny lists",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "09",
+          "00",
+          "1c",
+          "00",
+          "09",
+          "00",
+          "03",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "07",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "64",
+          "00",
+          "02",
+          "00",
+          "02",
+          "00",
+          "64",
+          "00",
+          "03",
+          "00",
+          "02",
+          "00",
+          "64"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0009",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x001C",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0009",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000007",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 18,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x09_0x03_PermitDenyRightsReply",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 6,
+            "layer": 3,
+            "label": "MAX_PERMITS",
+            "value": "0x0064",
+            "place": "0009/0003/0001"
+          },
+          {
+            "offset": 22,
+            "length": 6,
+            "layer": 3,
+            "label": "MAX_DENIES",
+            "value": "0x0064",
+            "place": "0009/0003/0002"
+          },
+          {
+            "offset": 28,
+            "length": 6,
+            "layer": 3,
+            "label": "MAX_TEMP_PERMITS",
+            "value": "0x0064",
+            "place": "0009/0003/0003"
+          }
+        ]
+      }
+    },
+    "0009/0003/0001": {
+      "state": "named",
+      "constant": "PermitDenyTLVMaxPermits",
+      "value": "0001"
+    },
+    "0009/0003/0002": {
+      "state": "named",
+      "constant": "PermitDenyTLVMaxDenies",
+      "value": "0002"
+    },
+    "0009/0003/0003": {
+      "state": "named",
+      "constant": "PermitDenyTLVMaxTempPermits",
+      "value": "0003"
     },
     "0009/0004": {
       "state": "handled",

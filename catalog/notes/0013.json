@@ -1,11 +1,133 @@
 {
-  "places": {},
+  "places": {
+    "0013/0002": {
+      "example": {
+        "title": "A feedbag rights query with no TLVs",
+        "values": {
+          "flap": {
+            "sequence": 5
+          },
+          "snac": {
+            "requestId": 3
+          }
+        }
+      }
+    },
+    "0013/0003": {
+      "example": {
+        "title": "The server gives some of its feedbag limits",
+        "values": {
+          "flap": {
+            "sequence": 5
+          },
+          "snac": {
+            "requestId": 3
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0003",
+              "name": "MAX_ITEM_ATTRS",
+              "uint16": 200
+            },
+            {
+              "tag": "0004",
+              "name": "MAX_ITEMS_BY_CLASS",
+              "hex": "003d003d00640064"
+            },
+            {
+              "tag": "0005",
+              "name": "MAX_CLIENT_ITEMS",
+              "uint16": 200
+            },
+            {
+              "tag": "0006",
+              "name": "MAX_ITEM_NAME_LEN",
+              "uint16": 200
+            },
+            {
+              "tag": "000C",
+              "name": "MAX_BUDDIES_PER_GROUP",
+              "uint16": 200
+            }
+          ]
+        }
+      }
+    },
+    "0013/0006": {
+      "uses": [
+        "types/feedbag-item"
+      ],
+      "example": {
+        "title": "A feedbag with one group and one buddy",
+        "values": {
+          "flap": {
+            "sequence": 6
+          },
+          "snac": {
+            "requestId": 4
+          },
+          "Version": 0,
+          "Items": [
+            {
+              "Name": "Friends",
+              "GroupID": 1,
+              "ItemID": 0,
+              "ClassID": 1,
+              "TLVLBlock": [
+                {
+                  "tag": "00C8",
+                  "name": "ORDER",
+                  "hex": "0001"
+                }
+              ]
+            },
+            {
+              "Name": "chattyKathy",
+              "GroupID": 1,
+              "ItemID": 1,
+              "ClassID": 0
+            }
+          ],
+          "LastUpdate": 1797000000
+        }
+      }
+    },
+    "0013/0008": {
+      "uses": [
+        "types/feedbag-item"
+      ]
+    },
+    "0013/0009": {
+      "uses": [
+        "types/feedbag-item"
+      ]
+    },
+    "0013/000A": {
+      "uses": [
+        "types/feedbag-item"
+      ]
+    }
+  },
   "constants": {
     "open-oscar-server": [
       {
         "prefix": "FeedbagAttributes",
         "under": [
           "types/feedbag-item"
+        ]
+      },
+      {
+        "prefix": "FeedbagRights",
+        "under": [
+          "0013/0003"
+        ]
+      },
+      {
+        "prefix": "FeedbagTLV",
+        "under": [
+          "0013/0019",
+          "0013/001B",
+          "0013/001C"
         ]
       }
     ]

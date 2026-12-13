@@ -1,0 +1,14 @@
+{
+  "places": {
+    "000E/0003": {
+      "uses": [
+        "types/user-info"
+      ]
+    },
+    "000E/0004": {
+      "uses": [
+        "types/user-info"
+      ]
+    }
+  }
+}

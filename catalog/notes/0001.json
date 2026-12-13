@@ -1,11 +1,258 @@
 {
-  "places": {},
+  "places": {
+    "0001/0002": {
+      "example": {
+        "title": "The client is ready, with the versions of six food groups",
+        "values": {
+          "flap": {
+            "sequence": 14
+          },
+          "snac": {
+            "requestId": 12
+          },
+          "GroupVersions": [
+            {
+              "FoodGroup": "0x0001",
+              "Version": 4,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            },
+            {
+              "FoodGroup": "0x0002",
+              "Version": 1,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            },
+            {
+              "FoodGroup": "0x0003",
+              "Version": 1,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            },
+            {
+              "FoodGroup": "0x0004",
+              "Version": 1,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            },
+            {
+              "FoodGroup": "0x0009",
+              "Version": 1,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            },
+            {
+              "FoodGroup": "0x0013",
+              "Version": 4,
+              "ToolID": "0x0110",
+              "ToolVersion": "0x0739"
+            }
+          ]
+        }
+      }
+    },
+    "0001/0003": {
+      "example": {
+        "title": "The BOS server lists six of its food groups",
+        "values": {
+          "flap": {
+            "sequence": 1
+          },
+          "snac": {
+            "requestId": "0x80000000"
+          },
+          "FoodGroups": [
+            "0x0001",
+            "0x0002",
+            "0x0003",
+            "0x0004",
+            "0x0009",
+            "0x0013"
+          ]
+        }
+      }
+    },
+    "0001/0007": {
+      "example": {
+        "title": "One rate class with two SNACs in it",
+        "values": {
+          "flap": {
+            "sequence": 3
+          },
+          "snac": {
+            "requestId": 2
+          },
+          "RateClasses": [
+            {
+              "ID": 1,
+              "WindowSize": 80,
+              "ClearLevel": 2500,
+              "AlertLevel": 2000,
+              "LimitLevel": 1500,
+              "DisconnectLevel": 800,
+              "CurrentLevel": 6000,
+              "MaxLevel": 6000
+            }
+          ],
+          "RateGroups": [
+            {
+              "ID": 1,
+              "Pairs": [
+                {
+                  "FoodGroup": "0x0001",
+                  "SubGroup": "0x0006"
+                },
+                {
+                  "FoodGroup": "0x0004",
+                  "SubGroup": "0x0006"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "0001/0008": {
+      "example": {
+        "title": "The client asks to hear about changes to five rate classes",
+        "values": {
+          "flap": {
+            "sequence": 4
+          },
+          "snac": {
+            "requestId": 3
+          },
+          "ClassIDs": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      }
+    },
+    "0001/000F": {
+      "uses": [
+        "types/user-info"
+      ],
+      "example": {
+        "title": "The server tells chattyKathy what others see of her",
+        "values": {
+          "flap": {
+            "sequence": 5
+          },
+          "snac": {
+            "requestId": 4
+          },
+          "UserInfo": [
+            {
+              "ScreenName": "chattyKathy",
+              "WarningLevel": 0,
+              "TLVBlock": [
+                {
+                  "tag": "0001",
+                  "name": "USER_FLAGS",
+                  "uint16": "0x0010"
+                },
+                {
+                  "tag": "0006",
+                  "name": "STATUS",
+                  "uint32": "0x00000000"
+                },
+                {
+                  "tag": "0003",
+                  "name": "SIGNON_TOD",
+                  "uint32": 1797000000
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "0001/0010": {
+      "uses": [
+        "types/user-info"
+      ]
+    },
+    "0001/0017": {
+      "example": {
+        "title": "The client names the versions it speaks",
+        "values": {
+          "flap": {
+            "sequence": 2
+          },
+          "snac": {
+            "requestId": 1
+          },
+          "Versions": [
+            "0x0001",
+            4,
+            "0x0002",
+            1,
+            "0x0003",
+            1,
+            "0x0004",
+            1,
+            "0x0009",
+            1,
+            "0x0013",
+            4
+          ]
+        }
+      }
+    },
+    "0001/0018": {
+      "example": {
+        "title": "The server answers with the same versions",
+        "values": {
+          "flap": {
+            "sequence": 2
+          },
+          "snac": {
+            "requestId": 1
+          },
+          "Versions": [
+            "0x0001",
+            4,
+            "0x0002",
+            1,
+            "0x0003",
+            1,
+            "0x0004",
+            1,
+            "0x0009",
+            1,
+            "0x0013",
+            4
+          ]
+        }
+      }
+    }
+  },
   "constants": {
     "open-oscar-server": [
       {
         "prefix": "OServiceUserInfo",
         "under": [
           "types/user-info"
+        ]
+      },
+      {
+        "prefix": "OServiceTLVTags",
+        "under": [
+          "0001/0004",
+          "0001/0005",
+          "0001/0013"
+        ]
+      },
+      {
+        "prefix": "OserviceTLVTags",
+        "under": [
+          "0001/0004",
+          "0001/0005",
+          "0001/0013"
         ]
       }
     ]

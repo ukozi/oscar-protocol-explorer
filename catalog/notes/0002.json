@@ -1,0 +1,91 @@
+{
+  "places": {
+    "0002/0003": {
+      "example": {
+        "title": "The server gives five limits for profiles and capabilities",
+        "values": {
+          "flap": {
+            "sequence": 7
+          },
+          "snac": {
+            "requestId": 5
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "MAX_SIG_LEN",
+              "uint16": 1000
+            },
+            {
+              "tag": "0002",
+              "name": "MAX_CAPABILITIES_LEN",
+              "uint16": 1000
+            },
+            {
+              "tag": "0003",
+              "name": "MAX_FIND_BY_EMAIL_LIST",
+              "uint16": 1000
+            },
+            {
+              "tag": "0004",
+              "name": "MAX_CERTS_LEN",
+              "uint16": 1000
+            },
+            {
+              "tag": "0005",
+              "name": "MAX_SHORT_CAPABILITIES",
+              "uint16": 1000
+            }
+          ]
+        }
+      }
+    },
+    "0002/0004": {
+      "example": {
+        "title": "chattyKathy sets a short profile",
+        "values": {
+          "flap": {
+            "sequence": 9
+          },
+          "snac": {
+            "requestId": 7
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "SIG_MIME",
+              "text": "text/plain"
+            },
+            {
+              "tag": "0002",
+              "name": "SIG_DATA",
+              "text": "I like kites."
+            }
+          ]
+        }
+      }
+    },
+    "0002/0006": {
+      "uses": [
+        "types/user-info"
+      ]
+    }
+  },
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "LocateTLVTagsInfo",
+        "under": [
+          "0002/0004",
+          "0002/0006"
+        ]
+      },
+      {
+        "prefix": "LocateTLVTagsRights",
+        "under": [
+          "0002/0003"
+        ]
+      }
+    ]
+  }
+}

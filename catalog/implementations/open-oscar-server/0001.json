@@ -11,6 +11,31 @@
       "constant": "OServiceErr",
       "value": "0001"
     },
+    "0001/0001/0004": {
+      "state": "named",
+      "constant": "ErrorTLVFailURL",
+      "value": "0004"
+    },
+    "0001/0001/0008": {
+      "state": "named",
+      "constant": "ErrorTLVErrorSubcode",
+      "value": "0008"
+    },
+    "0001/0001/001B": {
+      "state": "named",
+      "constant": "ErrorTLVErrorText",
+      "value": "001B"
+    },
+    "0001/0001/0029": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoCLSID",
+      "value": "0029"
+    },
+    "0001/0001/002A": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoData",
+      "value": "002A"
+    },
     "0001/0002": {
       "state": "handled",
       "constant": "OServiceClientOnline",
@@ -22,7 +47,400 @@
           "name": "GroupVersions",
           "type": "[]struct{FoodGroup uint16; Version uint16; ToolID uint16; ToolVersion uint16}"
         }
-      ]
+      ],
+      "example": {
+        "title": "The client is ready, with the versions of six food groups",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "0e",
+          "00",
+          "3a",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "0c",
+          "00",
+          "01",
+          "00",
+          "04",
+          "01",
+          "10",
+          "07",
+          "39",
+          "00",
+          "02",
+          "00",
+          "01",
+          "01",
+          "10",
+          "07",
+          "39",
+          "00",
+          "03",
+          "00",
+          "01",
+          "01",
+          "10",
+          "07",
+          "39",
+          "00",
+          "04",
+          "00",
+          "01",
+          "01",
+          "10",
+          "07",
+          "39",
+          "00",
+          "09",
+          "00",
+          "01",
+          "01",
+          "10",
+          "07",
+          "39",
+          "00",
+          "13",
+          "00",
+          "04",
+          "01",
+          "10",
+          "07",
+          "39"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x000E",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x003A",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x0000000C",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 48,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x02_OServiceClientOnline",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 48,
+            "layer": 3,
+            "label": "GroupVersions",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[0]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 18,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 20,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 22,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          },
+          {
+            "offset": 24,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[1]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 24,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 26,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 28,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 30,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          },
+          {
+            "offset": 32,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[2]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 32,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 34,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 36,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 38,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          },
+          {
+            "offset": 40,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[3]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 40,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 42,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 44,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 46,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[4]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0009",
+            "place": null
+          },
+          {
+            "offset": 50,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 52,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 54,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          },
+          {
+            "offset": 56,
+            "length": 8,
+            "layer": 4,
+            "label": "GroupVersions[5]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 56,
+            "length": 2,
+            "layer": 5,
+            "label": "FoodGroup",
+            "value": "0x0013",
+            "place": null
+          },
+          {
+            "offset": 58,
+            "length": 2,
+            "layer": 5,
+            "label": "Version",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 60,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolID",
+            "value": "0x0110",
+            "place": null
+          },
+          {
+            "offset": 62,
+            "length": 2,
+            "layer": 5,
+            "label": "ToolVersion",
+            "value": "0x0739",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0003": {
       "state": "sent",
@@ -34,7 +452,124 @@
           "name": "FoodGroups",
           "type": "[]uint16"
         }
-      ]
+      ],
+      "example": {
+        "title": "The BOS server lists six of its food groups",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "01",
+          "00",
+          "16",
+          "00",
+          "01",
+          "00",
+          "03",
+          "00",
+          "00",
+          "80",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "03",
+          "00",
+          "04",
+          "00",
+          "09",
+          "00",
+          "13"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0016",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x80000000",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 12,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x03_OServiceHostOnline",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 12,
+            "layer": 3,
+            "label": "FoodGroups",
+            "value": "",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0004": {
       "state": "handled",
@@ -53,6 +588,46 @@
         }
       ]
     },
+    "0001/0004/0002": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLinkedAccounts",
+      "value": "0002"
+    },
+    "0001/0004/0005": {
+      "state": "named",
+      "constant": "OServiceTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0001/0004/0006": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLoginCookie",
+      "value": "0006"
+    },
+    "0001/0004/000B": {
+      "state": "named",
+      "constant": "OServiceTLVTagsMOTDMessage",
+      "value": "000B"
+    },
+    "0001/0004/000D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsGroupID",
+      "value": "000D"
+    },
+    "0001/0004/008C": {
+      "state": "named",
+      "constant": "OserviceTLVTagsSSLUseSSL",
+      "value": "008C"
+    },
+    "0001/0004/008D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLCertName",
+      "value": "008D"
+    },
+    "0001/0004/008E": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLState",
+      "value": "008E"
+    },
     "0001/0005": {
       "state": "sent",
       "constant": "OServiceServiceResponse",
@@ -64,6 +639,46 @@
           "type": "TLVRestBlock"
         }
       ]
+    },
+    "0001/0005/0002": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLinkedAccounts",
+      "value": "0002"
+    },
+    "0001/0005/0005": {
+      "state": "named",
+      "constant": "OServiceTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0001/0005/0006": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLoginCookie",
+      "value": "0006"
+    },
+    "0001/0005/000B": {
+      "state": "named",
+      "constant": "OServiceTLVTagsMOTDMessage",
+      "value": "000B"
+    },
+    "0001/0005/000D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsGroupID",
+      "value": "000D"
+    },
+    "0001/0005/008C": {
+      "state": "named",
+      "constant": "OserviceTLVTagsSSLUseSSL",
+      "value": "008C"
+    },
+    "0001/0005/008D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLCertName",
+      "value": "008D"
+    },
+    "0001/0005/008E": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLState",
+      "value": "008E"
     },
     "0001/0006": {
       "state": "handled",
@@ -86,7 +701,324 @@
           "name": "RateGroups",
           "type": "[]struct{ID uint16; Pairs []struct{FoodGroup uint16; SubGroup uint16}}"
         }
-      ]
+      ],
+      "example": {
+        "title": "One rate class with two SNACs in it",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "03",
+          "00",
+          "36",
+          "00",
+          "01",
+          "00",
+          "07",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "01",
+          "00",
+          "00",
+          "00",
+          "50",
+          "00",
+          "00",
+          "09",
+          "c4",
+          "00",
+          "00",
+          "07",
+          "d0",
+          "00",
+          "00",
+          "05",
+          "dc",
+          "00",
+          "00",
+          "03",
+          "20",
+          "00",
+          "00",
+          "17",
+          "70",
+          "00",
+          "00",
+          "17",
+          "70",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "06",
+          "00",
+          "04",
+          "00",
+          "06"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0036",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0007",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000002",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 44,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x07_OServiceRateParamsReply",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 32,
+            "layer": 3,
+            "label": "RateClasses",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 2,
+            "layer": 4,
+            "label": "Count",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 18,
+            "length": 30,
+            "layer": 4,
+            "label": "RateClasses[0]",
+            "value": "RateParamsSNAC",
+            "place": null
+          },
+          {
+            "offset": 18,
+            "length": 2,
+            "layer": 5,
+            "label": "ID",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 20,
+            "length": 4,
+            "layer": 5,
+            "label": "WindowSize",
+            "value": "0x00000050",
+            "place": null
+          },
+          {
+            "offset": 24,
+            "length": 4,
+            "layer": 5,
+            "label": "ClearLevel",
+            "value": "0x000009C4",
+            "place": null
+          },
+          {
+            "offset": 28,
+            "length": 4,
+            "layer": 5,
+            "label": "AlertLevel",
+            "value": "0x000007D0",
+            "place": null
+          },
+          {
+            "offset": 32,
+            "length": 4,
+            "layer": 5,
+            "label": "LimitLevel",
+            "value": "0x000005DC",
+            "place": null
+          },
+          {
+            "offset": 36,
+            "length": 4,
+            "layer": 5,
+            "label": "DisconnectLevel",
+            "value": "0x00000320",
+            "place": null
+          },
+          {
+            "offset": 40,
+            "length": 4,
+            "layer": 5,
+            "label": "CurrentLevel",
+            "value": "0x00001770",
+            "place": null
+          },
+          {
+            "offset": 44,
+            "length": 4,
+            "layer": 5,
+            "label": "MaxLevel",
+            "value": "0x00001770",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 12,
+            "layer": 3,
+            "label": "RateGroups",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 12,
+            "layer": 4,
+            "label": "RateGroups[0]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 48,
+            "length": 2,
+            "layer": 5,
+            "label": "ID",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 50,
+            "length": 10,
+            "layer": 5,
+            "label": "Pairs",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 50,
+            "length": 2,
+            "layer": 6,
+            "label": "Count",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 52,
+            "length": 4,
+            "layer": 6,
+            "label": "Pairs[0]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 52,
+            "length": 2,
+            "layer": 7,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 54,
+            "length": 2,
+            "layer": 7,
+            "label": "SubGroup",
+            "value": "0x0006",
+            "place": null
+          },
+          {
+            "offset": 56,
+            "length": 4,
+            "layer": 6,
+            "label": "Pairs[1]",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 56,
+            "length": 2,
+            "layer": 7,
+            "label": "FoodGroup",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 58,
+            "length": 2,
+            "layer": 7,
+            "label": "SubGroup",
+            "value": "0x0006",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0008": {
       "state": "handled",
@@ -99,7 +1031,122 @@
           "name": "ClassIDs",
           "type": "[]uint16"
         }
-      ]
+      ],
+      "example": {
+        "title": "The client asks to hear about changes to five rate classes",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "04",
+          "00",
+          "14",
+          "00",
+          "01",
+          "00",
+          "08",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "03",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "03",
+          "00",
+          "04",
+          "00",
+          "05"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0004",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0014",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0008",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000003",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 10,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x08_OServiceRateParamsSubAdd",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 10,
+            "layer": 3,
+            "label": "ClassIDs",
+            "value": "",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0009": {
       "state": "defined",
@@ -153,7 +1200,206 @@
           "name": "UserInfo",
           "type": "[]TLVUserInfo"
         }
-      ]
+      ],
+      "example": {
+        "title": "The server tells chattyKathy what others see of her",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "05",
+          "00",
+          "30",
+          "00",
+          "01",
+          "00",
+          "0f",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "04",
+          "0b",
+          "63",
+          "68",
+          "61",
+          "74",
+          "74",
+          "79",
+          "4b",
+          "61",
+          "74",
+          "68",
+          "79",
+          "00",
+          "00",
+          "00",
+          "03",
+          "00",
+          "01",
+          "00",
+          "02",
+          "00",
+          "10",
+          "00",
+          "06",
+          "00",
+          "04",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "03",
+          "00",
+          "04",
+          "6b",
+          "1c",
+          "0b",
+          "40"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0005",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0030",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x000F",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000004",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 38,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x0F_OServiceUserInfoUpdate",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 38,
+            "layer": 3,
+            "label": "UserInfo",
+            "value": "",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 38,
+            "layer": 4,
+            "label": "UserInfo[0]",
+            "value": "TLVUserInfo",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 12,
+            "layer": 5,
+            "label": "ScreenName",
+            "value": "chattyKathy",
+            "place": null
+          },
+          {
+            "offset": 28,
+            "length": 2,
+            "layer": 5,
+            "label": "WarningLevel",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 30,
+            "length": 2,
+            "layer": 5,
+            "label": "Count",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 32,
+            "length": 6,
+            "layer": 5,
+            "label": "USER_FLAGS",
+            "value": "0x0010",
+            "place": null
+          },
+          {
+            "offset": 38,
+            "length": 8,
+            "layer": 5,
+            "label": "STATUS",
+            "value": "0x00000000",
+            "place": null
+          },
+          {
+            "offset": 46,
+            "length": 8,
+            "layer": 5,
+            "label": "SIGNON_TOD",
+            "value": "0x6B1C0B40",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0010": {
       "state": "sent",
@@ -206,6 +1452,46 @@
         }
       ]
     },
+    "0001/0013/0002": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLinkedAccounts",
+      "value": "0002"
+    },
+    "0001/0013/0005": {
+      "state": "named",
+      "constant": "OServiceTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0001/0013/0006": {
+      "state": "named",
+      "constant": "OServiceTLVTagsLoginCookie",
+      "value": "0006"
+    },
+    "0001/0013/000B": {
+      "state": "named",
+      "constant": "OServiceTLVTagsMOTDMessage",
+      "value": "000B"
+    },
+    "0001/0013/000D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsGroupID",
+      "value": "000D"
+    },
+    "0001/0013/008C": {
+      "state": "named",
+      "constant": "OserviceTLVTagsSSLUseSSL",
+      "value": "008C"
+    },
+    "0001/0013/008D": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLCertName",
+      "value": "008D"
+    },
+    "0001/0013/008E": {
+      "state": "named",
+      "constant": "OServiceTLVTagsSSLState",
+      "value": "008E"
+    },
     "0001/0014": {
       "state": "handled",
       "constant": "OServiceSetPrivacyFlags",
@@ -241,7 +1527,136 @@
           "name": "Versions",
           "type": "[]uint16"
         }
-      ]
+      ],
+      "example": {
+        "title": "The client names the versions it speaks",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "02",
+          "00",
+          "22",
+          "00",
+          "01",
+          "00",
+          "17",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "01",
+          "00",
+          "04",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "03",
+          "00",
+          "01",
+          "00",
+          "04",
+          "00",
+          "01",
+          "00",
+          "09",
+          "00",
+          "01",
+          "00",
+          "13",
+          "00",
+          "04"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0022",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0017",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000001",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 24,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x17_OServiceClientVersions",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 24,
+            "layer": 3,
+            "label": "Versions",
+            "value": "",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0018": {
       "state": "sent",
@@ -253,7 +1668,136 @@
           "name": "Versions",
           "type": "[]uint16"
         }
-      ]
+      ],
+      "example": {
+        "title": "The server answers with the same versions",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "02",
+          "00",
+          "22",
+          "00",
+          "01",
+          "00",
+          "18",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "01",
+          "00",
+          "04",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "03",
+          "00",
+          "01",
+          "00",
+          "04",
+          "00",
+          "01",
+          "00",
+          "09",
+          "00",
+          "01",
+          "00",
+          "13",
+          "00",
+          "04"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0022",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0018",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000001",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 24,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x01_0x18_OServiceHostVersions",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 24,
+            "layer": 3,
+            "label": "Versions",
+            "value": "",
+            "place": null
+          }
+        ]
+      }
     },
     "0001/0019": {
       "state": "defined",

@@ -1,0 +1,120 @@
+{
+  "places": {
+    "0017/0002": {
+      "example": {
+        "title": "chattyKathy signs on with a password hash",
+        "values": {
+          "flap": {
+            "sequence": 3
+          },
+          "snac": {
+            "requestId": 2
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "SCREEN_NAME",
+              "text": "chattyKathy"
+            },
+            {
+              "tag": "0003",
+              "name": "CLIENT_IDENTITY",
+              "text": "ExampleClient"
+            },
+            {
+              "tag": "0025",
+              "name": "PASSWORD_HASH",
+              "hex": "3e1f8a0c9b27d4e6a5f0c1b8d9e27a43"
+            },
+            {
+              "tag": "004A",
+              "name": "MULTI_CONN_FLAGS",
+              "hex": "01"
+            }
+          ]
+        }
+      }
+    },
+    "0017/0003": {
+      "example": {
+        "title": "The server accepts the sign-on and names the BOS server",
+        "values": {
+          "flap": {
+            "sequence": 3
+          },
+          "snac": {
+            "requestId": 2
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "SCREEN_NAME",
+              "text": "chattyKathy"
+            },
+            {
+              "tag": "0005",
+              "name": "RECONNECT_HERE",
+              "text": "bos.example.com:5190"
+            },
+            {
+              "tag": "0006",
+              "name": "AUTHORIZATION_COOKIE",
+              "hex": "5c3a9e1f0b7d4482"
+            },
+            {
+              "tag": "008E",
+              "name": "SSL_STATE",
+              "hex": "00"
+            }
+          ]
+        }
+      }
+    },
+    "0017/0006": {
+      "example": {
+        "title": "chattyKathy asks for a key to sign on",
+        "values": {
+          "flap": {
+            "sequence": 2
+          },
+          "snac": {
+            "requestId": 1
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "SCREEN_NAME",
+              "text": "chattyKathy"
+            }
+          ]
+        }
+      }
+    },
+    "0017/0007": {
+      "example": {
+        "title": "The server sends the key for the password hash",
+        "values": {
+          "flap": {
+            "sequence": 2
+          },
+          "snac": {
+            "requestId": 1
+          },
+          "AuthKey": "8297143566"
+        }
+      }
+    }
+  },
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "LoginTLVTags",
+        "under": [
+          "0017/0002",
+          "0017/0003",
+          "0017/0006"
+        ]
+      }
+    ]
+  }
+}

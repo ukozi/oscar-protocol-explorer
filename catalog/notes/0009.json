@@ -1,0 +1,44 @@
+{
+  "places": {
+    "0009/0003": {
+      "example": {
+        "title": "The server gives three limits for the permit and deny lists",
+        "values": {
+          "flap": {
+            "sequence": 9
+          },
+          "snac": {
+            "requestId": 7
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "MAX_PERMITS",
+              "uint16": 100
+            },
+            {
+              "tag": "0002",
+              "name": "MAX_DENIES",
+              "uint16": 100
+            },
+            {
+              "tag": "0003",
+              "name": "MAX_TEMP_PERMITS",
+              "uint16": 100
+            }
+          ]
+        }
+      }
+    }
+  },
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "PermitDenyTLV",
+        "under": [
+          "0009/0003"
+        ]
+      }
+    ]
+  }
+}

@@ -10,7 +10,23 @@
       "kind": "frame"
     },
     "frames/flap-signon": {
-      "kind": "frame"
+      "kind": "frame",
+      "example": {
+        "title": "A sign-on frame that brings a login cookie to the BOS server",
+        "values": {
+          "flap": {
+            "sequence": 1
+          },
+          "FLAPVersion": 1,
+          "TLVRestBlock": [
+            {
+              "tag": "0006",
+              "name": "LOGIN_COOKIE",
+              "hex": "5c3a9e1f0b7d4482"
+            }
+          ]
+        }
+      }
     }
   }
 }

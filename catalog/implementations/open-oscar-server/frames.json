@@ -30,7 +30,94 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "A sign-on frame that brings a login cookie to the BOS server",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "01",
+          "00",
+          "01",
+          "00",
+          "10",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "06",
+          "00",
+          "08",
+          "5c",
+          "3a",
+          "9e",
+          "1f",
+          "0b",
+          "7d",
+          "44",
+          "82"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x01",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0001",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0010",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 16,
+            "layer": 2,
+            "label": "Payload",
+            "value": "FLAPSignonFrame",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 4,
+            "layer": 3,
+            "label": "FLAPVersion",
+            "value": "0x00000001",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 12,
+            "layer": 3,
+            "label": "LOGIN_COOKIE",
+            "value": "5c 3a 9e 1f 0b 7d 44 82",
+            "place": null
+          }
+        ]
+      }
     }
   }
 }

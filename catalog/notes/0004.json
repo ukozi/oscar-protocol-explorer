@@ -1,5 +1,43 @@
 {
   "places": {
+    "0004/0002": {
+      "example": {
+        "title": "The client sets its IM parameters for all channels",
+        "values": {
+          "flap": {
+            "sequence": 11
+          },
+          "snac": {
+            "requestId": 9
+          },
+          "Channel": 0,
+          "ICBMFlags": "0x0000000B",
+          "MaxIncomingICBMLen": 8000,
+          "MaxSourceEvil": 999,
+          "MaxDestinationEvil": 999,
+          "MinInterICBMInterval": 0
+        }
+      }
+    },
+    "0004/0005": {
+      "example": {
+        "title": "The server gives its IM parameters",
+        "values": {
+          "flap": {
+            "sequence": 10
+          },
+          "snac": {
+            "requestId": 8
+          },
+          "MaxSlots": 100,
+          "ICBMFlags": "0x00000003",
+          "MaxIncomingICBMLen": 512,
+          "MaxSourceEvil": 999,
+          "MaxDestinationEvil": 999,
+          "MinInterICBMInterval": 0
+        }
+      }
+    },
     "0004/0006": {
       "example": {
         "title": "An IM that says hi to chattyKathy",
@@ -39,6 +77,150 @@
               "name": "REQUEST_HOST_ACK"
             }
           ]
+        }
+      }
+    },
+    "0004/0007": {
+      "uses": [
+        "types/user-info"
+      ],
+      "example": {
+        "title": "breezyBob says hi to chattyKathy",
+        "values": {
+          "flap": {
+            "sequence": 31
+          },
+          "snac": {
+            "requestId": "0x80000000"
+          },
+          "Cookie": "0x1d6be0477a3c9f52",
+          "ChannelID": 1,
+          "TLVUserInfo": {
+            "ScreenName": "breezyBob",
+            "WarningLevel": 0,
+            "TLVBlock": [
+              {
+                "tag": "0001",
+                "name": "USER_FLAGS",
+                "uint16": "0x0010"
+              }
+            ]
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0002",
+              "name": "IM_DATA",
+              "tlvs": [
+                {
+                  "tag": "0501",
+                  "hex": "01"
+                },
+                {
+                  "tag": "0101",
+                  "struct": "ICBMCh1Message",
+                  "values": {
+                    "Charset": 0,
+                    "Language": 0,
+                    "Text": "hi"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "0004/0008": {
+      "example": {
+        "title": "chattyKathy warns breezyBob with her name shown",
+        "values": {
+          "flap": {
+            "sequence": 52
+          },
+          "snac": {
+            "requestId": 21
+          },
+          "SendAs": 0,
+          "ScreenName": "breezyBob"
+        }
+      }
+    },
+    "0004/0009": {
+      "example": {
+        "title": "The server applies a warning of 10 percent",
+        "values": {
+          "flap": {
+            "sequence": 40
+          },
+          "snac": {
+            "requestId": 21
+          },
+          "EvilDeltaApplied": 100,
+          "UpdatedEvilValue": 100
+        }
+      }
+    },
+    "0004/000B": {
+      "example": {
+        "title": "chattyKathy sends breezyBob a client error on channel 2",
+        "values": {
+          "flap": {
+            "sequence": 53
+          },
+          "snac": {
+            "requestId": 22
+          },
+          "Cookie": "0x7e21c4a90f3b5d68",
+          "ChannelID": 2,
+          "ScreenName": "breezyBob",
+          "Code": 3,
+          "ErrInfo": "hex:0001"
+        }
+      }
+    },
+    "0004/000C": {
+      "example": {
+        "title": "The server confirms the IM to chattyKathy",
+        "values": {
+          "flap": {
+            "sequence": 38
+          },
+          "snac": {
+            "requestId": 7
+          },
+          "Cookie": "0x4a3f910c5e77a218",
+          "ChannelID": 1,
+          "ScreenName": "chattyKathy"
+        }
+      }
+    },
+    "0004/0014": {
+      "example": {
+        "title": "chattyKathy is typing to breezyBob",
+        "values": {
+          "flap": {
+            "sequence": 54
+          },
+          "snac": {
+            "requestId": 23
+          },
+          "Cookie": "0x0000000000000000",
+          "ChannelID": 1,
+          "ScreenName": "breezyBob",
+          "Event": 2
+        }
+      }
+    },
+    "0004/0017": {
+      "example": {
+        "title": "No more offline IMs",
+        "values": {
+          "flap": {
+            "sequence": 12
+          },
+          "snac": {
+            "requestId": 10
+          }
         }
       }
     }

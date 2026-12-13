@@ -11,6 +11,31 @@
       "constant": "BUCPErr",
       "value": "0001"
     },
+    "0017/0001/0004": {
+      "state": "named",
+      "constant": "ErrorTLVFailURL",
+      "value": "0004"
+    },
+    "0017/0001/0008": {
+      "state": "named",
+      "constant": "ErrorTLVErrorSubcode",
+      "value": "0008"
+    },
+    "0017/0001/001B": {
+      "state": "named",
+      "constant": "ErrorTLVErrorText",
+      "value": "001B"
+    },
+    "0017/0001/0029": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoCLSID",
+      "value": "0029"
+    },
+    "0017/0001/002A": {
+      "state": "named",
+      "constant": "ErrorTLVErrorInfoData",
+      "value": "002A"
+    },
     "0017/0002": {
       "state": "handled",
       "constant": "BUCPLoginRequest",
@@ -22,7 +47,278 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "chattyKathy signs on with a password hash",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "03",
+          "00",
+          "43",
+          "00",
+          "17",
+          "00",
+          "02",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "0b",
+          "63",
+          "68",
+          "61",
+          "74",
+          "74",
+          "79",
+          "4b",
+          "61",
+          "74",
+          "68",
+          "79",
+          "00",
+          "03",
+          "00",
+          "0d",
+          "45",
+          "78",
+          "61",
+          "6d",
+          "70",
+          "6c",
+          "65",
+          "43",
+          "6c",
+          "69",
+          "65",
+          "6e",
+          "74",
+          "00",
+          "25",
+          "00",
+          "10",
+          "3e",
+          "1f",
+          "8a",
+          "0c",
+          "9b",
+          "27",
+          "d4",
+          "e6",
+          "a5",
+          "f0",
+          "c1",
+          "b8",
+          "d9",
+          "e2",
+          "7a",
+          "43",
+          "00",
+          "4a",
+          "00",
+          "01",
+          "01"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0043",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0017",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000002",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 57,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x17_0x02_BUCPLoginRequest",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 15,
+            "layer": 3,
+            "label": "SCREEN_NAME",
+            "value": "chattyKathy",
+            "place": "0017/0002/0001"
+          },
+          {
+            "offset": 31,
+            "length": 17,
+            "layer": 3,
+            "label": "CLIENT_IDENTITY",
+            "value": "ExampleClient",
+            "place": "0017/0002/0003"
+          },
+          {
+            "offset": 48,
+            "length": 20,
+            "layer": 3,
+            "label": "PASSWORD_HASH",
+            "value": "3e 1f 8a 0c 9b 27 d4 e6 a5 f0 c1 b8 d9 e2 7a 43",
+            "place": "0017/0002/0025"
+          },
+          {
+            "offset": 68,
+            "length": 5,
+            "layer": 3,
+            "label": "MULTI_CONN_FLAGS",
+            "value": "01",
+            "place": "0017/0002/004A"
+          }
+        ]
+      }
+    },
+    "0017/0002/0001": {
+      "state": "named",
+      "constant": "LoginTLVTagsScreenName",
+      "value": "0001"
+    },
+    "0017/0002/0002": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedPassword",
+      "value": "0002"
+    },
+    "0017/0002/0003": {
+      "state": "named",
+      "constant": "LoginTLVTagsClientIdentity",
+      "value": "0003"
+    },
+    "0017/0002/0005": {
+      "state": "named",
+      "constant": "LoginTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0017/0002/0006": {
+      "state": "named",
+      "constant": "LoginTLVTagsAuthorizationCookie",
+      "value": "0006"
+    },
+    "0017/0002/0008": {
+      "state": "named",
+      "constant": "LoginTLVTagsErrorSubcode",
+      "value": "0008"
+    },
+    "0017/0002/0025": {
+      "state": "named",
+      "constant": "LoginTLVTagsPasswordHash",
+      "value": "0025"
+    },
+    "0017/0002/004A": {
+      "state": "named",
+      "constant": "LoginTLVTagsMultiConnFlags",
+      "value": "004A"
+    },
+    "0017/0002/1335": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedKerberosPassword",
+      "value": "1335"
+    },
+    "0017/0002/1337": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedTOCPassword",
+      "value": "1337"
+    },
+    "0017/0002/1338": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextKerberosPassword",
+      "value": "1338"
+    },
+    "0017/0002/1339": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextPassword",
+      "value": "1339"
+    },
+    "0017/0002/133A": {
+      "state": "named",
+      "constant": "LoginTLVTagsTokenTTL",
+      "value": "133A"
+    },
+    "0017/0002/2038": {
+      "state": "named",
+      "constant": "LoginTLVTagsUseBigTime",
+      "value": "2038"
+    },
+    "0017/0002/8001": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxSendSize",
+      "value": "8001"
+    },
+    "0017/0002/8003": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxRecvSize",
+      "value": "8003"
+    },
+    "0017/0002/8004": {
+      "state": "named",
+      "constant": "LoginTLVTagsHostSuffix",
+      "value": "8004"
     },
     "0017/0003": {
       "state": "sent",
@@ -34,7 +330,277 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "The server accepts the sign-on and names the BOS server",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "03",
+          "00",
+          "42",
+          "00",
+          "17",
+          "00",
+          "03",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "02",
+          "00",
+          "01",
+          "00",
+          "0b",
+          "63",
+          "68",
+          "61",
+          "74",
+          "74",
+          "79",
+          "4b",
+          "61",
+          "74",
+          "68",
+          "79",
+          "00",
+          "05",
+          "00",
+          "14",
+          "62",
+          "6f",
+          "73",
+          "2e",
+          "65",
+          "78",
+          "61",
+          "6d",
+          "70",
+          "6c",
+          "65",
+          "2e",
+          "63",
+          "6f",
+          "6d",
+          "3a",
+          "35",
+          "31",
+          "39",
+          "30",
+          "00",
+          "06",
+          "00",
+          "08",
+          "5c",
+          "3a",
+          "9e",
+          "1f",
+          "0b",
+          "7d",
+          "44",
+          "82",
+          "00",
+          "8e",
+          "00",
+          "01",
+          "00"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0042",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0017",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0003",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000002",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 56,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x17_0x03_BUCPLoginResponse",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 15,
+            "layer": 3,
+            "label": "SCREEN_NAME",
+            "value": "chattyKathy",
+            "place": "0017/0003/0001"
+          },
+          {
+            "offset": 31,
+            "length": 24,
+            "layer": 3,
+            "label": "RECONNECT_HERE",
+            "value": "bos.example.com:5190",
+            "place": "0017/0003/0005"
+          },
+          {
+            "offset": 55,
+            "length": 12,
+            "layer": 3,
+            "label": "AUTHORIZATION_COOKIE",
+            "value": "5c 3a 9e 1f 0b 7d 44 82",
+            "place": "0017/0003/0006"
+          },
+          {
+            "offset": 67,
+            "length": 5,
+            "layer": 3,
+            "label": "SSL_STATE",
+            "value": "00",
+            "place": null
+          }
+        ]
+      }
+    },
+    "0017/0003/0001": {
+      "state": "named",
+      "constant": "LoginTLVTagsScreenName",
+      "value": "0001"
+    },
+    "0017/0003/0002": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedPassword",
+      "value": "0002"
+    },
+    "0017/0003/0003": {
+      "state": "named",
+      "constant": "LoginTLVTagsClientIdentity",
+      "value": "0003"
+    },
+    "0017/0003/0005": {
+      "state": "named",
+      "constant": "LoginTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0017/0003/0006": {
+      "state": "named",
+      "constant": "LoginTLVTagsAuthorizationCookie",
+      "value": "0006"
+    },
+    "0017/0003/0008": {
+      "state": "named",
+      "constant": "LoginTLVTagsErrorSubcode",
+      "value": "0008"
+    },
+    "0017/0003/0025": {
+      "state": "named",
+      "constant": "LoginTLVTagsPasswordHash",
+      "value": "0025"
+    },
+    "0017/0003/004A": {
+      "state": "named",
+      "constant": "LoginTLVTagsMultiConnFlags",
+      "value": "004A"
+    },
+    "0017/0003/1335": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedKerberosPassword",
+      "value": "1335"
+    },
+    "0017/0003/1337": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedTOCPassword",
+      "value": "1337"
+    },
+    "0017/0003/1338": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextKerberosPassword",
+      "value": "1338"
+    },
+    "0017/0003/1339": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextPassword",
+      "value": "1339"
+    },
+    "0017/0003/133A": {
+      "state": "named",
+      "constant": "LoginTLVTagsTokenTTL",
+      "value": "133A"
+    },
+    "0017/0003/2038": {
+      "state": "named",
+      "constant": "LoginTLVTagsUseBigTime",
+      "value": "2038"
+    },
+    "0017/0003/8001": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxSendSize",
+      "value": "8001"
+    },
+    "0017/0003/8003": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxRecvSize",
+      "value": "8003"
+    },
+    "0017/0003/8004": {
+      "state": "named",
+      "constant": "LoginTLVTagsHostSuffix",
+      "value": "8004"
     },
     "0017/0004": {
       "state": "defined",
@@ -52,7 +618,212 @@
           "name": "TLVRestBlock",
           "type": "TLVRestBlock"
         }
-      ]
+      ],
+      "example": {
+        "title": "chattyKathy asks for a key to sign on",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "02",
+          "00",
+          "19",
+          "00",
+          "17",
+          "00",
+          "06",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "01",
+          "00",
+          "0b",
+          "63",
+          "68",
+          "61",
+          "74",
+          "74",
+          "79",
+          "4b",
+          "61",
+          "74",
+          "68",
+          "79"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0019",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0017",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0006",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000001",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 15,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x17_0x06_BUCPChallengeRequest",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 15,
+            "layer": 3,
+            "label": "SCREEN_NAME",
+            "value": "chattyKathy",
+            "place": "0017/0006/0001"
+          }
+        ]
+      }
+    },
+    "0017/0006/0001": {
+      "state": "named",
+      "constant": "LoginTLVTagsScreenName",
+      "value": "0001"
+    },
+    "0017/0006/0002": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedPassword",
+      "value": "0002"
+    },
+    "0017/0006/0003": {
+      "state": "named",
+      "constant": "LoginTLVTagsClientIdentity",
+      "value": "0003"
+    },
+    "0017/0006/0005": {
+      "state": "named",
+      "constant": "LoginTLVTagsReconnectHere",
+      "value": "0005"
+    },
+    "0017/0006/0006": {
+      "state": "named",
+      "constant": "LoginTLVTagsAuthorizationCookie",
+      "value": "0006"
+    },
+    "0017/0006/0008": {
+      "state": "named",
+      "constant": "LoginTLVTagsErrorSubcode",
+      "value": "0008"
+    },
+    "0017/0006/0025": {
+      "state": "named",
+      "constant": "LoginTLVTagsPasswordHash",
+      "value": "0025"
+    },
+    "0017/0006/004A": {
+      "state": "named",
+      "constant": "LoginTLVTagsMultiConnFlags",
+      "value": "004A"
+    },
+    "0017/0006/1335": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedKerberosPassword",
+      "value": "1335"
+    },
+    "0017/0006/1337": {
+      "state": "named",
+      "constant": "LoginTLVTagsRoastedTOCPassword",
+      "value": "1337"
+    },
+    "0017/0006/1338": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextKerberosPassword",
+      "value": "1338"
+    },
+    "0017/0006/1339": {
+      "state": "named",
+      "constant": "LoginTLVTagsPlaintextPassword",
+      "value": "1339"
+    },
+    "0017/0006/133A": {
+      "state": "named",
+      "constant": "LoginTLVTagsTokenTTL",
+      "value": "133A"
+    },
+    "0017/0006/2038": {
+      "state": "named",
+      "constant": "LoginTLVTagsUseBigTime",
+      "value": "2038"
+    },
+    "0017/0006/8001": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxSendSize",
+      "value": "8001"
+    },
+    "0017/0006/8003": {
+      "state": "named",
+      "constant": "LoginTLVTagsMaxRecvSize",
+      "value": "8003"
+    },
+    "0017/0006/8004": {
+      "state": "named",
+      "constant": "LoginTLVTagsHostSuffix",
+      "value": "8004"
     },
     "0017/0007": {
       "state": "sent",
@@ -65,7 +836,124 @@
           "type": "string",
           "tag": "len_prefix=uint16"
         }
-      ]
+      ],
+      "example": {
+        "title": "The server sends the key for the password hash",
+        "note": null,
+        "builtFrom": "open-oscar-server",
+        "bytes": [
+          "2a",
+          "02",
+          "00",
+          "02",
+          "00",
+          "16",
+          "00",
+          "17",
+          "00",
+          "07",
+          "00",
+          "00",
+          "00",
+          "00",
+          "00",
+          "01",
+          "00",
+          "0a",
+          "38",
+          "32",
+          "39",
+          "37",
+          "31",
+          "34",
+          "33",
+          "35",
+          "36",
+          "36"
+        ],
+        "segments": [
+          {
+            "offset": 0,
+            "length": 1,
+            "layer": 1,
+            "label": "StartMarker",
+            "value": "0x2A",
+            "place": null
+          },
+          {
+            "offset": 1,
+            "length": 1,
+            "layer": 1,
+            "label": "FrameType",
+            "value": "0x02",
+            "place": null
+          },
+          {
+            "offset": 2,
+            "length": 2,
+            "layer": 1,
+            "label": "Sequence",
+            "value": "0x0002",
+            "place": null
+          },
+          {
+            "offset": 4,
+            "length": 2,
+            "layer": 1,
+            "label": "Length",
+            "value": "0x0016",
+            "place": null
+          },
+          {
+            "offset": 6,
+            "length": 2,
+            "layer": 2,
+            "label": "FoodGroup",
+            "value": "0x0017",
+            "place": null
+          },
+          {
+            "offset": 8,
+            "length": 2,
+            "layer": 2,
+            "label": "SubGroup",
+            "value": "0x0007",
+            "place": null
+          },
+          {
+            "offset": 10,
+            "length": 2,
+            "layer": 2,
+            "label": "Flags",
+            "value": "0x0000",
+            "place": null
+          },
+          {
+            "offset": 12,
+            "length": 4,
+            "layer": 2,
+            "label": "RequestID",
+            "value": "0x00000001",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 12,
+            "layer": 2,
+            "label": "Body",
+            "value": "SNAC_0x17_0x07_BUCPChallengeResponse",
+            "place": null
+          },
+          {
+            "offset": 16,
+            "length": 12,
+            "layer": 3,
+            "label": "AuthKey",
+            "value": "8297143566",
+            "place": null
+          }
+        ]
+      }
     },
     "0017/0008": {
       "state": "defined",

@@ -1,0 +1,72 @@
+{
+  "places": {
+    "0003/0002": {
+      "example": {
+        "title": "A buddy rights query with no TLVs",
+        "values": {
+          "flap": {
+            "sequence": 8
+          },
+          "snac": {
+            "requestId": 6
+          }
+        }
+      }
+    },
+    "0003/0003": {
+      "example": {
+        "title": "The server gives four limits for the buddy list",
+        "values": {
+          "flap": {
+            "sequence": 8
+          },
+          "snac": {
+            "requestId": 6
+          },
+          "TLVRestBlock": [
+            {
+              "tag": "0001",
+              "name": "MAX_BUDDIES",
+              "uint16": 100
+            },
+            {
+              "tag": "0002",
+              "name": "MAX_WATCHERS",
+              "uint16": 100
+            },
+            {
+              "tag": "0003",
+              "name": "MAX_ICQ_BROAD",
+              "uint16": 100
+            },
+            {
+              "tag": "0004",
+              "name": "MAX_TEMP_BUDDIES",
+              "uint16": 100
+            }
+          ]
+        }
+      }
+    },
+    "0003/000B": {
+      "uses": [
+        "types/user-info"
+      ]
+    },
+    "0003/000C": {
+      "uses": [
+        "types/user-info"
+      ]
+    }
+  },
+  "constants": {
+    "open-oscar-server": [
+      {
+        "prefix": "BuddyTLVTagsParm",
+        "under": [
+          "0003/0003"
+        ]
+      }
+    ]
+  }
+}
