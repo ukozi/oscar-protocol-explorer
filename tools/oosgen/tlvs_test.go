@@ -77,6 +77,23 @@ func TestVariantRecords(t *testing.T) {
 	}
 }
 
+func TestVariantStates(t *testing.T) {
+	recs := catalogRecords(t)
+
+	for id, want := range map[string][2]string{
+		"0015/0002/meta-07D0-04BA": {"handled", "ShortUserInfo"},
+		"0015/0002/meta-07D0-04D0": {"handled", "FullUserInfo"},
+		"0015/0002/meta-07D0-03EA": {"handled", "SetBasicInfo"},
+		"0015/0002/meta-07D0-0758": {"defined", ""},
+		"0015/0003/meta-07DA-00C8": {"sent", ""},
+		"0015/0003/meta-07DA-0064": {"sent", ""},
+	} {
+		if r := recs[id]; r.State != want[0] || r.Handler != want[1] {
+			t.Errorf("%s: state %q handler %q, want %q %q", id, r.State, r.Handler, want[0], want[1])
+		}
+	}
+}
+
 func TestFrameRecords(t *testing.T) {
 	recs := catalogRecords(t)
 
@@ -88,6 +105,11 @@ func TestFrameRecords(t *testing.T) {
 	} {
 		if c := recs[id].Constant; c != constant {
 			t.Errorf("%s: constant %q, want %q", id, c, constant)
+		}
+	}
+	for _, id := range []string{"frames/flap-signon", "frames/flap-data", "frames/flap-signoff", "frames/flap-keepalive"} {
+		if s := recs[id].State; s != "handled" {
+			t.Errorf("%s: state %q, want handled", id, s)
 		}
 	}
 	if s := recs["frames/flap-signon"].Struct; s != "FLAPSignonFrame" {

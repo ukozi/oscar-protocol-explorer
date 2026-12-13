@@ -25,10 +25,11 @@
       ]
     },
     "0015/0002/meta-07D0-03EA": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetBasicInfo",
       "value": "03EA",
       "struct": "ICQ_0x07D0_0x03EA_DBQueryMetaReqSetBasicInfo",
+      "handler": "SetBasicInfo",
       "fields": [
         {
           "name": "Nickname",
@@ -100,10 +101,11 @@
       ]
     },
     "0015/0002/meta-07D0-03F3": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetWorkInfo",
       "value": "03F3",
       "struct": "ICQ_0x07D0_0x03F3_DBQueryMetaReqSetWorkInfo",
+      "handler": "SetWorkInfo",
       "fields": [
         {
           "name": "City",
@@ -166,10 +168,11 @@
       ]
     },
     "0015/0002/meta-07D0-03FD": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetMoreInfo",
       "value": "03FD",
       "struct": "ICQ_0x07D0_0x03FD_DBQueryMetaReqSetMoreInfo",
+      "handler": "SetMoreInfo",
       "fields": [
         {
           "name": "Age",
@@ -211,10 +214,11 @@
       ]
     },
     "0015/0002/meta-07D0-0406": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetNotes",
       "value": "0406",
       "struct": "ICQ_0x07D0_0x0406_DBQueryMetaReqSetNotes",
+      "handler": "SetUserNotes",
       "fields": [
         {
           "name": "Notes",
@@ -224,10 +228,11 @@
       ]
     },
     "0015/0002/meta-07D0-040B": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetEmails",
       "value": "040B",
       "struct": "ICQ_0x07D0_0x040B_DBQueryMetaReqSetEmails",
+      "handler": "SetEmails",
       "fields": [
         {
           "name": "Emails",
@@ -237,10 +242,11 @@
       ]
     },
     "0015/0002/meta-07D0-0410": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetInterests",
       "value": "0410",
       "struct": "ICQ_0x07D0_0x0410_DBQueryMetaReqSetInterests",
+      "handler": "SetInterests",
       "fields": [
         {
           "name": "Interests",
@@ -250,10 +256,11 @@
       ]
     },
     "0015/0002/meta-07D0-041A": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetAffiliations",
       "value": "041A",
       "struct": "ICQ_0x07D0_0x041A_DBQueryMetaReqSetAffiliations",
+      "handler": "SetAffiliations",
       "fields": [
         {
           "name": "PastAffiliations",
@@ -268,10 +275,11 @@
       ]
     },
     "0015/0002/meta-07D0-0424": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetPermissions",
       "value": "0424",
       "struct": "ICQ_0x07D0_0x0424_DBQueryMetaReqSetPermissions",
+      "handler": "SetPermissions",
       "fields": [
         {
           "name": "Authorization",
@@ -292,15 +300,17 @@
       ]
     },
     "0015/0002/meta-07D0-04B2": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqFullInfo",
-      "value": "04B2"
+      "value": "04B2",
+      "handler": "FullUserInfo"
     },
     "0015/0002/meta-07D0-04BA": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqShortInfo",
       "value": "04BA",
       "struct": "ICQ_0x07D0_0x04BA_DBQueryMetaReqShortInfo",
+      "handler": "ShortUserInfo",
       "fields": [
         {
           "name": "UIN",
@@ -309,15 +319,17 @@
       ]
     },
     "0015/0002/meta-07D0-04D0": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqFullInfo2",
-      "value": "04D0"
+      "value": "04D0",
+      "handler": "FullUserInfo"
     },
     "0015/0002/meta-07D0-0515": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchByDetails",
       "value": "0515",
       "struct": "ICQ_0x07D0_0x0515_DBQueryMetaReqSearchByDetails",
+      "handler": "FindByICQName",
       "fields": [
         {
           "name": "FirstName",
@@ -337,10 +349,11 @@
       ]
     },
     "0015/0002/meta-07D0-051F": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchByUIN",
       "value": "051F",
       "struct": "ICQ_0x07D0_0x051F_DBQueryMetaReqSearchByUIN",
+      "handler": "FindByUIN",
       "fields": [
         {
           "name": "UIN",
@@ -349,10 +362,11 @@
       ]
     },
     "0015/0002/meta-07D0-0529": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchByEmail",
       "value": "0529",
       "struct": "ICQ_0x07D0_0x0529_DBQueryMetaReqSearchByEmail",
+      "handler": "FindByICQEmail",
       "fields": [
         {
           "name": "Email",
@@ -362,10 +376,11 @@
       ]
     },
     "0015/0002/meta-07D0-0533": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchWhitePages",
       "value": "0533",
       "struct": "ICQ_0x07D0_0x0533_DBQueryMetaReqSearchWhitePages",
+      "handler": "FindByICQInterests",
       "fields": [
         {
           "name": "FirstName",
@@ -479,10 +494,11 @@
       ]
     },
     "0015/0002/meta-07D0-055F": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchWhitePages2",
       "value": "055F",
       "struct": "ICQ_0x07D0_0x055F_DBQueryMetaReqSearchWhitePages2",
+      "handler": "FindByWhitePages2",
       "fields": [
         {
           "name": "TLVRestBlock",
@@ -491,10 +507,11 @@
       ]
     },
     "0015/0002/meta-07D0-0569": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchByUIN2",
       "value": "0569",
       "struct": "ICQ_0x07D0_0x0569_DBQueryMetaReqSearchByUIN2",
+      "handler": "FindByUIN2",
       "fields": [
         {
           "name": "TLVRestBlock",
@@ -504,10 +521,11 @@
       ]
     },
     "0015/0002/meta-07D0-0573": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSearchByEmail3",
       "value": "0573",
       "struct": "ICQ_0x07D0_0x0573_DBQueryMetaReqSearchByEmail3",
+      "handler": "FindByEmail3",
       "fields": [
         {
           "name": "TLVRestBlock",
@@ -516,10 +534,11 @@
       ]
     },
     "0015/0002/meta-07D0-0654": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetICQPhone",
       "value": "0654",
       "struct": "ICQ_0x07D0_0x0654_DBQueryMetaReqSetICQPhone",
+      "handler": "SetICQPhone",
       "fields": []
     },
     "0015/0002/meta-07D0-0758": {
@@ -528,10 +547,11 @@
       "value": "0758"
     },
     "0015/0002/meta-07D0-0898": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqXMLReq",
       "value": "0898",
       "struct": "ICQ_0x07D0_0x0898_DBQueryMetaReqXMLReq",
+      "handler": "XMLReqData",
       "fields": [
         {
           "name": "XMLRequest",
@@ -591,10 +611,11 @@
       "value": "0AD7"
     },
     "0015/0002/meta-07D0-0C3A": {
-      "state": "defined",
+      "state": "handled",
       "constant": "ICQDBQueryMetaReqSetFullInfo",
       "value": "0C3A",
       "struct": "ICQ_0x07D0_0x0C3A_DBQueryMetaReqSetFullInfo",
+      "handler": "SetICQInfo",
       "fields": [
         {
           "name": "TLVRestBlock",
@@ -619,47 +640,47 @@
       "value": "0003"
     },
     "0015/0003/meta-07DA-0064": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetBasicInfo",
       "value": "0064"
     },
     "0015/0003/meta-07DA-006E": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetWorkInfo",
       "value": "006E"
     },
     "0015/0003/meta-07DA-0078": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetMoreInfo",
       "value": "0078"
     },
     "0015/0003/meta-07DA-0082": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetNotes",
       "value": "0082"
     },
     "0015/0003/meta-07DA-0087": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetEmails",
       "value": "0087"
     },
     "0015/0003/meta-07DA-008C": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetInterests",
       "value": "008C"
     },
     "0015/0003/meta-07DA-0096": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetAffiliations",
       "value": "0096"
     },
     "0015/0003/meta-07DA-00A0": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetPermissions",
       "value": "00A0"
     },
     "0015/0003/meta-07DA-00C8": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyBasicInfo",
       "value": "00C8",
       "struct": "ICQ_0x07DA_0x00C8_DBQueryMetaReplyBasicInfo",
@@ -758,7 +779,7 @@
       ]
     },
     "0015/0003/meta-07DA-00D2": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyWorkInfo",
       "value": "00D2",
       "struct": "ICQ_0x07DA_0x00D2_DBQueryMetaReplyWorkInfo",
@@ -782,7 +803,7 @@
       ]
     },
     "0015/0003/meta-07DA-00DC": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyMoreInfo",
       "value": "00DC",
       "struct": "ICQ_0x07DA_0x00DC_DBQueryMetaReplyMoreInfo",
@@ -865,7 +886,7 @@
       ]
     },
     "0015/0003/meta-07DA-00E6": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyNotes",
       "value": "00E6",
       "struct": "ICQ_0x07DA_0x00E6_DBQueryMetaReplyNotes",
@@ -889,7 +910,7 @@
       ]
     },
     "0015/0003/meta-07DA-00EB": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyExtEmailInfo",
       "value": "00EB",
       "struct": "ICQ_0x07DA_0x00EB_DBQueryMetaReplyExtEmailInfo",
@@ -914,7 +935,7 @@
       ]
     },
     "0015/0003/meta-07DA-00F0": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyInterests",
       "value": "00F0",
       "struct": "ICQ_0x07DA_0x00F0_DBQueryMetaReplyInterests",
@@ -939,7 +960,7 @@
       ]
     },
     "0015/0003/meta-07DA-00FA": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyAffiliations",
       "value": "00FA",
       "struct": "ICQ_0x07DA_0x00FA_DBQueryMetaReplyAffiliations",
@@ -963,7 +984,7 @@
       ]
     },
     "0015/0003/meta-07DA-0104": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyShortInfo",
       "value": "0104",
       "struct": "ICQ_0x07DA_0x0104_DBQueryMetaReplyShortInfo",
@@ -1015,7 +1036,7 @@
       ]
     },
     "0015/0003/meta-07DA-010E": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyHomePageCat",
       "value": "010E",
       "struct": "ICQ_0x07DA_0x010E_DBQueryMetaReplyHomePageCat",
@@ -1052,7 +1073,7 @@
       ]
     },
     "0015/0003/meta-07DA-01A4": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyUserFound",
       "value": "01A4",
       "struct": "ICQ_0x07DA_0x01A4_DBQueryMetaReplyUserFound",
@@ -1081,7 +1102,7 @@
       ]
     },
     "0015/0003/meta-07DA-01AE": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyLastUserFound",
       "value": "01AE",
       "struct": "ICQ_0x07DA_0x01AE_DBQueryMetaReplyLastUserFound",
@@ -1114,12 +1135,12 @@
       ]
     },
     "0015/0003/meta-07DA-031E": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetICQPhone",
       "value": "031E"
     },
     "0015/0003/meta-07DA-08A2": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplyXMLData",
       "value": "08A2",
       "struct": "ICQ_0x07DA_0x08A2_DBQueryMetaReplyXMLData",
@@ -1144,7 +1165,7 @@
       ]
     },
     "0015/0003/meta-07DA-0C3F": {
-      "state": "defined",
+      "state": "sent",
       "constant": "ICQDBQueryMetaReplySetFullInfo",
       "value": "0C3F"
     }

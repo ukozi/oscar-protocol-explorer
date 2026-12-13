@@ -2,22 +2,22 @@
   "implementation": "open-oscar-server",
   "places": {
     "frames/flap-data": {
-      "state": "defined",
+      "state": "handled",
       "constant": "FLAPFrameData",
       "value": "0002"
     },
     "frames/flap-keepalive": {
-      "state": "defined",
+      "state": "handled",
       "constant": "FLAPFrameKeepAlive",
       "value": "0005"
     },
     "frames/flap-signoff": {
-      "state": "defined",
+      "state": "handled",
       "constant": "FLAPFrameSignoff",
       "value": "0004"
     },
     "frames/flap-signon": {
-      "state": "defined",
+      "state": "handled",
       "constant": "FLAPFrameSignon",
       "value": "0001",
       "struct": "FLAPSignonFrame",
