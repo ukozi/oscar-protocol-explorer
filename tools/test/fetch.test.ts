@@ -1,8 +1,10 @@
 import { existsSync, mkdtempSync, readdirSync } from 'node:fs';
+import { createServer, type IncomingHttpHeaders } from 'node:http';
+import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { fetchPage, type Transport } from '../src/fetch';
+import { fetchPage, httpGet, type Transport } from '../src/fetch';
 
 const PAGE = 'https://wiki.nina.chat/wiki/Protocols/OSCAR/SNAC/EXAMPLE__THING';
 const TS = '20240101000000';
@@ -63,5 +65,29 @@ describe('fetchPage', () => {
     const start = Date.now();
     await fetchPage(`${PAGE}_TWO`, TS, opts);
     expect(Date.now() - start).toBeGreaterThanOrEqual(110);
+  });
+});
+
+describe('httpGet', () => {
+  it('sends only the given headers and follows a redirect', async () => {
+    const seen: IncomingHttpHeaders[] = [];
+    const server = createServer((req, res) => {
+      seen.push(req.headers);
+      if (req.url === '/old') res.writeHead(302, { location: '/new' }).end();
+      else res.writeHead(200, { 'content-type': 'text/html' }).end('page');
+    });
+    await new Promise<void>((r) => server.listen(0, '127.0.0.1', r));
+    const { port } = server.address() as AddressInfo;
+    try {
+      const res = await httpGet(`http://127.0.0.1:${port}/old`, { 'user-agent': 'oscar-protocol-explorer-tools' });
+      expect(res).toEqual({ status: 200, body: 'page' });
+      expect(seen).toHaveLength(2);
+      for (const h of seen) {
+        expect(h['user-agent']).toBe('oscar-protocol-explorer-tools');
+        expect(h['sec-fetch-mode']).toBeUndefined();
+      }
+    } finally {
+      server.close();
+    }
   });
 });

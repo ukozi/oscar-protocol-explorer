@@ -1,8 +1,11 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import http from 'node:http';
+import https from 'node:https';
 import { join } from 'node:path';
 
-export type Transport = (url: string, headers: Record<string, string>) => Promise<{ status: number; body: string }>;
+type Response = { status: number; body: string };
+export type Transport = (url: string, headers: Record<string, string>) => Promise<Response>;
 
 export interface FetchOptions {
   // Text that each good capture contains. A capture without it is an error page.
@@ -16,10 +19,26 @@ export interface FetchOptions {
 const USER_AGENT = 'oscar-protocol-explorer-tools';
 const ARCHIVE = 'https://web.archive.org/web/';
 
-const httpGet: Transport = async (url, headers) => {
-  const res = await fetch(url, { headers });
-  return { status: res.status, body: await res.text() };
-};
+// Sends only the given headers. The archive blocks the headers that fetch adds.
+function get(url: string, headers: Record<string, string>, redirects: number): Promise<Response> {
+  return new Promise((resolve, reject) => {
+    const req = (url.startsWith('https:') ? https : http).get(url, { headers }, (res) => {
+      const to = res.headers.location;
+      if (res.statusCode && res.statusCode >= 300 && res.statusCode < 400 && to && redirects > 0) {
+        res.resume();
+        resolve(get(new URL(to, url).href, headers, redirects - 1));
+        return;
+      }
+      const chunks: Buffer[] = [];
+      res.on('data', (c: Buffer) => chunks.push(c));
+      res.on('end', () => resolve({ status: res.statusCode ?? 0, body: Buffer.concat(chunks).toString('utf8') }));
+      res.on('error', reject);
+    });
+    req.on('error', reject);
+  });
+}
+
+export const httpGet: Transport = (url, headers) => get(url, headers, 5);
 
 let last = 0;
 
