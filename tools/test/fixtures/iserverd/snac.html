@@ -1,0 +1,19 @@
+<html>
+<head><title>SNAC(F0,01) made-up thing</title></head>
+<body>
+<table border=0><tr><td>
+<table border=0>
+<tr><td>&nbsp;00 F0</td><td>&nbsp;</td><td>word</td><td>&nbsp;</td><td>SNAC family</td></tr>
+<tr><td>&nbsp;00 01</td><td>&nbsp;</td><td>word</td><td>&nbsp;</td><td>SNAC subtype</td></tr>
+</table>
+</td></tr>
+<tr><td>
+<table border=0>
+<tr><td>&nbsp;xx xx</td><td>&nbsp;</td><td>word</td><td>&nbsp;</td><td>Zebra count of things</td></tr>
+<tr><td></td><td>&nbsp;xx xx xx xx</td><td>&nbsp;</td><td>dword (LE)</td><td>&nbsp;</td><td>Zebra thing number</td></tr>
+<tr><td>&nbsp;xx ..... xx</td><td>&nbsp;</td><td>string</td><td>&nbsp;</td><td>Zebra name</td></tr>
+<tr><td>&nbsp;....</td><td>&nbsp;</td><td>....</td><td>&nbsp;</td><td>....</td></tr>
+</table>
+</td></tr></table>
+</body>
+</html>

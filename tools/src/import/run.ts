@@ -8,6 +8,7 @@ import { parseId } from '../ids';
 import { loadLayers } from '../load';
 import type { Manifest, NotesFile, SourceId, SourceRecord } from '../types';
 import { aol } from './aol';
+import { iserverd } from './iserverd';
 import { nina } from './nina';
 
 export interface ImportContext {
@@ -24,7 +25,7 @@ export interface Importer {
   run: (ctx: ImportContext) => Promise<ImportResult>;
 }
 
-const IMPORTERS: Partial<Record<SourceId, Importer>> = { aol, nina };
+const IMPORTERS: Partial<Record<SourceId, Importer>> = { aol, iserverd, nina };
 const OUT = '.cache/out';
 
 function schema(name: string): Record<string, any> {
