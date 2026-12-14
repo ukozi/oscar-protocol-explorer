@@ -6,6 +6,8 @@ import { checkExample } from './examples';
 import { parseId } from './ids';
 import { readFiles, type LayerFile, type LayerKind } from './load';
 
+const SERVER = 'open-oscar-server';
+
 const SCHEMA_FILES: Record<LayerKind, string> = {
   manifest: 'manifest',
   source: 'source',
@@ -75,6 +77,14 @@ export function check(dir: string, opts: { base?: string } = {}): string[] {
     if (p.parent && !named.has(p.parent)) failures.push(`${p.rel}: ${p.id}: parent ${p.parent} is named by no layer`);
   }
 
+  const labels = new Map<string, Set<string>>();
+  for (const f of files) {
+    if (f.kind !== 'implementation' || f.layer !== SERVER || invalid.has(f.rel)) continue;
+    for (const [id, rec] of Object.entries<any>(f.data?.places ?? {})) {
+      if (rec?.example) labels.set(id, new Set(rec.example.segments.map((s: any) => s.label)));
+    }
+  }
+
   const missing = (rel: string, id: string, what: string, target: string) => {
     if (!named.has(target)) failures.push(`${rel}: ${id}: ${what} ${target} is named by no layer`);
   };
@@ -90,6 +100,9 @@ export function check(dir: string, opts: { base?: string } = {}): string[] {
       for (const [id, note] of Object.entries<any>(f.data?.places ?? {})) {
         for (const u of note?.uses ?? []) missing(f.rel, id, 'uses', u);
         for (const o of note?.order ?? []) missing(f.rel, id, 'order', id === 'oscar' ? o : `${id}/${o}`);
+        for (const label of Object.keys(note?.example?.means ?? {})) {
+          if (!labels.get(id)?.has(label)) failures.push(`${f.rel}: ${id}: example means ${label}: no segment of the example has this label`);
+        }
         if (note?.kind === 'variant' || (isId(id) && parseId(id).kind === 'variant')) {
           if (!note?.selector) failures.push(`${f.rel}: ${id}: variant has no selector`);
         }

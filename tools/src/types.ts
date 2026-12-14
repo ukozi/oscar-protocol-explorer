@@ -14,7 +14,7 @@ export interface SourceRecord {
 export interface SourceFile { source: SourceId; places: Record<string, SourceRecord> }
 
 export interface ImplField { name: string; type: string; tag?: string }
-export interface Segment { offset: number; length: number; layer: number; label: string; value: string; place: string | null }
+export interface Segment { offset: number; length: number; layer: number; label: string; value: string; place: string | null; means?: string }
 export interface Example { title: string; note: string | null; builtFrom: string; bytes: string[]; segments: Segment[] }
 export interface ImplRecord {
   state: SnacState | 'named';
@@ -26,11 +26,11 @@ export type MergedImpl = Omit<ImplRecord, 'state'> & { state: SnacState | 'named
 
 export interface NotePlace {
   kind?: 'type' | 'variant' | 'frame';
-  name?: string; summary?: string;
+  name?: string; title?: string; summary?: string;
   reading?: { from: string; reason: string };
   uses?: string[]; selector?: { field: string; value: string };
   cites?: { source: SourceId; note: string }[];
-  example?: { title: string; note?: string; struct?: string; values: unknown };
+  example?: { title: string; note?: string; struct?: string; values: unknown; means?: Record<string, string> };
   reviews?: Record<string, { mark: ReviewMark; reason?: string }>;
   order?: string[];
 }
@@ -49,7 +49,7 @@ export interface Difference {
 }
 export interface Place {
   id: string; kind: PlaceKind; parent: string | null; children: string[];
-  number: string | null; name: string; summary: string | null; direction: Direction | null;
+  number: string | null; name: string; title: string | null; summary: string | null; direction: Direction | null;
   records: Partial<Record<SourceId, SourceRecord>>;
   implementations: Record<string, MergedImpl>;
   differences: Difference[];

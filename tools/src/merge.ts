@@ -1,7 +1,7 @@
 import { parseId } from './ids';
 import type { Layers } from './load';
 import type {
-  Catalog, Difference, Direction, ImplField, ImplRecord, MergedImpl, Place, ReadingField, SourceField, SourceId, SourceRecord,
+  Catalog, Difference, Direction, Example, ImplField, ImplRecord, MergedImpl, Place, ReadingField, SourceField, SourceId, SourceRecord,
 } from './types';
 
 const SOURCES: SourceId[] = ['aol', 'iserverd', 'nina'];
@@ -50,6 +50,13 @@ function directionOf(layers: Layers, id: string, reading: Place['reading']): Dir
     if (d) return d;
   }
   return null;
+}
+
+// The example with the meaning of each value in the notes put on the segments of its label.
+function withMeans(example: Example | undefined, means: Record<string, string> | undefined): Example | null {
+  if (!example) return null;
+  if (!means) return example;
+  return { ...example, segments: example.segments.map((s) => (Object.hasOwn(means, s.label) ? { ...s, means: means[s.label] } : s)) };
 }
 
 function compareIds(a: string, b: string): number {
@@ -190,11 +197,11 @@ export function buildCatalog(layers: Layers): Catalog {
     places[id] = {
       id, kind: p.kind, parent: p.parent, children: children(id),
       number: HEX.test(lastSegment(id)) ? lastSegment(id) : null,
-      name, summary: notes.summary ?? null, direction: directionOf(layers, id, reading),
+      name, title: notes.title ?? null, summary: notes.summary ?? null, direction: directionOf(layers, id, reading),
       records, implementations,
       differences: differencesOf(layers, id, groupNames(id), (childrenOf.get(id) ?? []).filter((c) => parsed.get(c)!.kind === 'tlv')),
       reading, uses, selector: notes.selector ?? null, cites: notes.cites ?? [],
-      example: server?.example ?? null, exampleOf, counts: null,
+      example: withMeans(server?.example, notes.example?.means), exampleOf, counts: null,
     };
   }
 

@@ -96,6 +96,31 @@ func TestEncodeIM(t *testing.T) {
 	}
 }
 
+func labels(e *Example, layer int) []string {
+	var out []string
+	for _, s := range e.Segments {
+		if s.Layer == layer {
+			out = append(out, s.Label)
+		}
+	}
+	return out
+}
+
+func TestEncodeIMFragments(t *testing.T) {
+	values := strings.Replace(imValues, `"tag": "0501", "hex": "01" }`, `"tag": "0501", "hex": "01" }, { "tag": "0701", "hex": "02" }`, 1)
+	values = strings.Replace(values, `, "name": "REQUEST_HOST_ACK"`, "", 1)
+	e, err := encodeIM(t, values)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got, want := labels(e, 4), []string{"Features (fragment 05)", "Fragment 07", "Message text (fragment 01)"}; !reflect.DeepEqual(got, want) {
+		t.Errorf("layer 4: got %v, want %v", got, want)
+	}
+	if got := labels(e, 3); got[len(got)-1] != "TLV 0003" {
+		t.Errorf("layer 3: got %v, want TLV 0003 last", got)
+	}
+}
+
 func TestEncodeValueThatDoesNotFit(t *testing.T) {
 	for field, values := range map[string]string{
 		"ChannelID": `{ "ChannelID": "one" }`,

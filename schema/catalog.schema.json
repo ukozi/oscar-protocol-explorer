@@ -51,6 +51,7 @@
         "children",
         "number",
         "name",
+        "title",
         "summary",
         "direction",
         "records",
@@ -100,6 +101,12 @@
         },
         "name": {
           "type": "string"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "summary": {
           "type": [
@@ -323,7 +330,7 @@
               "type": "null"
             },
             {
-              "$ref": "implementation.schema.json#/$defs/record/properties/example"
+              "$ref": "#/$defs/example"
             }
           ]
         },
@@ -367,6 +374,82 @@
               }
             }
           ]
+        }
+      }
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "note",
+        "builtFrom",
+        "bytes",
+        "segments"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "builtFrom": {
+          "type": "string"
+        },
+        "bytes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9A-Fa-f]{2}$"
+          }
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "offset",
+              "length",
+              "layer",
+              "label",
+              "value",
+              "place"
+            ],
+            "properties": {
+              "offset": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "length": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "layer": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "label": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              },
+              "place": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "means": {
+                "type": "string"
+              }
+            }
+          }
         }
       }
     }

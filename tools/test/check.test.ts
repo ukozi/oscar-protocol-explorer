@@ -66,6 +66,16 @@ describe('check', () => {
     expect(out[0]).toContain('00f0/1');
   });
 
+  it('rejects the meaning of a value that no segment of the example has', () => {
+    const dir = copy();
+    edit(dir, 'notes/00F0.json', (j) => { j.places['00F0/0001'].example.means = { count: 'one', ChannelID: 'instant message' }; });
+    const out = check(dir);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toContain('notes/00F0.json');
+    expect(out[0]).toContain('00F0/0001');
+    expect(out[0]).toContain('ChannelID');
+  });
+
   it('rejects a place whose parent no layer names', () => {
     const dir = copy();
     edit(dir, 'sources/nina/00F0.json', (j) => { j.places['00F0/0009/0001'] = j.places['00F0/0001/0001']; });

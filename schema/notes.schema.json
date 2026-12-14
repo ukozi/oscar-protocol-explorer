@@ -42,6 +42,7 @@
       "properties": {
         "kind": { "enum": ["type", "variant", "frame"] },
         "name": { "type": "string" },
+        "title": { "type": "string" },
         "summary": { "type": "string" },
         "reading": {
           "type": "object",
@@ -73,7 +74,8 @@
             "title": { "type": "string" },
             "note": { "type": "string" },
             "struct": { "type": "string" },
-            "values": true
+            "values": true,
+            "means": { "type": "object", "additionalProperties": { "type": "string" } }
           }
         },
         "reviews": {

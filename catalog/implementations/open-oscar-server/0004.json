@@ -635,7 +635,7 @@
             "offset": 42,
             "length": 5,
             "layer": 4,
-            "label": "TLV 0501",
+            "label": "Features (fragment 05)",
             "value": "01",
             "place": null
           },
@@ -643,7 +643,7 @@
             "offset": 47,
             "length": 10,
             "layer": 4,
-            "label": "TLV 0101",
+            "label": "Message text (fragment 01)",
             "value": "ICBMCh1Message",
             "place": null
           },
@@ -1007,7 +1007,7 @@
             "offset": 50,
             "length": 5,
             "layer": 4,
-            "label": "TLV 0501",
+            "label": "Features (fragment 05)",
             "value": "01",
             "place": null
           },
@@ -1015,7 +1015,7 @@
             "offset": 55,
             "length": 10,
             "layer": 4,
-            "label": "TLV 0101",
+            "label": "Message text (fragment 01)",
             "value": "ICBMCh1Message",
             "place": null
           },

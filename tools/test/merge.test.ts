@@ -195,6 +195,26 @@ describe('buildCatalog', () => {
     expect(p.records.aol?.uses).toEqual(['EXAMPLE__TAGS', 'USER_INFO_CLASS']);
   });
 
+  it('copies the title from the notes, else null', () => {
+    const layers = loadLayers('tools/test/fixtures/mini');
+    layers.notes.places['00F0'] = { title: 'Messages between users' };
+    const places = buildCatalog(layers).places;
+    expect(places['00F0'].title).toBe('Messages between users');
+    expect(places['00F0/0001'].title).toBeNull();
+  });
+
+  it('puts the meaning of a value on the example segment with that label', () => {
+    const layers = loadLayers('tools/test/fixtures/mini');
+    const rec = layers.implementations['open-oscar-server']['00F0/0001'];
+    rec.example = { ...rec.example!, segments: rec.example!.segments.map((s) => (s.label === 'count' ? { ...s, label: 'ChannelID' } : s)) };
+    layers.notes.places['00F0/0001'].example!.means = { ChannelID: 'instant message' };
+    const p = buildCatalog(layers).places['00F0/0001'];
+    const segs = p.example!.segments;
+    expect(segs.find((s) => s.label === 'ChannelID')?.means).toBe('instant message');
+    expect(segs.filter((s) => 'means' in s)).toHaveLength(1);
+    expect(rec.example!.segments.some((s) => 'means' in s)).toBe(false);
+  });
+
   it('copies summary, selector and cites from the notes', () => {
     const p = place('00F0/0001');
     expect(p.summary).toBe('A synthetic SNAC.');

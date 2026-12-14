@@ -261,7 +261,11 @@ func (w *walker) tlvBlock(f reflect.StructField, raw any, n, off, layer int, und
 func (w *walker) tlv(nd tlvNode, off, layer int, under string) error {
 	id := under + "/" + hex4(uint64(nd.tag))
 	label := nd.name
-	if label == "" {
+	switch {
+	case label != "":
+	case imData(under):
+		label = fragmentLabel(uint8(nd.tag >> 8))
+	default:
 		label = "TLV " + hex4(uint64(nd.tag))
 	}
 	w.add(off, 4+len(nd.value), layer, label, nd.shown, id)
@@ -280,6 +284,22 @@ func (w *walker) tlv(nd tlvNode, off, layer int, under string) error {
 		}
 	}
 	return nil
+}
+
+// imData tells if id is the IM data TLV of an ICBM SNAC, which holds channel 1 fragments.
+func imData(id string) bool {
+	p := strings.Split(id, "/")
+	return len(p) == 3 && p[0] == "0004" && p[2] == "0002"
+}
+
+var fragmentNames = map[uint8]string{0x05: "Features", 0x01: "Message text"}
+
+// fragmentLabel names a fragment by the id in the high byte of its tag.
+func fragmentLabel(id uint8) string {
+	if name, ok := fragmentNames[id]; ok {
+		return fmt.Sprintf("%s (fragment %02X)", name, id)
+	}
+	return fmt.Sprintf("Fragment %02X", id)
 }
 
 // parts maps the contents of a struct or a slice of structs at the next layer.
