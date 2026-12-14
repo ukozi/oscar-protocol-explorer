@@ -1,6 +1,7 @@
 {
   "places": {
     "000E": {
+      "title": "Chat rooms",
       "summary": "Messages and members inside one chat room, on a connection of its own."
     },
     "000E/0003": {

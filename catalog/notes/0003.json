@@ -1,7 +1,31 @@
 {
   "places": {
     "0003": {
+      "title": "Buddy list kept by the client",
       "summary": "The buddy list that the client keeps: the client names the users it wants to watch, and the server tells it when they sign on and off."
+    },
+    "0003/0001": {
+      "summary": "An error in reply to a BUDDY SNAC, with an error code and optional TLVs."
+    },
+    "0003/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0003/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0003/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0003/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0003/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0003/0002": {
       "summary": "The client asks for the limits of the buddy list.",
@@ -65,15 +89,44 @@
         }
       }
     },
+    "0003/0004": {
+      "summary": "The client adds users to the buddy list that it keeps for this session."
+    },
+    "0003/0005": {
+      "summary": "The client removes users from that buddy list."
+    },
+    "0003/0006": {
+      "summary": "The client asks which users watch it."
+    },
+    "0003/0007": {
+      "summary": "The server lists the users who watch the client."
+    },
+    "0003/0008": {
+      "summary": "The client asks to be told when a user starts or stops watching it."
+    },
+    "0003/0009": {
+      "summary": "The server reports that a user started or stopped watching the client."
+    },
+    "0003/000A": {
+      "summary": "The server lists the users that it did not add to the buddy list."
+    },
     "0003/000B": {
+      "summary": "The server reports that a buddy signed on or that its information changed, with the user info of the buddy.",
       "uses": [
         "types/user-info"
       ]
     },
     "0003/000C": {
+      "summary": "The server reports that a buddy signed off.",
       "uses": [
         "types/user-info"
       ]
+    },
+    "0003/000F": {
+      "summary": "The client watches the listed users for this session without adding them to its buddy list."
+    },
+    "0003/0010": {
+      "summary": "The client stops watching those users."
     }
   },
   "constants": {

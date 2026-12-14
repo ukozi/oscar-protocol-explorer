@@ -1,6 +1,7 @@
 {
   "places": {
     "000A": {
+      "title": "User search by email",
       "summary": "Searches for users by email address."
     }
   }

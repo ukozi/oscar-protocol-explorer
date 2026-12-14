@@ -1,6 +1,7 @@
 {
   "places": {
     "000D": {
+      "title": "Chat room navigation",
       "summary": "Chat room navigation: exchanges, room information and the creation of rooms."
     }
   }

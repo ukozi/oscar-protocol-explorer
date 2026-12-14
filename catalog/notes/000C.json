@@ -1,6 +1,7 @@
 {
   "places": {
     "000C": {
+      "title": "Translation",
       "summary": "Requests to translate text, and the server's reply."
     }
   }

@@ -1,6 +1,7 @@
 {
   "places": {
     "000F": {
+      "title": "Directory search",
       "summary": "Directory searches by name, location and interest, and the list of interest keywords."
     }
   }

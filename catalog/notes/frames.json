@@ -1,13 +1,18 @@
 {
   "places": {
     "frames/flap-data": {
-      "kind": "frame"
+      "kind": "frame",
+      "title": "Data frame",
+      "summary": "Carries one SNAC. After sign-on, almost every frame is a data frame."
     },
     "frames/flap-keepalive": {
-      "kind": "frame"
+      "kind": "frame",
+      "title": "Keep-alive frame",
+      "summary": "A frame with no data. A client sends it so that an idle connection stays open."
     },
     "frames/flap-signoff": {
       "kind": "frame",
+      "title": "Sign-off frame",
       "summary": "Closes a connection. When the server sends it, it can carry an error code and a link that explains the error.",
       "reviews": {
         "open-oscar-server": {
@@ -18,6 +23,7 @@
     },
     "frames/flap-signon": {
       "kind": "frame",
+      "title": "Sign-on frame",
       "summary": "The first frame on a connection, sent by each side. The client's frame carries the protocol version and, when it connects to a service after sign-on, the cookie it got at sign-on.",
       "example": {
         "title": "A sign-on frame that brings a login cookie to the BOS server",

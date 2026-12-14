@@ -1,7 +1,31 @@
 {
   "places": {
     "0017": {
+      "title": "Sign-on with a password hash",
       "summary": "Sign-on with a challenge: the server sends a key, and the client signs on with a password hash made with that key."
+    },
+    "0017/0001": {
+      "summary": "An error in reply to a BUCP SNAC, with an error code and optional TLVs."
+    },
+    "0017/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0017/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0017/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0017/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0017/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0017/0002": {
       "summary": "The client signs on with its screen name, a password hash made with the key, and its client name and version.",
@@ -45,6 +69,46 @@
         }
       }
     },
+    "0017/0002/0001": {
+      "title": "Screen name",
+      "summary": "The screen name that signs on."
+    },
+    "0017/0002/0002": {
+      "title": "Roasted password",
+      "summary": "The password, scrambled with a fixed key. It belongs to the older sign-on that has no challenge."
+    },
+    "0017/0002/0003": {
+      "title": "Client name",
+      "summary": "The name of the client program, as text."
+    },
+    "0017/0002/0025": {
+      "title": "Password hash",
+      "summary": "A hash of the password, made with the key from the challenge response."
+    },
+    "0017/0002/004A": {
+      "title": "Multiple sessions",
+      "summary": "Says whether the client supports more than one session for a screen name, and whether it wants only one."
+    },
+    "0017/0002/1335": {
+      "title": "Roasted password from Kerberos sign-on",
+      "summary": "Open OSCAR Server uses this TLV inside itself to hand a password from its Kerberos sign-on to its sign-on code. No client sends it."
+    },
+    "0017/0002/1337": {
+      "title": "Roasted password from TOC sign-on",
+      "summary": "Open OSCAR Server uses this TLV inside itself to hand a password from its TOC sign-on to its sign-on code. No OSCAR client sends it."
+    },
+    "0017/0002/1338": {
+      "title": "Plain password from Kerberos sign-on",
+      "summary": "Open OSCAR Server uses this TLV inside itself. No client sends it."
+    },
+    "0017/0002/1339": {
+      "title": "Plain password",
+      "summary": "Open OSCAR Server uses this TLV inside itself to hand a password from its web and legacy ICQ sign-on to its sign-on code. No OSCAR client sends it."
+    },
+    "0017/0002/133A": {
+      "title": "Cookie lifetime",
+      "summary": "The lifetime that the client asks for its sign-on cookie, in seconds. Without it the server picks the lifetime."
+    },
     "0017/0003": {
       "summary": "The server answers the sign-on with the address of the BOS server and a cookie, or with an error code.",
       "example": {
@@ -87,6 +151,36 @@
         }
       }
     },
+    "0017/0003/0001": {
+      "title": "Screen name",
+      "summary": "The screen name that signed on."
+    },
+    "0017/0003/0002": {
+      "title": "Linked accounts",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0017/0003/0005": {
+      "title": "Server address",
+      "summary": "The address and port of the BOS server that the client connects to next."
+    },
+    "0017/0003/0006": {
+      "title": "Sign-on cookie",
+      "summary": "The cookie that the client shows to the BOS server."
+    },
+    "0017/0003/0008": {
+      "title": "Error code",
+      "summary": "The reason that the sign-on failed."
+    },
+    "0017/0003/008E": {
+      "title": "SSL state",
+      "summary": "Says whether the next connection uses SSL."
+    },
+    "0017/0004": {
+      "summary": "The client asks to register a new account."
+    },
+    "0017/0005": {
+      "summary": "The server answers a request to register a new account."
+    },
     "0017/0006": {
       "summary": "The client sends its screen name and asks for the key it needs to hash its password.",
       "example": {
@@ -114,6 +208,10 @@
         }
       }
     },
+    "0017/0006/0001": {
+      "title": "Screen name",
+      "summary": "The screen name that asks for a key."
+    },
     "0017/0007": {
       "summary": "The server sends the key for the password hash.",
       "example": {
@@ -134,6 +232,21 @@
           "reason": "Sends the key stored with the account, or a new random key when authentication is off."
         }
       }
+    },
+    "0017/0008": {
+      "summary": "Open OSCAR Server names this SNAC in its code. No document in the catalog lists it."
+    },
+    "0017/0009": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0017/000A": {
+      "summary": "The server asks for the code from the user's SecurID token."
+    },
+    "0017/000B": {
+      "summary": "The client sends the SecurID code."
+    },
+    "0017/000C": {
+      "summary": "Open OSCAR Server names this SNAC in its code. No document in the catalog lists it."
     }
   },
   "constants": {

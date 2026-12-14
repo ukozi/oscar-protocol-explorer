@@ -1,7 +1,28 @@
 {
   "places": {
     "0013": {
+      "title": "Buddy list stored on the server",
       "summary": "The buddy list, the permit and deny lists and the preferences that the server stores for the user, with authorization requests for ICQ contacts."
+    },
+    "0013/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0013/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0013/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0013/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0013/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0013/0002": {
       "summary": "The client asks for the limits of the feedbag.",

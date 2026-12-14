@@ -13,7 +13,7 @@ Everything is in `catalog/`, with one file per food group in each folder.
 | `catalog/sources/iserverd/` | What the IServerd pages say | Importer, then pull requests |
 | `catalog/sources/nina/` | What the NINA wiki says | Importer, then pull requests |
 | `catalog/implementations/open-oscar-server/` | What OOS does at the pinned release | Generated, don't edit by hand |
-| `catalog/notes/` | Summaries, review marks, example values, constant maps, shared types and corrections | Pull requests |
+| `catalog/notes/` | Titles, summaries, review marks, example values, constant maps, shared types and corrections | Pull requests |
 
 Source records keep names, numbers, directions, field lists and links. No text is copied from the sources.
 

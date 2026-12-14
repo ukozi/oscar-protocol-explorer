@@ -1,6 +1,7 @@
 {
   "places": {
     "0006": {
+      "title": "Invitations by email",
       "summary": "Invitations, sent by email, that ask a friend to join the service."
     }
   }

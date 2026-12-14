@@ -1,6 +1,7 @@
 {
   "places": {
     "0010": {
+      "title": "Buddy icons",
       "summary": "Buddy icons and other items that the server stores by hash, with their upload and download."
     }
   }

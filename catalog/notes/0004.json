@@ -1,6 +1,7 @@
 {
   "places": {
     "0004": {
+      "title": "Messages between users",
       "summary": "Messages between users: instant messages, rendezvous proposals for file transfers and direct connections, typing events, warnings and offline messages."
     },
     "0004/0001": {
@@ -11,6 +12,26 @@
           "reason": "Sends error code 0x0004, 0x0008, 0x000D or 0x0010, with a subcode TLV when the recipient's offline inbox is full, and code 0x0001 for an ICBM SNAC that it does not route."
         }
       }
+    },
+    "0004/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0004/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0004/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0004/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0004/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0004/0002": {
       "summary": "The client sets its IM parameters for one channel, or for all channels with channel 0.",
@@ -121,6 +142,10 @@
               "name": "REQUEST_HOST_ACK"
             }
           ]
+        },
+        "means": {
+          "ChannelID": "instant message",
+          "Charset": "ASCII"
         }
       },
       "reviews": {
@@ -129,6 +154,78 @@
           "reason": "Relays messages on every channel, puts the sender's IP address into channel 2 proposals, and stores channel 1 and 4 messages for an offline user when the sender asks. Replies with a host ack when the sender asks."
         }
       }
+    },
+    "0004/0006/0002": {
+      "title": "IM data",
+      "summary": "The instant message on channel 1: the features of the client, then the text with its character set."
+    },
+    "0004/0006/0003": {
+      "title": "Request a confirmation",
+      "summary": "The sender asks the server to confirm that it took the message."
+    },
+    "0004/0006/0004": {
+      "title": "Automatic reply",
+      "summary": "Marks the message as an automatic reply, such as an away message."
+    },
+    "0004/0006/0005": {
+      "title": "Message data",
+      "summary": "The data of a rendezvous on channel 2, or of an ICQ message on channel 4."
+    },
+    "0004/0006/0006": {
+      "title": "Store if offline",
+      "summary": "The sender asks the server to keep the message when the other user is offline."
+    },
+    "0004/0006/0007": {
+      "title": "ICQ data",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0008": {
+      "title": "Buddy icon info",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0009": {
+      "title": "Request the buddy icon",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/000A": {
+      "title": "Multiple users",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/000B": {
+      "title": "Request typing events",
+      "summary": "The sender asks to be told when the other user types."
+    },
+    "0004/0006/000C": {
+      "title": "Subscriptions",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/000D": {
+      "title": "Buddy icon items",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0010": {
+      "title": "Host IM ID",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0011": {
+      "title": "Host IM arguments",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0016": {
+      "title": "Time sent",
+      "summary": "The time the message was sent. The server adds it to a message that it stored while the user was offline."
+    },
+    "0004/0006/0017": {
+      "title": "Friendly name",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0018": {
+      "title": "Anonymous",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0006/0019": {
+      "title": "Widget name",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
     },
     "0004/0007": {
       "summary": "The server delivers a message from another user, with the sender's user information.",
@@ -178,6 +275,10 @@
               ]
             }
           ]
+        },
+        "means": {
+          "ChannelID": "instant message",
+          "Charset": "ASCII"
         }
       },
       "reviews": {
@@ -186,6 +287,78 @@
           "reason": "Sends the cookie, channel, the sender's user information and the sender's TLVs. Removes the host ack request, store and send time TLVs, and adds a send time to messages stored offline."
         }
       }
+    },
+    "0004/0007/0002": {
+      "title": "IM data",
+      "summary": "The instant message on channel 1: the features of the client, then the text with its character set."
+    },
+    "0004/0007/0003": {
+      "title": "Request a confirmation",
+      "summary": "The sender asks the server to confirm that it took the message."
+    },
+    "0004/0007/0004": {
+      "title": "Automatic reply",
+      "summary": "Marks the message as an automatic reply, such as an away message."
+    },
+    "0004/0007/0005": {
+      "title": "Message data",
+      "summary": "The data of a rendezvous on channel 2, or of an ICQ message on channel 4."
+    },
+    "0004/0007/0006": {
+      "title": "Store if offline",
+      "summary": "The sender asks the server to keep the message when the other user is offline."
+    },
+    "0004/0007/0007": {
+      "title": "ICQ data",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0008": {
+      "title": "Buddy icon info",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0009": {
+      "title": "Request the buddy icon",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/000A": {
+      "title": "Multiple users",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/000B": {
+      "title": "Request typing events",
+      "summary": "The sender asks to be told when the other user types."
+    },
+    "0004/0007/000C": {
+      "title": "Subscriptions",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/000D": {
+      "title": "Buddy icon items",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0010": {
+      "title": "Host IM ID",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0011": {
+      "title": "Host IM arguments",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0016": {
+      "title": "Time sent",
+      "summary": "The time the message was sent. The server adds it to a message that it stored while the user was offline."
+    },
+    "0004/0007/0017": {
+      "title": "Friendly name",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0018": {
+      "title": "Anonymous",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
+    },
+    "0004/0007/0019": {
+      "title": "Widget name",
+      "summary": "Open OSCAR Server names this TLV in its code. No source in the catalog describes it."
     },
     "0004/0008": {
       "summary": "The client warns another user, with its name shown or anonymously.",
@@ -259,6 +432,9 @@
           "ScreenName": "breezyBob",
           "Code": 3,
           "ErrInfo": "hex:0001"
+        },
+        "means": {
+          "ChannelID": "rendezvous"
         }
       },
       "reviews": {
@@ -282,6 +458,9 @@
           "Cookie": "0x4a3f910c5e77a218",
           "ChannelID": 1,
           "ScreenName": "chattyKathy"
+        },
+        "means": {
+          "ChannelID": "instant message"
         }
       },
       "reviews": {
@@ -399,6 +578,9 @@
           "ChannelID": 1,
           "ScreenName": "breezyBob",
           "Event": 2
+        },
+        "means": {
+          "ChannelID": "instant message"
         }
       },
       "reviews": {

@@ -1,6 +1,7 @@
 {
   "places": {
     "0022": {
+      "title": "Plugin updates",
       "summary": "Queries for plugin updates. NINA lists one SNAC in it.",
       "cites": [
         {

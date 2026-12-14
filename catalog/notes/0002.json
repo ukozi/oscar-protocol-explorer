@@ -1,7 +1,28 @@
 {
   "places": {
     "0002": {
+      "title": "Profiles and away messages",
       "summary": "Profiles, away messages and capabilities, and requests for another user's information."
+    },
+    "0002/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0002/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0002/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0002/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0002/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0002/0002": {
       "summary": "The client asks for the limits of the locate service.",

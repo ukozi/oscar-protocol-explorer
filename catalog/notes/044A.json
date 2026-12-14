@@ -1,6 +1,7 @@
 {
   "places": {
     "044A": {
+      "title": "Rendezvous proxy",
       "summary": "The rendezvous proxy: it relays a file transfer or direct connection that the two clients cannot make between them."
     }
   }

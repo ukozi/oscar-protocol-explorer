@@ -75,6 +75,25 @@ describe('notes for the first release', () => {
     }
   });
 
+  it('give a title to every food group and frame, with no code name in it', () => {
+    const places = Object.values(catalog.places);
+    const untitled = places.filter((p) => (p.kind === 'foodgroup' || p.kind === 'frame') && !p.title).map((p) => p.id);
+    expect(untitled).toEqual([]);
+    const named = places.filter((p) => p.title && (p.title === p.name || p.title.includes(`(${p.name})`)));
+    expect(named.map((p) => p.id)).toEqual([]);
+  });
+
+  it('name food group 0085 like the other unnamed food groups', () => {
+    expect(catalog.places['0085'].name).toMatch(/^UNNAMED_FG_/);
+    expect(catalog.places['0024'].name).toMatch(/^UNNAMED_FG_/);
+  });
+
+  it('give each TLV with a title a summary too', () => {
+    const tlvs = Object.values(catalog.places).filter((p) => p.kind === 'tlv' && p.title);
+    expect(tlvs.length).toBeGreaterThan(0);
+    expect(tlvs.filter((p) => !p.summary).map((p) => p.id)).toEqual([]);
+  });
+
   it('read 0004/000A from AOL, as the server struct for it is empty', () => {
     expect(notes['0004/000A']?.reading?.from).toBe('aol');
     expect(catalog.places['0004/000A'].reading?.from).toBe('aol');

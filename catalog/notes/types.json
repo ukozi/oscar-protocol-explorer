@@ -2,11 +2,13 @@
   "places": {
     "types/feedbag-item": {
       "kind": "type",
-      "name": "Feedbag item"
+      "name": "Feedbag item",
+      "summary": "One entry in the feedbag: a buddy, a group, a permit or deny entry, or a setting. It has a name, a group ID, an item ID, a class and a list of TLVs."
     },
     "types/user-info": {
       "kind": "type",
-      "name": "User info"
+      "name": "User info",
+      "summary": "What the server tells a client about a user: the screen name, the warning level and a list of TLVs such as user flags, sign-on time and idle time."
     }
   }
 }

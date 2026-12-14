@@ -1,7 +1,31 @@
 {
   "places": {
     "0001": {
+      "title": "Connection and services",
       "summary": "Controls the connection on every service: food group versions, rate limits, the user's own information, idle and privacy settings, and requests for a connection to another service."
+    },
+    "0001/0001": {
+      "summary": "An error in reply to an OSERVICE SNAC, with an error code and optional TLVs."
+    },
+    "0001/0001/0004": {
+      "title": "Help link",
+      "summary": "A web address with more detail about the error."
+    },
+    "0001/0001/0008": {
+      "title": "Error subcode",
+      "summary": "A second error code that is specific to the food group."
+    },
+    "0001/0001/001B": {
+      "title": "Error text",
+      "summary": "The error as text."
+    },
+    "0001/0001/0029": {
+      "title": "Error data format",
+      "summary": "A UUID that says how to read the error data."
+    },
+    "0001/0001/002A": {
+      "title": "Error data",
+      "summary": "More data about the error."
     },
     "0001/0002": {
       "summary": "The client says that its sign-on is done and lists the version of each food group it uses. From this point, other users can see it online.",
@@ -88,6 +112,32 @@
           "reason": "Lists the food groups of the service on the connection: 13 on BOS, 2 on chat."
         }
       }
+    },
+    "0001/0004": {
+      "summary": "The client asks for a connection to the service that runs another food group, such as chat or buddy icons."
+    },
+    "0001/0004/008C": {
+      "title": "Use SSL",
+      "summary": "The client asks for an SSL connection to the service."
+    },
+    "0001/0005": {
+      "summary": "The server answers with the address of that service and a cookie to sign on to it."
+    },
+    "0001/0005/0005": {
+      "title": "Server address",
+      "summary": "The address and port of the service."
+    },
+    "0001/0005/0006": {
+      "title": "Sign-on cookie",
+      "summary": "The cookie that the client shows to that service."
+    },
+    "0001/0005/000D": {
+      "title": "Food group",
+      "summary": "The food group of the service."
+    },
+    "0001/0005/008E": {
+      "title": "SSL state",
+      "summary": "Says whether the connection to the service uses SSL."
     },
     "0001/0006": {
       "summary": "The client asks for the rate limits of the connection.",
@@ -176,6 +226,21 @@
         }
       }
     },
+    "0001/0009": {
+      "summary": "The client asks to stop the notices about the listed rate classes."
+    },
+    "0001/000A": {
+      "summary": "The server sends new values for a rate class, with a code that says why."
+    },
+    "0001/000B": {
+      "summary": "The server tells the client to stop sending SNACs on this connection."
+    },
+    "0001/000C": {
+      "summary": "The client confirms the pause."
+    },
+    "0001/000D": {
+      "summary": "The server tells the client that it can send SNACs again."
+    },
     "0001/000E": {
       "summary": "The client asks for its own user information as other users see it.",
       "reviews": {
@@ -232,9 +297,32 @@
       }
     },
     "0001/0010": {
+      "summary": "The server tells the user that it was warned, with the new warning level. A warning that is not anonymous also names the user who sent it.",
       "uses": [
         "types/user-info"
       ]
+    },
+    "0001/0011": {
+      "summary": "The client reports how many seconds the user has been idle, or 0 when the user is active again."
+    },
+    "0001/0012": {
+      "summary": "The server tells the client to move the listed food groups to another server."
+    },
+    "0001/0013": {
+      "summary": "The server sends the message of the day."
+    },
+    "0001/0013/000B": {
+      "title": "Message text",
+      "summary": "The text of the message of the day."
+    },
+    "0001/0014": {
+      "summary": "The client sets whether other users can see its idle time and how long it has been a member."
+    },
+    "0001/0015": {
+      "summary": "IServerd and NINA list this SNAC and give no fields."
+    },
+    "0001/0016": {
+      "summary": "A SNAC with no body. It asks for nothing."
     },
     "0001/0017": {
       "summary": "The client lists each food group it uses with the version it speaks.",
@@ -303,6 +391,39 @@
           "reason": "Sends back the list that the client sent."
         }
       }
+    },
+    "0001/0019": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0001/001A": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0001/001B": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0001/001C": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0001/001D": {
+      "summary": "NINA names this SNAC and gives no fields. No other source lists it."
+    },
+    "0001/001E": {
+      "summary": "The client sets fields of its own user information, such as its status."
+    },
+    "0001/001F": {
+      "summary": "IServerd and NINA list this SNAC as a request from the server. Its purpose is not checked yet."
+    },
+    "0001/0020": {
+      "summary": "The answer to a probe request. Its purpose is not checked yet."
+    },
+    "0001/0021": {
+      "summary": "The server answers with the IDs of the buddy icon items that it knows for the user."
+    },
+    "0001/0022": {
+      "summary": "The client asks about the listed buddy icon items."
+    },
+    "0001/0023": {
+      "summary": "The server answers with a reply for each buddy icon item that the client asked about."
     }
   },
   "constants": {

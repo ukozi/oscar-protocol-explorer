@@ -1,6 +1,7 @@
 {
   "places": {
     "0005": {
+      "title": "Ads",
       "summary": "Requests for the ads that the client shows."
     }
   }

@@ -1,6 +1,7 @@
 {
   "places": {
     "0008": {
+      "title": "Popup messages",
       "summary": "Messages from the server that the client shows in a popup window."
     }
   }
